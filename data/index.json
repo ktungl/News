@@ -22,6 +22,84 @@
  },
  "days": [
   {
+   "date": "2026-11-29",
+   "title": "🌏 每日早報｜2026/11/29",
+   "items": [
+    {
+     "section": "world",
+     "category": "台灣與亞太",
+     "title": "九合一開票：國民黨 11 席、民進黨 10 席、無黨籍 1 席；民進黨翻轉台中，國民黨守住台北、新北、桃園",
+     "anchor": "world-1"
+    },
+    {
+     "section": "world",
+     "category": "台灣與亞太",
+     "title": "「廢除非核家園」核電公投過關：同意票約 743 萬、占約 62%，跨過四分之一門檻",
+     "anchor": "world-2"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "澳洲維多利亞州政黨輪替：聯盟黨壓倒性勝選，Jess Wilson 將任第 51 任州長，結束工黨 12 年執政",
+     "anchor": "world-3"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "阿爾巴尼亞獨立紀念日爆發反政府示威，數千人要求總理拉馬下台，警方動用水砲與催淚瓦斯",
+     "anchor": "world-4"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "索馬利亞外海阿聯企業貨輪遭武裝人員劫持，正值兩國外交關係緊張",
+     "anchor": "world-5"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "俄羅斯無人機白天襲擊基輔，1 死 4 傷；川普與北約秘書長呂特警告俄方勿擴大戰事",
+     "anchor": "world-6"
+    },
+    {
+     "section": "markets",
+     "category": "美股",
+     "title": "美股本週看點：12/4 非農就業報告是聯準會 12/8–9 會議前最後關鍵數據",
+     "anchor": "markets-1"
+    },
+    {
+     "section": "markets",
+     "category": "台股",
+     "title": "台股本週看點：選後首個交易日、MSCI 調整 11/30 收盤生效，外資能否止賣成關鍵",
+     "anchor": "markets-2"
+    },
+    {
+     "section": "markets",
+     "category": "產業與個股",
+     "title": "輝達本週面對國會：黃仁勳 12/1 眾院閉門問詢、12/3 參院公開聽證；川普稱「是我促成」其復職",
+     "anchor": "markets-3"
+    },
+    {
+     "section": "ai",
+     "category": "政策與監管",
+     "title": "《大西洋月刊》：美商務部長盧特尼克把調查 AI 晶片走私的探員調去當私人保鑣",
+     "anchor": "ai-1"
+    },
+    {
+     "section": "ai",
+     "category": "晶片與算力",
+     "title": "比利時瓦隆區勒令 Google 法爾西安資料中心停工，Google 已暫停施工",
+     "anchor": "ai-2"
+    },
+    {
+     "section": "ai",
+     "category": "研究與安全",
+     "title": "四個非營利組織提告 OpenAI、Anthropic、Google、Meta 與 SpaceX AI 部門，要求凍結前沿 AI 開發",
+     "anchor": "ai-3"
+    }
+   ]
+  },
+  {
    "date": "2026-11-28",
    "title": "🌏 每日早報｜2026/11/28",
    "items": [
