@@ -22,6 +22,84 @@
  },
  "days": [
   {
+   "date": "2026-11-30",
+   "title": "🌏 每日早報｜2026/11/30",
+   "items": [
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "西班牙大選右派過半：人民黨與 Vox 合計約 185 席，桑切斯承認敗選，費霍可望出任總理",
+     "anchor": "world-1"
+    },
+    {
+     "section": "world",
+     "category": "台灣與亞太",
+     "title": "國台辦回應九合一：選舉結果改變不了兩岸關係發展方向；陸委會籲北京尊重台灣人民選擇",
+     "anchor": "world-2"
+    },
+    {
+     "section": "world",
+     "category": "台灣與亞太",
+     "title": "菲律賓前總統杜特蒂今日在國際刑事法院受審，被控掃毒行動中的危害人類罪",
+     "anchor": "world-3"
+    },
+    {
+     "section": "world",
+     "category": "台灣與亞太",
+     "title": "緬甸軍方數日空襲至少 70 人死亡，婚禮會場、學校與民宅遭炸",
+     "anchor": "world-4"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "國際海洋法法庭以 18 比 3 駁回阿根廷請求，福克蘭群島 Sea Lion 油田開發可續行",
+     "anchor": "world-5"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "中東緊張升溫：胡塞組織連日對沙烏地發射飛彈，伊朗稱荷莫茲海峽又有油輪觸雷起火",
+     "anchor": "world-6"
+    },
+    {
+     "section": "markets",
+     "category": "台股",
+     "title": "台股今日看點：九合一選後首個交易日，MSCI 調整今日收盤生效",
+     "anchor": "markets-1"
+    },
+    {
+     "section": "markets",
+     "category": "美股",
+     "title": "美國黑色星期五線上消費 131 億美元、年增 11.1%；Adobe 預估今日網購星期一達 151 億美元",
+     "anchor": "markets-2"
+    },
+    {
+     "section": "markets",
+     "category": "產業與個股",
+     "title": "核電公投過關後，政院強調「三原則」審慎推動；台電已評估核二、核三重啟可行性",
+     "anchor": "markets-3"
+    },
+    {
+     "section": "ai",
+     "category": "產業與投資",
+     "title": "英格蘭銀行警告：大型科技公司 AI 相關融資曝險逾 4 兆美元，「複雜、循環且不透明」",
+     "anchor": "ai-1"
+    },
+    {
+     "section": "ai",
+     "category": "模型與產品",
+     "title": "路透：美國晶片管制與反蒸餾措施拖慢中國 AI 模型，智譜 GLM-5.5 恐延至 2027 年",
+     "anchor": "ai-2"
+    },
+    {
+     "section": "ai",
+     "category": "產業與投資",
+     "title": "OpenAI 反告蘋果，指控竊取硬體機密並施壓共同供應商",
+     "anchor": "ai-3"
+    }
+   ]
+  },
+  {
    "date": "2026-11-29",
    "title": "🌏 每日早報｜2026/11/29",
    "items": [
