@@ -22,6 +22,72 @@
  },
  "days": [
   {
+   "date": "2026-12-01",
+   "title": "🌏 每日早報｜2026/12/01",
+   "items": [
+    {
+     "section": "world",
+     "category": "台灣與亞太",
+     "title": "中朝同步宣布：金正恩應習近平邀請將對中國進行「國事訪問」，北京首度以此規格接待",
+     "anchor": "world-1"
+    },
+    {
+     "section": "world",
+     "category": "台灣與亞太",
+     "title": "杜特蒂在國際刑事法院開審時對三項危害人類罪全部不認罪",
+     "anchor": "world-2"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "法國前總統薩科吉利比亞政治獻金案上訴被駁回，維持五年徒刑，將上訴至最高法院",
+     "anchor": "world-3"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "喬治亞數萬人在提比里斯遊行，紀念入歐進程凍結兩週年，要求恢復入盟談判並重新選舉",
+     "anchor": "world-4"
+    },
+    {
+     "section": "markets",
+     "category": "美股",
+     "title": "美股 11 月最後一天收高，但標普與那斯達克寫下 2008 年以來最差的 11 月",
+     "anchor": "markets-1"
+    },
+    {
+     "section": "markets",
+     "category": "台股",
+     "title": "台股選後大漲 1,811 點、收 41,119 點，史上第四大漲點；外資終結連十賣，MSCI 尾盤爆量",
+     "anchor": "markets-2"
+    },
+    {
+     "section": "markets",
+     "category": "產業與個股",
+     "title": "Anthropic 股價單日大漲約 16% 收 106.45 美元，上市後首度站上 100 美元；MSCI 納入成分股",
+     "anchor": "markets-3"
+    },
+    {
+     "section": "ai",
+     "category": "研究與安全",
+     "title": "Anthropic 延後下一代模型預訓練至少六週，阿莫代呼籲國會立法限制「AI 打造 AI」",
+     "anchor": "ai-1"
+    },
+    {
+     "section": "ai",
+     "category": "晶片與算力",
+     "title": "亞馬遜將自 2027 年底起對外銷售 Trainium AI 晶片系統，正面挑戰輝達",
+     "anchor": "ai-2"
+    },
+    {
+     "section": "ai",
+     "category": "模型與產品",
+     "title": "蘋果與 AP、BBC、CNN 等新聞機構達成合作，Siri AI 回答將引用新聞並附來源連結",
+     "anchor": "ai-3"
+    }
+   ]
+  },
+  {
    "date": "2026-11-30",
    "title": "🌏 每日早報｜2026/11/30",
    "items": [
