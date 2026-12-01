@@ -22,6 +22,78 @@
  },
  "days": [
   {
+   "date": "2026-12-02",
+   "title": "🌏 每日早報｜2026/12/02",
+   "items": [
+    {
+     "section": "world",
+     "category": "台灣與亞太",
+     "title": "金正恩搭專列抵達北京展開首次國事訪問，與習近平在人民大會堂會面",
+     "anchor": "world-1"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "俄羅斯以飛彈與無人機大規模空襲基輔等地，至少 5 人死亡，英國大使官邸受損",
+     "anchor": "world-2"
+    },
+    {
+     "section": "world",
+     "category": "全球經濟與市場",
+     "title": "伊朗稱三艘油輪駛離荷莫茲海峽時觸雷，國際油價單日大漲近 5%",
+     "anchor": "world-3"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "塞爾維亞學生運動正式推派化學教授薩伊契奇參選 12/27 總統大選，執政黨考慮杯葛",
+     "anchor": "world-4"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "甘比亞 12/5 總統大選，總統巴羅尋求第三任期，物價與停電成選民焦點",
+     "anchor": "world-5"
+    },
+    {
+     "section": "markets",
+     "category": "美股",
+     "title": "美股 12 月首日收高，AI 與半導體股領漲，那斯達克漲 1.31%",
+     "anchor": "markets-1"
+    },
+    {
+     "section": "markets",
+     "category": "台股",
+     "title": "台股連四紅、盤中一度站上 42,000 點，收漲 420 點至 41,540 點；外資連二買",
+     "anchor": "markets-2"
+    },
+    {
+     "section": "markets",
+     "category": "產業與個股",
+     "title": "黃仁勳接受眾院閉門問詢：輝達遵守出口法規、不認為 Alice Huang 是中國間諜；川普稱「我們阻止了市場崩盤」",
+     "anchor": "markets-3"
+    },
+    {
+     "section": "ai",
+     "category": "晶片與算力",
+     "title": "AWS re:Invent：Trainium4 算力目標上調至 Trainium3 的 10 倍，未來兩年再增 200 萬顆輝達 GPU",
+     "anchor": "ai-1"
+    },
+    {
+     "section": "ai",
+     "category": "模型與產品",
+     "title": "AWS 與 Anthropic 宣布企業可首度在自家資料中心部署 Claude",
+     "anchor": "ai-2"
+    },
+    {
+     "section": "ai",
+     "category": "產業與投資",
+     "title": "Fortune：OpenAI 俄亥俄州資料中心恐須填埋 417 條溪流與 16 處濕地",
+     "anchor": "ai-3"
+    }
+   ]
+  },
+  {
    "date": "2026-12-01",
    "title": "🌏 每日早報｜2026/12/01",
    "items": [
