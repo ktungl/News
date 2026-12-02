@@ -22,6 +22,90 @@
  },
  "days": [
   {
+   "date": "2026-12-03",
+   "title": "🌏 每日早報｜2026/12/03",
+   "items": [
+    {
+     "section": "world",
+     "category": "全球經濟與市場",
+     "title": "「股神」巴菲特辭世，享壽 96 歲；波克夏宣布消息，各界領袖致哀",
+     "anchor": "world-1"
+    },
+    {
+     "section": "world",
+     "category": "台灣與亞太",
+     "title": "習近平與金正恩會談後稱達成「新的重要共識」，擴大高層往來與務實合作；雙方公開內容均未提核問題",
+     "anchor": "world-2"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "伊朗革命衛隊再稱兩艘油輪在荷莫茲海峽觸雷，布蘭特原油升至約 95～96 美元",
+     "anchor": "world-3"
+    },
+    {
+     "section": "world",
+     "category": "貿易、關稅與供應鏈",
+     "title": "輝達法務長蒂特接受眾院閉門問詢；美國司法部長稱輝達並非非法晶片銷售調查對象",
+     "anchor": "world-4"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "西班牙桑切斯辭去社會黨總書記、不接任國會議員；國會 12/23 召開，費霍組閣投票可能落在明年 1 月",
+     "anchor": "world-5"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "奈及利亞 2027 大選前哨戰：反對派領袖歐比稱選委會「操弄大師」，選委會主席回應「不會被恫嚇」",
+     "anchor": "world-6"
+    },
+    {
+     "section": "markets",
+     "category": "美股",
+     "title": "美股漲跌互見：道瓊連七漲，那斯達克跌 0.45%，輝達、Alphabet 走弱",
+     "anchor": "markets-1"
+    },
+    {
+     "section": "markets",
+     "category": "台股",
+     "title": "台股盤中大漲逾千點後翻黑，收跌 288 點至 41,252 點；台積電逆勢漲 30 元",
+     "anchor": "markets-2"
+    },
+    {
+     "section": "markets",
+     "category": "產業與個股",
+     "title": "輝達股價下挫：國會問詢、司法部傳票與中國客戶轉向國產晶片等消息同時發酵",
+     "anchor": "markets-3"
+    },
+    {
+     "section": "ai",
+     "category": "晶片與算力",
+     "title": "輝達與 SpaceX 發表太空版 AI 機櫃 Kyber Galaxy，計畫 2027 年起送上軌道",
+     "anchor": "ai-1"
+    },
+    {
+     "section": "ai",
+     "category": "模型與產品",
+     "title": "亞馬遜發布 1.1 兆參數開放權重模型 Ergo，主打程式與代理任務",
+     "anchor": "ai-2"
+    },
+    {
+     "section": "ai",
+     "category": "產業與投資",
+     "title": "蘋果申請修訂對 OpenAI 的營業秘密訴訟，主張遭竊的營業秘密從 104 項擴大到至少 481 項",
+     "anchor": "ai-3"
+    },
+    {
+     "section": "ai",
+     "category": "研究與安全",
+     "title": "資安公司揭露 TrojanPony 攻擊：GitHub 上假冒的 Claude Code 技能藏有 Windows 密碼竊取程式",
+     "anchor": "ai-4"
+    }
+   ]
+  },
+  {
    "date": "2026-12-02",
    "title": "🌏 每日早報｜2026/12/02",
    "items": [
