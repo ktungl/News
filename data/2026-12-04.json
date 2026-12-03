@@ -1,0 +1,542 @@
+{
+  "date": "2026-12-04",
+  "title": "🌏 每日早報｜2026/12/04",
+  "generated_at": "2026-12-04T07:30:00+08:00",
+  "sections": [
+    {
+      "id": "world",
+      "name": "國際新聞",
+      "items": [
+        {
+          "title": "黃仁勳出席參院銀行委員會公開聽證：否認輝達違反出口管制，兩黨議員輪番質疑",
+          "category": "貿易、關稅與供應鏈",
+          "summary": "輝達執行長黃仁勳 12/3 以唯一證人身分出席參院銀行委員會「保護美國 AI 優勢：美國出口管制監督」聽證。他表示出口合規對國家安全至關重要，否認輝達把受管制晶片賣給明知會轉運到中國的客戶；被問到是否認為輝達違反出口管制法時，他回答「沒有」。他在開場陳述中承認，直到最近才看清輝達在地緣政治中的位置，公司正加強防範晶片轉運。議員追問部分 Blackwell 晶片流入中國的報導，黃仁勳表示公司正在調查，並會配合執法單位；許多提問也圍繞他與 Megaspeed 前主管 Alice Huang 的關係。共和黨參議員班克斯稱他的證詞「矛盾太多」，民主黨首席議員華倫則警告他可能面臨民事或刑事責任。",
+          "why": "聽證結果可能推動國會制定更嚴格的晶片出口規範，影響輝達的中國業務與台灣 AI 供應鏈。",
+          "glossary": [
+            {
+              "term": "參院銀行委員會",
+              "def": "美國參議院負責金融、住宅與出口管制等事務的常設委員會。"
+            },
+            {
+              "term": "Blackwell",
+              "def": "輝達的一代資料中心 GPU 架構，屬受美國出口管制的高階 AI 晶片。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "CNBC: Nvidia CEO Jensen Huang Senate testimony recap",
+              "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html"
+            },
+            {
+              "title": "NPR: Nvidia CEO Jensen Huang testifies to Senate committee",
+              "url": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing"
+            },
+            {
+              "title": "CBS News: Jensen Huang faces blistering questions on chip scandal from skeptical senators",
+              "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/"
+            },
+            {
+              "title": "Fox Business: Jensen Huang faces Senate Banking Committee hearing over China chip scandal",
+              "url": "https://www.foxbusiness.com/politics/nvidia-ceo-jensen-huangs-senate-testimony-raises-questions-about-possible-legal-fallout"
+            }
+          ]
+        },
+        {
+          "title": "俄羅斯連續第三天白天空襲基輔，購物中心遭擊中至少 4 人死亡；德國召見俄國大使",
+          "category": "國際政治與地緣",
+          "summary": "俄軍 12/3 再度在白天空襲基輔，一枚飛彈擊中北部奧博隆區一處購物中心屋頂。基輔市長克里契科表示至少 4 人死亡、7 人受傷，另有報導稱死亡 5 人。這是基輔連續第三天遭白天空襲，三天累計至少 20 人死亡，國家歌劇院、圖書館與德國大使館也遭波及；德國大使館表示沒有館員受傷，將加強安全並繼續運作。德國外長瓦德富爾在瑞士出席歐安組織部長會議時宣布召見俄國駐德大使，國防部長皮斯托留斯則稱此舉「危險、具挑釁性且無法接受」。",
+          "why": "外國使館受損使衝突外交層面升高，也牽動歐洲對烏克蘭防空援助的力度。",
+          "glossary": [
+            {
+              "term": "召見大使",
+              "def": "一國外交部約見他國駐使表達抗議，是常見的外交抗議手段。"
+            },
+            {
+              "term": "歐安組織（OSCE）",
+              "def": "歐洲安全與合作組織，涵蓋歐洲、北美與中亞國家的區域安全組織。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "RTÉ: Kyiv shopping centre hit after days of deadly strikes",
+              "url": "https://www.rte.ie/news/world/2026/1203/1601518-ukraine-russia-strike/"
+            },
+            {
+              "title": "Meduza: Russia strikes Kyiv in daylight for a third straight day",
+              "url": "https://meduza.io/en/feature/2026/12/04/russia-strikes-kyiv-in-daylight-for-a-third-straight-day-hitting-a-mall-the-national-opera-a-library-and-the-german-embassy"
+            },
+            {
+              "title": "Kuwait Times: Russian strike on Kyiv mall kills 4",
+              "url": "https://kuwaittimes.com/article/54893/top-stories/russian-strike-on-kyiv-mall-kills-4/"
+            }
+          ]
+        },
+        {
+          "title": "載運移民船隻在茅利塔尼亞外海翻覆，至少 224 人罹難",
+          "category": "國際政治與地緣",
+          "summary": "一艘從塞內加爾達卡地區漁村巴爾尼出發、要前往西班牙加那利群島的移民船，在茅利塔尼亞北部港市努瓦迪布附近翻覆。巴爾尼市長辦公室官員告訴 BBC，船上 395 人中至少 224 人死亡、171 人生還；另有塞內加爾媒體引述領事來源，稱船上約 314 人、死亡或失蹤約 150 人。國際移民組織（IOM）引述倖存者說，船隻出發六天後食物和飲水就已耗盡。聯合國難民署統計，11 月前 12 天抵達加那利群島的移民超過 8,200 人，是去年整個 11 月的三倍。（註：死亡與船上人數各方說法不一。）",
+          "why": "大西洋航線移民人數激增、死亡事故頻傳，對西班牙與歐盟的移民政策形成壓力。",
+          "glossary": [
+            {
+              "term": "大西洋航線",
+              "def": "從西非沿岸乘船前往加那利群島的移民路線，海象惡劣、航程長，風險極高。"
+            },
+            {
+              "term": "國際移民組織（IOM）",
+              "def": "聯合國體系下處理移民議題的政府間組織。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "3News: At least 224 migrants die as boat from Senegal capsizes off Mauritania",
+              "url": "https://3news.com/news/world/mauritania-migrant-boat-capsize-224-dead"
+            },
+            {
+              "title": "LBC: More than 200 migrants die as Senegal boat sinks off Mauritania",
+              "url": "https://www.lbc.co.uk/article/hundreds-dead-migrant-boat-sinks-senegal-5HjdnsJ_2/"
+            },
+            {
+              "title": "Vatican News: Over 200 migrants drown in boat sinking off Mauritania",
+              "url": "https://www.vaticannews.va/en/world/news/2026-12/senegal-mauritania-migrant-boat-tragedy-europe-atlantic.html"
+            }
+          ]
+        },
+        {
+          "title": "哥白尼初步數據：11 月全球均溫比工業化前高約 2.05°C，單月首次突破 2°C",
+          "category": "ESG／氣候與歐盟法規",
+          "summary": "歐盟哥白尼氣候變遷服務的初步每日數據顯示，2026 年 11 月全球平均地表氣溫比 1850–1900 年工業化前基準高約 2.05°C，是有紀錄以來第一個超過 2°C 的月份，比先前最暖月份高出約 0.27°C。報導將這次升溫連結到強烈聖嬰現象；哥白尼首席氣候科學家表示，一般聖嬰約增溫 0.2°C，這次的影響可能達兩倍。11 月下旬有 15～16 天達到或超過 2°C 門檻。（註：以上為初步數據，正式數字以哥白尼月報為準。）",
+          "why": "單月均溫超過《巴黎協定》2°C 上限的心理關卡，雖不等於長期平均已超標，仍凸顯減碳進度落後。",
+          "glossary": [
+            {
+              "term": "工業化前基準",
+              "def": "氣候科學常用 1850–1900 年的平均氣溫，作為衡量全球暖化幅度的基準。"
+            },
+            {
+              "term": "聖嬰現象（El Niño）",
+              "def": "赤道東太平洋海溫異常偏高的現象，通常會推升全球均溫。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Scientific American: November just 'shattered' another dire temperature record",
+              "url": "https://www.scientificamerican.com/article/november-just-shattered-another-dire-temperature-record-the-first-month-above-2-degrees-c-of-warming/"
+            },
+            {
+              "title": "Nature World News: November 2026 Ran About 2°C Above Pre-Industrial Levels",
+              "url": "https://www.natureworldnews.com/articles/74215/20261203/november-2026-ran-about-2c-above-pre-industrial-levels-preliminary-copernicus-data-show.htm"
+            }
+          ]
+        },
+        {
+          "title": "尼泊爾宣告 8 月洪災 3,915 名失蹤者死亡，官方死亡人數升至 5,366 人",
+          "category": "台灣與亞太",
+          "summary": "尼泊爾國家減災管理局 12/3 宣布，8 月嚴重洪災後列為失蹤的 3,915 人正式宣告死亡，包括 3,292 名尼泊爾人與來自 19 國的 623 名外籍人士，官方死亡人數因此升至 5,366 人。政府先前修法，原本規定失蹤滿 12 年才能宣告死亡，修法後可在與家屬、地方政府與外國使館查核後宣告。家屬取得死亡證明後，才能申領補償、保險並繼承財產。目前只有 112 具尼泊爾籍遺體完成身分辨識，其餘多埋在南部的臨時墓地；有外籍失蹤者家屬對當局停止搜尋表示失望。",
+          "why": "大規模宣告死亡讓家屬能取得補償，也凸顯南亞在極端氣候災害下的救災與重建壓力。",
+          "glossary": [
+            {
+              "term": "死亡宣告",
+              "def": "在無法尋獲遺體時，由政府或法院依法認定失蹤者死亡的程序。"
+            },
+            {
+              "term": "死亡證明",
+              "def": "證明個人死亡的官方文件，是辦理保險理賠、繼承等手續的必要文件。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "CBC/AP: Nepal declares thousands missing in August floods dead",
+              "url": "https://www.cbc.ca/news/world/nepal-death-certificates-9.7446057"
+            },
+            {
+              "title": "Business Today: Nepal floods: 3,915 missing people declared dead, including 623 foreign nationals",
+              "url": "https://www.businesstoday.in/world/story/nepal-floods-3915-missing-people-declared-dead-including-623-foreign-nationals-571014-2026-12-03"
+            },
+            {
+              "title": "SANA: Nepal declares 3,915 missing dead, raising flood toll to 5,366",
+              "url": "https://sana.sy/en/international/2364202/"
+            }
+          ]
+        },
+        {
+          "title": "甘比亞大選 12/5 投票：競選活動結束，民調顯示巴羅與兩名反對派領袖差距不大",
+          "category": "國際政治與地緣",
+          "summary": "甘比亞 12/5 總統大選的正式競選期於 12/3 結束。尋求第三任期的總統巴羅結束九天巡迴、返回首都班珠爾造勢，並抨擊反對派結盟、呼籲選後避免暴力。主要對手、聯合民主黨（UDP）的達博已在 11/29 結束鄉間巡迴；年輕選民支持度高的班蘇達則代表「2026 聯盟」參選。11/30 晚間，巴羅車隊經過 UDP 在布里卡馬的集會時雙方支持者爆發衝突，選委會稱這違反候選人簽署的和平協議。民調差異很大：公民團體民調為巴羅 28%、達博 25%、班蘇達 24%，另一份民調則是巴羅 37.9% 大幅領先。",
+          "why": "反對派分裂與民調分歧，使這場選舉成為觀察甘比亞民主轉型能否延續的關鍵。",
+          "glossary": [
+            {
+              "term": "聯合民主黨（UDP）",
+              "def": "甘比亞主要反對黨，由資深政治人物達博領導。"
+            },
+            {
+              "term": "和平協議",
+              "def": "候選人在選前簽署、承諾約束支持者避免暴力的協定。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "allAfrica: Discontent Runs High, but the Gambia's Election May Still Give Barrow a Third Term",
+              "url": "https://allafrica.com/stories/202612030030.html"
+            },
+            {
+              "title": "Rio Times: Gambia Opposition Leader Ends Rural Tour",
+              "url": "https://riotimesonline.com/gambia-darboe-ends-rural-tour-before-5-december-vote"
+            },
+            {
+              "title": "Gambia Journal: Barrow Takes Aim at Opposition Coalition",
+              "url": "https://gambiaj.com/news/politics/barrow-takes-aim-at-opposition-coalition-mocks-darboe-bensouda-yanks-and-manneh/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "股市觀察（美股・台股）",
+      "items": [
+        {
+          "title": "美股漲跌互見：道瓊結束七連漲，那斯達克漲約 0.3%，資安股大漲",
+          "category": "美股",
+          "summary": "美股 12/3 收盤漲跌互見。道瓊工業指數跌約 0.2% 至約 51,157 點，結束自 2025 年 5 月以來最長的連漲，Salesforce 下跌 4.9% 拖累指數；標普 500 指數小漲約 0.05%～0.06%，收約 7,405 點；那斯達克指數漲約 0.3% 至約 24,773 點。資安股在政府加密警示帶動下大漲，Palo Alto Networks 與 Zscaler 都漲逾 14%；輝達在黃仁勳出席參院聽證後跌 0.8%。",
+          "why": "資金從加密資產流向資安類股，顯示市場對 AI 帶來的資安風險高度敏感，類股表現分歧明顯。",
+          "glossary": [
+            {
+              "term": "標普 500 指數",
+              "def": "由美國 500 家大型上市公司組成的股價指數，常被視為美股大盤指標。"
+            },
+            {
+              "term": "資安股",
+              "def": "提供網路安全產品與服務的公司股票，例如防火牆、端點防護與雲端安全業者。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Yahoo Finance: Stock market today: Dow slips, S&P 500 and Nasdaq edge higher",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html"
+            },
+            {
+              "title": "Kiplinger: Dow Snaps Win Streak as Salesforce, Nvidia Drop",
+              "url": "https://www.kiplinger.com/investing/stocks/dow-snaps-winning-streak-as-salesforce-nvidia-tumble-stock-market-today"
+            },
+            {
+              "title": "investingLive: Nasdaq leads mixed US stock close as Nvidia slips",
+              "url": "https://investinglive.com/stocks/nasdaq-leads-mixed-us-stock-close-as-nvidia-slips/"
+            },
+            {
+              "title": "Motley Fool: Stock Market Today, Dec. 3: Cybersecurity Stocks Soar as Nvidia Faces Congress",
+              "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/"
+            }
+          ]
+        },
+        {
+          "title": "台股強彈 791 點收 42,043 點，外資回補約 363 億元；台積電僅漲 5 元",
+          "category": "台股",
+          "summary": "台股 12/3 盤中一度下探 41,034 點，之後在日韓股市走強帶動下翻揚，終場上漲 791.08 點（+1.92%），收 42,043.09 點。台積電上漲 5 元收 2,315 元，漲幅 0.22%，與前一天台積電大漲、大盤收黑的走勢正好相反。三大法人合計買超約 526 億元，其中外資買超約 363.2 億元、投信約 91 億元、自營商約 72 億元；外資在台積電則小幅賣超。成交金額約 7,592 億～7,798 億元，比前一天明顯萎縮，分析師認為追價仍偏保守。",
+          "why": "外資大幅回補、漲勢擴散到台積電以外的個股，顯示資金重新回到中小型與其他權值股。",
+          "glossary": [
+            {
+              "term": "買超",
+              "def": "買進金額大於賣出金額，代表該法人淨買入。"
+            },
+            {
+              "term": "成交金額",
+              "def": "當日市場所有股票成交的總金額，可反映市場熱度。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Yahoo 新聞：台股強彈近800點收在42043點 台積電漲5元",
+              "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%BC%B7%E5%BD%88%E8%BF%91800%E9%BB%9E%E6%94%B6%E5%9C%A842043%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%BC%B25%E5%85%83-054726960.html"
+            },
+            {
+              "title": "Yahoo 新聞：台積電只漲5元 大盤卻狂飆791點 外資回補363億",
+              "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%8F%AA%E6%BC%B25%E5%85%83-%E5%A4%A7%E7%9B%A4%E5%8D%BB%E7%8B%82%E9%A3%86791%E9%BB%9E-%E5%A4%96%E8%B3%87%E5%9B%9E%E8%A3%9C363%E5%84%84-084205420.html"
+            },
+            {
+              "title": "聯合新聞網：台股處在反彈初步滿足點位置 分析師喊買這幾檔",
+              "url": "https://udn.com/news/story/7251/9918127"
+            }
+          ]
+        },
+        {
+          "title": "美國政府警示 AI 研究影響現行加密技術：比特幣重挫約 10%～12%，資安股飆升",
+          "category": "產業與個股",
+          "summary": "美國國安局（NSA）、網路安全暨基礎設施安全局（CISA）與白宮國家網路總監辦公室 12/2 發表聯合聲明，指 AI 公司發現部分現行加密技術存在弱點、但不構成立即威脅，並呼籲加速轉向後量子加密。比特幣 12/3 跌約 10%～12%，一度跌破 51,000 美元，回到 2024 年 8 月以來的低點；持有大量比特幣的 Strategy 股價跌 15%，Coinbase、Robinhood 也走低。資安股則大漲，CrowdStrike、Cloudflare 漲逾 13%，資安 ETF 漲幅約 6%～13%。（註：各來源報導的跌幅與漲幅數字不一，此處以區間呈現。）",
+          "why": "加密技術是加密貨幣與金融系統的安全基礎，市場重新評估相關風險，資金快速在資產間移動。",
+          "glossary": [
+            {
+              "term": "後量子加密",
+              "def": "設計來抵抗量子電腦攻擊的新一代加密演算法，美國已制定 ML-KEM 等標準。"
+            },
+            {
+              "term": "ETF",
+              "def": "指數股票型基金，追蹤特定指數或產業的投資工具，可在股市交易。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Yahoo Finance: Bitcoin crash nears $1.5T wipeout as Washington and Big Tech sound an encryption alarm",
+              "url": "https://finance.yahoo.com/markets/article/bitcoin-crashes-to-a-two-year-low-as-washington-and-big-tech-sounds-an-encryption-alarm-140327203.html"
+            },
+            {
+              "title": "Benzinga: Bitcoin Crash Hits Crypto Stocks; Cyber, Quantum Names Jump",
+              "url": "https://www.benzinga.com/crypto/cryptocurrency/26/12/63827526/bitcoin-crash-crypto-stocks-cybersecurity-quantum-rally-encryption"
+            },
+            {
+              "title": "StockAnalysis: Bitcoin falls 10% and cybersecurity stocks jump as Big Tech urges a fast switch to post-quantum encryption",
+              "url": "https://stockanalysis.com/news/bitcoin-sinks-cybersecurity-stocks-jump-big-tech-encryption/"
+            }
+          ]
+        }
+      ],
+      "mood": "分歧輪動：加密資產重挫、資安股飆升，台股外資回補強彈",
+      "outlook": "美股在多空消息交錯下漲跌互見：道瓊結束連漲，那斯達克靠資安股撐盤，輝達聽證後股價小跌。政府的加密警示使比特幣與加密概念股重挫，資金轉向資安類股，短期波動可能持續。台股外資大舉回補、指數強彈，但成交量萎縮，追價力道有待觀察。美國 11 月非農就業報告於台北時間今晚公布，將影響市場對聯準會 12/8–9 會議的預期；黃仁勳聽證後，晶片出口管制是否收緊仍是半導體股焦點。以上僅整理市場資訊與各方觀點，不構成投資建議。"
+    },
+    {
+      "id": "ai",
+      "name": "AI 科技發展",
+      "items": [
+        {
+          "title": "美國國安局等三機構聯合聲明：AI 公司發現部分加密技術弱點，促加速轉向後量子加密；Anthropic 等八家業者聯署支持",
+          "category": "研究與安全",
+          "summary": "美國國安局、CISA 與白宮國家網路總監辦公室 12/2 聯合聲明指出，前沿 AI 公司私下揭露了影響部分現行加密技術的發現，但判斷這些進展「不構成立即且廣泛的威脅」。國安局同時發布七頁指引〈推動後量子的立即行動〉，列出六項依序執行的措施，沒有設定新的期限。亞馬遜、Anthropic、蘋果、Cloudflare、Google、微軟、OpenAI 與甲骨文八家公司聯署聲明，呼籲儘快完成遷移。Anthropic 11/30 曾發表四篇晶格密碼學論文，並表示結果對現行系統「沒有實際影響」；但 VentureBeat 指出，目前不清楚政府警示是否與這些論文有關。兩份文件都沒有點名具體公司、演算法或發現內容，也沒有宣稱任何演算法遭破解。",
+          "why": "AI 開始被用於密碼學研究，可能縮短加密系統的安全年限，政府與企業的資安升級時程勢必提前。",
+          "glossary": [
+            {
+              "term": "晶格密碼學",
+              "def": "以高維晶格數學難題為基礎的加密方法，是多數後量子加密標準的根基。"
+            },
+            {
+              "term": "CNSA 2.0",
+              "def": "美國國安局針對國家安全系統訂定的新一代加密演算法套件，要求逐步採用後量子演算法。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "CBC: AI giants, tech companies urge organizations to adopt post-quantum cryptography 'as soon as possible'",
+              "url": "https://www.cbc.ca/news/world/us-ai-tech-cryptography-joint-warning-9.7446062"
+            },
+            {
+              "title": "VentureBeat: NSA cites AI discoveries in encryption warning",
+              "url": "https://venturebeat.com/security/nsa-cites-ai-discoveries-in-encryption-warning-as-a-cryptographer-says-the-threat-may-not-require-quantum-computers"
+            },
+            {
+              "title": "SecureWorld: Post-Quantum Cryptography: Decoding the NSA's AI Warning",
+              "url": "https://www.secureworld.io/industry-news/post-quantum-cryptography-nsa-ai-warning"
+            }
+          ]
+        },
+        {
+          "title": "OpenAI 將個人代理助理 Dots 開放給全球 ChatGPT Plus 用戶",
+          "category": "模型與產品",
+          "summary": "OpenAI 12/2 宣布，個人 AI 代理助理 Dots 開始分階段開放給全球 ChatGPT Plus 用戶，同時擴及 Pro、Business 等方案，企業版預設啟用，並開放歐洲經濟區、英國與瑞士使用。Dots 9 月起先在較高價方案推出，能在對話之外持續運作，可透過 ChatGPT、Slack 與 Apple CarPlay 使用；在美國，Plus 與 Pro 用戶還能經使用者同意後，透過 ChatGPT Wallet 代為購物。OpenAI 尚未公布 Plus 用戶的使用額度，也還沒有說明為 Dots 提供專屬電子郵件地址等功能的上線時間。",
+          "why": "代理助理從高價方案下放到大眾方案，代表 AI 從聊天工具走向能主動執行任務的個人助理，隱私與授權問題也隨之受到關注。",
+          "glossary": [
+            {
+              "term": "AI 代理（agent）",
+              "def": "能依使用者目標自主規劃並執行多步驟任務的 AI 系統，例如訂位、購物或整理信件。"
+            },
+            {
+              "term": "分階段推出",
+              "def": "新功能先開放給部分用戶，再逐步擴大範圍的上線方式。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "OpenAI: Bringing dots to more people in ChatGPT",
+              "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+            },
+            {
+              "title": "9to5Mac: OpenAI just made ChatGPT Dots way more affordable while vastly expanding availability",
+              "url": "https://9to5mac.com/2026/12/02/openai-just-made-chatgpt-dots-way-more-affordable-while-vastly-expanding-availability/"
+            },
+            {
+              "title": "TechRepublic: OpenAI Brings 'Dots' to ChatGPT Plus Users Worldwide",
+              "url": "https://www.techrepublic.com/article/news-openai-dots-chatgpt-plus/"
+            }
+          ]
+        },
+        {
+          "title": "前 Google 首席科學家迪恩創辦的 Discovery Loop 募得 12 億美元種子輪",
+          "category": "產業與投資",
+          "summary": "前 Google 首席科學家傑夫・迪恩離開 Google 後創辦的 AI 研究新創 Discovery Loop，12/2 宣布完成 12 億美元種子輪融資，由 Radical Ventures 與 Khosla Ventures 領投，Lightspeed、Kleiner Perkins、Alphabet 等參與。共同創辦人包括 Sanjay Ghemawat、Quoc Le 與 Oriol Vinyals，Alphabet 將擔任初期的非獨家算力夥伴。公司目標是以 AI 自動化 AI 與科學研究，但尚未公布產品細節與估值；迪恩稱團隊人均生產力至少是他處的 10 倍。（註：生產力數字為公司自述；市場流傳的估值說法未獲公司證實。）",
+          "why": "頂尖 AI 研究者自立門戶並獲巨額種子資金，顯示資本持續押注「用 AI 加速研究」的路線。",
+          "glossary": [
+            {
+              "term": "種子輪",
+              "def": "新創公司最早期的融資階段，通常金額較小；本案規模遠超一般水準。"
+            },
+            {
+              "term": "算力夥伴",
+              "def": "提供新創公司訓練與執行 AI 模型所需運算資源的合作企業。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "TechCrunch: Jeff Dean's new startup Discovery Loop raises whopping $1.2B seed",
+              "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/"
+            },
+            {
+              "title": "Axios: Discovery Loop, founded by ex-Google AI researchers, raises $1.2 billion",
+              "url": "https://www.axios.com/2026/12/02/discovery-loop-google-jeff-dean"
+            },
+            {
+              "title": "TechTimes: Jeff Dean's Discovery Loop Raises Over $1B Seed on Self-Reported 10x AI Productivity Claim",
+              "url": "https://www.techtimes.com/articles/332108/20261203/jeff-deans-discovery-loop-raises-over-1b-seed-self-reported-10x-ai-productivity-claim.htm"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "observation": "美國政府一紙加密警示同時撼動了加密貨幣與資安股：比特幣重挫、資安股飆升，顯示 AI 的影響已從生產力題材延伸到金融基礎設施的安全。黃仁勳在參院否認違法，但兩黨質疑未減，晶片出口管制仍可能收緊。\n\n國際上，基輔連續遭白天空襲、移民船慘劇與 11 月均溫首破 2°C，凸顯戰爭、移民與氣候三重壓力；尼泊爾與甘比亞的消息則提醒，災後重建與民主選舉同樣考驗各國治理能力。\n\n今日可關注：台北時間今晚公布的美國 11 月非農就業、甘比亞 12/5 總統大選投票，以及下週聯準會 12/8–9 利率會議。",
+  "sources": [
+    {
+      "title": "CNBC: Nvidia CEO Jensen Huang Senate testimony recap",
+      "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html"
+    },
+    {
+      "title": "NPR: Nvidia CEO Jensen Huang testifies to Senate committee",
+      "url": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing"
+    },
+    {
+      "title": "CBS News: Jensen Huang faces blistering questions on chip scandal from skeptical senators",
+      "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/"
+    },
+    {
+      "title": "Fox Business: Jensen Huang faces Senate Banking Committee hearing over China chip scandal",
+      "url": "https://www.foxbusiness.com/politics/nvidia-ceo-jensen-huangs-senate-testimony-raises-questions-about-possible-legal-fallout"
+    },
+    {
+      "title": "RTÉ: Kyiv shopping centre hit after days of deadly strikes",
+      "url": "https://www.rte.ie/news/world/2026/1203/1601518-ukraine-russia-strike/"
+    },
+    {
+      "title": "Meduza: Russia strikes Kyiv in daylight for a third straight day",
+      "url": "https://meduza.io/en/feature/2026/12/04/russia-strikes-kyiv-in-daylight-for-a-third-straight-day-hitting-a-mall-the-national-opera-a-library-and-the-german-embassy"
+    },
+    {
+      "title": "Kuwait Times: Russian strike on Kyiv mall kills 4",
+      "url": "https://kuwaittimes.com/article/54893/top-stories/russian-strike-on-kyiv-mall-kills-4/"
+    },
+    {
+      "title": "3News: At least 224 migrants die as boat from Senegal capsizes off Mauritania",
+      "url": "https://3news.com/news/world/mauritania-migrant-boat-capsize-224-dead"
+    },
+    {
+      "title": "LBC: More than 200 migrants die as Senegal boat sinks off Mauritania",
+      "url": "https://www.lbc.co.uk/article/hundreds-dead-migrant-boat-sinks-senegal-5HjdnsJ_2/"
+    },
+    {
+      "title": "Vatican News: Over 200 migrants drown in boat sinking off Mauritania",
+      "url": "https://www.vaticannews.va/en/world/news/2026-12/senegal-mauritania-migrant-boat-tragedy-europe-atlantic.html"
+    },
+    {
+      "title": "Scientific American: November just 'shattered' another dire temperature record",
+      "url": "https://www.scientificamerican.com/article/november-just-shattered-another-dire-temperature-record-the-first-month-above-2-degrees-c-of-warming/"
+    },
+    {
+      "title": "Nature World News: November 2026 Ran About 2°C Above Pre-Industrial Levels",
+      "url": "https://www.natureworldnews.com/articles/74215/20261203/november-2026-ran-about-2c-above-pre-industrial-levels-preliminary-copernicus-data-show.htm"
+    },
+    {
+      "title": "CBC/AP: Nepal declares thousands missing in August floods dead",
+      "url": "https://www.cbc.ca/news/world/nepal-death-certificates-9.7446057"
+    },
+    {
+      "title": "Business Today: Nepal floods: 3,915 missing people declared dead, including 623 foreign nationals",
+      "url": "https://www.businesstoday.in/world/story/nepal-floods-3915-missing-people-declared-dead-including-623-foreign-nationals-571014-2026-12-03"
+    },
+    {
+      "title": "SANA: Nepal declares 3,915 missing dead, raising flood toll to 5,366",
+      "url": "https://sana.sy/en/international/2364202/"
+    },
+    {
+      "title": "allAfrica: Discontent Runs High, but the Gambia's Election May Still Give Barrow a Third Term",
+      "url": "https://allafrica.com/stories/202612030030.html"
+    },
+    {
+      "title": "Rio Times: Gambia Opposition Leader Ends Rural Tour",
+      "url": "https://riotimesonline.com/gambia-darboe-ends-rural-tour-before-5-december-vote"
+    },
+    {
+      "title": "Gambia Journal: Barrow Takes Aim at Opposition Coalition",
+      "url": "https://gambiaj.com/news/politics/barrow-takes-aim-at-opposition-coalition-mocks-darboe-bensouda-yanks-and-manneh/"
+    },
+    {
+      "title": "Yahoo Finance: Stock market today: Dow slips, S&P 500 and Nasdaq edge higher",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html"
+    },
+    {
+      "title": "Kiplinger: Dow Snaps Win Streak as Salesforce, Nvidia Drop",
+      "url": "https://www.kiplinger.com/investing/stocks/dow-snaps-winning-streak-as-salesforce-nvidia-tumble-stock-market-today"
+    },
+    {
+      "title": "investingLive: Nasdaq leads mixed US stock close as Nvidia slips",
+      "url": "https://investinglive.com/stocks/nasdaq-leads-mixed-us-stock-close-as-nvidia-slips/"
+    },
+    {
+      "title": "Motley Fool: Stock Market Today, Dec. 3: Cybersecurity Stocks Soar as Nvidia Faces Congress",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/"
+    },
+    {
+      "title": "Yahoo 新聞：台股強彈近800點收在42043點 台積電漲5元",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%BC%B7%E5%BD%88%E8%BF%91800%E9%BB%9E%E6%94%B6%E5%9C%A842043%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%BC%B25%E5%85%83-054726960.html"
+    },
+    {
+      "title": "Yahoo 新聞：台積電只漲5元 大盤卻狂飆791點 外資回補363億",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%8F%AA%E6%BC%B25%E5%85%83-%E5%A4%A7%E7%9B%A4%E5%8D%BB%E7%8B%82%E9%A3%86791%E9%BB%9E-%E5%A4%96%E8%B3%87%E5%9B%9E%E8%A3%9C363%E5%84%84-084205420.html"
+    },
+    {
+      "title": "聯合新聞網：台股處在反彈初步滿足點位置 分析師喊買這幾檔",
+      "url": "https://udn.com/news/story/7251/9918127"
+    },
+    {
+      "title": "Yahoo Finance: Bitcoin crash nears $1.5T wipeout as Washington and Big Tech sound an encryption alarm",
+      "url": "https://finance.yahoo.com/markets/article/bitcoin-crashes-to-a-two-year-low-as-washington-and-big-tech-sounds-an-encryption-alarm-140327203.html"
+    },
+    {
+      "title": "Benzinga: Bitcoin Crash Hits Crypto Stocks; Cyber, Quantum Names Jump",
+      "url": "https://www.benzinga.com/crypto/cryptocurrency/26/12/63827526/bitcoin-crash-crypto-stocks-cybersecurity-quantum-rally-encryption"
+    },
+    {
+      "title": "StockAnalysis: Bitcoin falls 10% and cybersecurity stocks jump as Big Tech urges a fast switch to post-quantum encryption",
+      "url": "https://stockanalysis.com/news/bitcoin-sinks-cybersecurity-stocks-jump-big-tech-encryption/"
+    },
+    {
+      "title": "CBC: AI giants, tech companies urge organizations to adopt post-quantum cryptography 'as soon as possible'",
+      "url": "https://www.cbc.ca/news/world/us-ai-tech-cryptography-joint-warning-9.7446062"
+    },
+    {
+      "title": "VentureBeat: NSA cites AI discoveries in encryption warning",
+      "url": "https://venturebeat.com/security/nsa-cites-ai-discoveries-in-encryption-warning-as-a-cryptographer-says-the-threat-may-not-require-quantum-computers"
+    },
+    {
+      "title": "SecureWorld: Post-Quantum Cryptography: Decoding the NSA's AI Warning",
+      "url": "https://www.secureworld.io/industry-news/post-quantum-cryptography-nsa-ai-warning"
+    },
+    {
+      "title": "OpenAI: Bringing dots to more people in ChatGPT",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+    },
+    {
+      "title": "9to5Mac: OpenAI just made ChatGPT Dots way more affordable while vastly expanding availability",
+      "url": "https://9to5mac.com/2026/12/02/openai-just-made-chatgpt-dots-way-more-affordable-while-vastly-expanding-availability/"
+    },
+    {
+      "title": "TechRepublic: OpenAI Brings 'Dots' to ChatGPT Plus Users Worldwide",
+      "url": "https://www.techrepublic.com/article/news-openai-dots-chatgpt-plus/"
+    },
+    {
+      "title": "TechCrunch: Jeff Dean's new startup Discovery Loop raises whopping $1.2B seed",
+      "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/"
+    },
+    {
+      "title": "Axios: Discovery Loop, founded by ex-Google AI researchers, raises $1.2 billion",
+      "url": "https://www.axios.com/2026/12/02/discovery-loop-google-jeff-dean"
+    },
+    {
+      "title": "TechTimes: Jeff Dean's Discovery Loop Raises Over $1B Seed on Self-Reported 10x AI Productivity Claim",
+      "url": "https://www.techtimes.com/articles/332108/20261203/jeff-deans-discovery-loop-raises-over-1b-seed-self-reported-10x-ai-productivity-claim.htm"
+    }
+  ]
+}

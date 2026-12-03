@@ -22,6 +22,84 @@
  },
  "days": [
   {
+   "date": "2026-12-04",
+   "title": "🌏 每日早報｜2026/12/04",
+   "items": [
+    {
+     "section": "world",
+     "category": "貿易、關稅與供應鏈",
+     "title": "黃仁勳出席參院銀行委員會公開聽證：否認輝達違反出口管制，兩黨議員輪番質疑",
+     "anchor": "world-1"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "俄羅斯連續第三天白天空襲基輔，購物中心遭擊中至少 4 人死亡；德國召見俄國大使",
+     "anchor": "world-2"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "載運移民船隻在茅利塔尼亞外海翻覆，至少 224 人罹難",
+     "anchor": "world-3"
+    },
+    {
+     "section": "world",
+     "category": "ESG／氣候與歐盟法規",
+     "title": "哥白尼初步數據：11 月全球均溫比工業化前高約 2.05°C，單月首次突破 2°C",
+     "anchor": "world-4"
+    },
+    {
+     "section": "world",
+     "category": "台灣與亞太",
+     "title": "尼泊爾宣告 8 月洪災 3,915 名失蹤者死亡，官方死亡人數升至 5,366 人",
+     "anchor": "world-5"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "甘比亞大選 12/5 投票：競選活動結束，民調顯示巴羅與兩名反對派領袖差距不大",
+     "anchor": "world-6"
+    },
+    {
+     "section": "markets",
+     "category": "美股",
+     "title": "美股漲跌互見：道瓊結束七連漲，那斯達克漲約 0.3%，資安股大漲",
+     "anchor": "markets-1"
+    },
+    {
+     "section": "markets",
+     "category": "台股",
+     "title": "台股強彈 791 點收 42,043 點，外資回補約 363 億元；台積電僅漲 5 元",
+     "anchor": "markets-2"
+    },
+    {
+     "section": "markets",
+     "category": "產業與個股",
+     "title": "美國政府警示 AI 研究影響現行加密技術：比特幣重挫約 10%～12%，資安股飆升",
+     "anchor": "markets-3"
+    },
+    {
+     "section": "ai",
+     "category": "研究與安全",
+     "title": "美國國安局等三機構聯合聲明：AI 公司發現部分加密技術弱點，促加速轉向後量子加密；Anthropic 等八家業者聯署支持",
+     "anchor": "ai-1"
+    },
+    {
+     "section": "ai",
+     "category": "模型與產品",
+     "title": "OpenAI 將個人代理助理 Dots 開放給全球 ChatGPT Plus 用戶",
+     "anchor": "ai-2"
+    },
+    {
+     "section": "ai",
+     "category": "產業與投資",
+     "title": "前 Google 首席科學家迪恩創辦的 Discovery Loop 募得 12 億美元種子輪",
+     "anchor": "ai-3"
+    }
+   ]
+  },
+  {
    "date": "2026-12-03",
    "title": "🌏 每日早報｜2026/12/03",
    "items": [
