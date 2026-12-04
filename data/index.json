@@ -22,6 +22,78 @@
  },
  "days": [
   {
+   "date": "2026-12-05",
+   "title": "🌏 每日早報｜2026/12/05",
+   "items": [
+    {
+     "section": "world",
+     "category": "全球經濟與市場",
+     "title": "美國 11 月非農就業意外減少 6,000 人，失業率降至 4.0%；勞動力萎縮、公債殖利率走低",
+     "anchor": "world-1"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "俄羅斯薩羅夫核武研究中心彈藥廠爆炸 5 死，官方稱未外洩輻射；國際原子能總署要求說明",
+     "anchor": "world-2"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "委內瑞拉反對派領袖岡薩雷斯結束兩年流亡返國，馬查多機場迎接",
+     "anchor": "world-3"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "黎巴嫩真主黨支持者連日在貝魯特抗議，與軍警衝突；起因是內閣將爆裂物案移送司法委員會",
+     "anchor": "world-4"
+    },
+    {
+     "section": "world",
+     "category": "台灣與亞太",
+     "title": "菲律賓副總統莎拉・杜特蒂彈劾審判出庭作證，指參議員「迫害」；參院預定 12/17 表決",
+     "anchor": "world-5"
+    },
+    {
+     "section": "markets",
+     "category": "美股",
+     "title": "美股全面重挫：那斯達克跌 2.37%、標普跌 1.47%，輝達大跌約 7.8%，比特幣跌破 5 萬美元",
+     "anchor": "markets-1"
+    },
+    {
+     "section": "markets",
+     "category": "台股",
+     "title": "台股開高走低重挫 1,079 點，收 40,963 點跌破 41,000 點；外資賣超約 412 億元，台積電跌 55 元",
+     "anchor": "markets-2"
+    },
+    {
+     "section": "markets",
+     "category": "產業與個股",
+     "title": "輝達延後申報季報，揭露財報內控存在「重大缺失」，股價重挫約 7.8%",
+     "anchor": "markets-3"
+    },
+    {
+     "section": "ai",
+     "category": "產業與投資",
+     "title": "《華爾街日報》：OpenAI 年化營收停在 500 億美元，比內部目標低近 20%",
+     "anchor": "ai-1"
+    },
+    {
+     "section": "ai",
+     "category": "政策與監管",
+     "title": "比爾・蓋茲發表公開信，呼籲新國會把 AI 列為首要議題並提出 100 天、七步驟計畫",
+     "anchor": "ai-2"
+    },
+    {
+     "section": "ai",
+     "category": "晶片與算力",
+     "title": "美國晶片新規生效後，亞洲 AI 資料中心融資審查趨嚴，銀行評估出口許可風險",
+     "anchor": "ai-3"
+    }
+   ]
+  },
+  {
    "date": "2026-12-04",
    "title": "🌏 每日早報｜2026/12/04",
    "items": [
