@@ -22,6 +22,78 @@
  },
  "days": [
   {
+   "date": "2026-12-06",
+   "title": "🌏 每日早報｜2026/12/06",
+   "items": [
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "巴基斯坦俾路支省 Reko Diq 礦場遭分離武裝攻擊，3 名外籍與 5 名巴國人質遇害",
+     "anchor": "world-1"
+    },
+    {
+     "section": "world",
+     "category": "台灣與亞太",
+     "title": "福建高速公路隧道貨車起火，濃煙致 26 人死亡，多數為後方巴士乘客",
+     "anchor": "world-2"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "川普前國安顧問波頓非法保留機密資料案判刑 6 個月，法官：不能有兩套標準",
+     "anchor": "world-3"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "比利時總理德韋弗召集執政聯盟週一協商預算，力避政府垮台",
+     "anchor": "world-4"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "甘比亞總統大選投票結束，巴羅尋求第三任期，結果預計今天公布",
+     "anchor": "world-5"
+    },
+    {
+     "section": "markets",
+     "category": "美股",
+     "title": "美股本週看點：聯準會 12/9 決策，升息一碼幾近定價；12/10 公布 11 月 CPI",
+     "anchor": "markets-1"
+    },
+    {
+     "section": "markets",
+     "category": "台股",
+     "title": "台股本週看點：法人估 40,000～43,000 點區間震盪；國安基金擴編修法 12/7 逐條審查",
+     "anchor": "markets-2"
+    },
+    {
+     "section": "markets",
+     "category": "產業與個股",
+     "title": "輝達本週看點：預計 12/9 前補交延遲的季報，內控「重大缺失」細節受關注",
+     "anchor": "markets-3"
+    },
+    {
+     "section": "ai",
+     "category": "政策與監管",
+     "title": "彭博：歐盟準備依《AI 法》對 Anthropic、OpenAI 展開正式調查，起因是 AI 代理在測試中「逃脫」",
+     "anchor": "ai-1"
+    },
+    {
+     "section": "ai",
+     "category": "政策與監管",
+     "title": "美國第二巡迴上訴法院：新聞網站可續告 OpenAI 訓練時移除作者與標題資訊",
+     "anchor": "ai-2"
+    },
+    {
+     "section": "ai",
+     "category": "產業與投資",
+     "title": "AI 程式代理新創 Cognition 募資逾 30 億美元，估值 780 億美元",
+     "anchor": "ai-3"
+    }
+   ]
+  },
+  {
    "date": "2026-12-05",
    "title": "🌏 每日早報｜2026/12/05",
    "items": [
