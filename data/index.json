@@ -22,6 +22,78 @@
  },
  "days": [
   {
+   "date": "2026-12-07",
+   "title": "🌏 每日早報｜2026/12/07",
+   "items": [
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "甘比亞大選：巴羅以約 39% 得票取得第三任期",
+     "anchor": "world-1"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "以色列：艾森柯特告知總統已能組閣，少數「緊急政府」待國會信任投票",
+     "anchor": "world-2"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "胡塞無人機擊中利雅德地標費薩利亞大樓，沙國稱損害有限",
+     "anchor": "world-3"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "以軍稱在加薩市擊殺哈瑪斯軍事部門最新領導人斯貝赫",
+     "anchor": "world-4"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "奈及利亞高原州連續遇襲，至少 72～80 人遇害",
+     "anchor": "world-5"
+    },
+    {
+     "section": "markets",
+     "category": "台股",
+     "title": "台股今日看點：國安基金擴編修法今起審查，費半週五重挫 6.4%",
+     "anchor": "markets-1"
+    },
+    {
+     "section": "markets",
+     "category": "美股",
+     "title": "美股本週看點：聯準會 12/9 決策，升息一碼幾近定價；12/10 公布 11 月 CPI",
+     "anchor": "markets-2"
+    },
+    {
+     "section": "markets",
+     "category": "產業與個股",
+     "title": "輝達本週看點：預計 12/9 前補交延遲的季報",
+     "anchor": "markets-3"
+    },
+    {
+     "section": "ai",
+     "category": "研究與安全",
+     "title": "OpenAI 與 Anthropic 聯合聲明：未公開模型發現部分網路密碼學弱點",
+     "anchor": "ai-1"
+    },
+    {
+     "section": "ai",
+     "category": "政策與監管",
+     "title": "英國軍情六處首長：AI 恐帶來「潛在災難性風險」，籲與中國建立危機熱線",
+     "anchor": "ai-2"
+    },
+    {
+     "section": "ai",
+     "category": "政策與監管",
+     "title": "英王查爾斯推「Dumfries House 原則」：10 項自願性前沿 AI 準則",
+     "anchor": "ai-3"
+    }
+   ]
+  },
+  {
    "date": "2026-12-06",
    "title": "🌏 每日早報｜2026/12/06",
    "items": [

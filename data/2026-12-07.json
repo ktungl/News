@@ -1,0 +1,496 @@
+{
+  "date": "2026-12-07",
+  "title": "🌏 每日早報｜2026/12/07",
+  "generated_at": "2026-12-07T07:30:00+08:00",
+  "sections": [
+    {
+      "id": "world",
+      "name": "國際新聞",
+      "items": [
+        {
+          "title": "甘比亞大選：巴羅以約 39% 得票取得第三任期",
+          "category": "國際政治與地緣",
+          "summary": "甘比亞獨立選舉委員會主席 Joseph Colley 週日晚間宣布，現任總統巴羅（Adama Barrow，NPP）獲 309,774 票、得票率約 39%，擊敗由聯合民主黨（UDP）領軍的「甘比亞優先聯盟」候選人達博（Ousainou Darboe）的 272,222 票（約 34.5%），取得第三任期。本次共 7 名候選人參選，採相對多數制、不設第二輪；投票數 789,272 張，投票率 68.8%。（註：關於達博陣營是否已承認敗選，各家報導說法不一。）",
+          "why": "巴羅連任與選舉能否平順收場，關係到甘比亞政局穩定；在相對多數制下，勝選者得票未過半，也可能引發正當性爭議。",
+          "glossary": [
+            {
+              "term": "相對多數制",
+              "def": "得票最多者即當選，不要求過半、也不舉行第二輪投票的選制。"
+            },
+            {
+              "term": "彈珠投票",
+              "def": "甘比亞特有的投票方式，選民把彈珠投入代表候選人的桶子。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Premium Times: President Adama Barrow re-elected for third term in The Gambia",
+              "url": "https://www.premiumtimesng.com/news/headlines/930529-updated-president-adama-barrow-re-elected-for-third-term-in-the-gambia.html"
+            },
+            {
+              "title": "APA News: Barrow leads full Gambia vote tally ahead of official declaration",
+              "url": "https://apanews.net/barrow-leads-full-gambia-vote-tally-ahead-of-official-declaration/"
+            },
+            {
+              "title": "Daily News Egypt Africa: Gambia presidential election – Barrow wins",
+              "url": "https://africa.dailynewsegypt.com/gambia-presidential-election-barrow-wins/"
+            },
+            {
+              "title": "France 24: Gambia calm as citizens await presidential election marble count",
+              "url": "https://www.france24.com/en/africa/20261206-gambia-calm-as-citizens-await-presidential-election-marble-count"
+            }
+          ]
+        },
+        {
+          "title": "以色列：艾森柯特告知總統已能組閣，少數「緊急政府」待國會信任投票",
+          "category": "國際政治與地緣",
+          "summary": "獲組閣授權的艾森柯特（Gadi Eisenkot）12/6 告知總統赫爾佐格（Isaac Herzog）已能組成政府，成員包括 Yashar、民主黨、以色列我們的家園、未來黨，以及班奈特陣營出走的 6 名議員，將以少數「緊急政府」形式尋求國會信任投票，預計數日內或本週稍晚進行，只需出席表決者簡單多數。支持席次各家說法不一：半島電視台報 46 席、Ynet 報 47 席，The Media Line 引述 N12 稱若加上拉姆黨（Ra'am）可達約 55 比 54。極端正統派政黨是否參與仍未定案；若投票失敗，尼坦雅胡將續任看守總理。",
+          "why": "這是以色列有望結束尼坦雅胡長期執政的關鍵一步，但少數政府仰賴阿拉伯政黨或棄權維持多數，穩定性存疑，也牽動加薩停火與區域政策走向。",
+          "glossary": [
+            {
+              "term": "少數政府",
+              "def": "執政聯盟在國會未過半，需靠其他政黨支持或棄權才能通過信任投票的政府。"
+            },
+            {
+              "term": "信任投票",
+              "def": "新政府上任前由國會表決是否支持，以色列只需出席表決者簡單多數即可。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Washington Post: Israel's Gadi Eisenkot announces new government that would oust Netanyahu",
+              "url": "https://www.washingtonpost.com/world/2026/12/06/israels-gadi-eisenkot-announces-new-government-that-would-oust-netanyahu/"
+            },
+            {
+              "title": "CBS News: Israel's Gadi Eisenkot says he can form a new government",
+              "url": "https://www.cbsnews.com/news/israel-gadi-eisenkot-new-government-netanyahu/"
+            },
+            {
+              "title": "The Media Line: Eisenkot informs Herzog he can form government, seeks Knesset approval for minority coalition",
+              "url": "https://themedialine.org/headlines/eisenkot-informs-herzog-he-can-form-government-seeks-knesset-approval-for-minority-coalition/"
+            },
+            {
+              "title": "Al Jazeera: Eisenkot secures agreement to form government in Israel",
+              "url": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel"
+            },
+            {
+              "title": "Ynet News: Eisenkot government formation",
+              "url": "https://www.ynetnews.com/article/s1thulqeql"
+            }
+          ]
+        },
+        {
+          "title": "胡塞無人機擊中利雅德地標費薩利亞大樓，沙國稱損害有限",
+          "category": "國際政治與地緣",
+          "summary": "沙烏地民防單位表示，一架無人機 12/6 擊中利雅德地標費薩利亞大樓（Faisaliah Tower），損害有限、無人受傷；胡塞方面宣稱造成更大破壞，但未經證實。胡塞發言人 Saree 前一天才點名威脅該大樓，稱是報復聯軍空襲沙那的石油設施。路透統計，這是 11 月以來胡塞第 5 度攻擊利雅德的辦公大樓；週四鄰近建築才因飛彈碎片造成 4 人受傷。",
+          "why": "胡塞把攻擊目標延伸到沙國首都的商業地標，顯示葉門衝突外溢風險升高，對波斯灣的航運、能源與投資信心都是壓力。",
+          "glossary": [
+            {
+              "term": "胡塞武裝",
+              "def": "控制葉門北部與首都沙那的什葉派武裝組織，與沙國領導的聯軍長期交戰。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Al Jazeera: Houthi drone strikes iconic Riyadh tower",
+              "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower"
+            },
+            {
+              "title": "Al-Monitor: Riyadh's iconic Faisaliah Tower struck by drone in Houthi attack",
+              "url": "https://www.al-monitor.com/originals/2026/12/riyadhs-iconic-faisaliah-tower-struck-drone-houthi-attack"
+            },
+            {
+              "title": "HNGN: Houthi drone hits Riyadh's Faisaliah Tower a day after threat",
+              "url": "https://www.hngn.com/articles/274061/20261206/houthi-drone-hits-riyadhs-faisaliah-tower-day-after-threat.htm"
+            }
+          ]
+        },
+        {
+          "title": "以軍稱在加薩市擊殺哈瑪斯軍事部門最新領導人斯貝赫",
+          "category": "國際政治與地緣",
+          "summary": "以軍表示，週六夜間空襲加薩市一棟公寓大樓，擊殺哈瑪斯軍事部門領導人斯貝赫（Nafez Sbeih）；加薩衛生部稱攻擊造成 6 人死亡、12 人受傷。斯貝赫接替 5/26 遭擊殺的 Mohammed Odeh。行動發生在 2025 年 10 月停火協議生效之後。（註：路透稱哈瑪斯軍事部門已證實其死訊，阿拉伯衛視則報導哈瑪斯尚未證實，說法不一。）",
+          "why": "停火期間持續的定點清除，考驗加薩停火的存續；也與以色列國內政權交替同時發生，未來新政府的加薩政策值得觀察。",
+          "glossary": [
+            {
+              "term": "定點清除",
+              "def": "針對特定人物進行的定點軍事打擊，以色列常用於對付武裝組織領導層。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Times of Israel: Israel says it killed latest chief of Hamas military wing in Gaza City strike",
+              "url": "https://www.timesofisrael.com/israel-says-it-killed-latest-chief-of-hamas-military-wing-in-gaza-city-strike/"
+            },
+            {
+              "title": "CBC: Hamas leader killed in Gaza strike, Israeli military says",
+              "url": "https://www.cbc.ca/news/world/hamas-leader-killed-gaza-strike-israeli-military-9.7449984"
+            },
+            {
+              "title": "Al Arabiya: Israeli military says chief of Hamas armed wing killed in Gaza strike",
+              "url": "https://english.alarabiya.net/News/middle-east/2026/12/06/israeli-military-says-chief-of-hamas-armed-wing-killed-in-gaza-strike"
+            }
+          ]
+        },
+        {
+          "title": "奈及利亞高原州連續遇襲，至少 72～80 人遇害",
+          "category": "國際政治與地緣",
+          "summary": "奈及利亞中北部高原州（Plateau）上週四至週六發生多起同時發動的武裝攻擊，國際特赦組織奈及利亞分部統計至少 72 人死亡，當地 Berom 青年團體則稱達 80 人，逾 1,000 戶房屋被毀，目前無人宣稱犯案。州長 Mutfwang 表示，數百名武裝分子是從鄰近州份越界而來。",
+          "why": "高原州長期受農牧衝突與武裝團體暴力困擾，大規模攻擊加深奈及利亞的人道與治安危機，也增加政府維安壓力。",
+          "glossary": [
+            {
+              "term": "中部帶（Middle Belt）",
+              "def": "奈及利亞南北之間的過渡地帶，農民與游牧社群土地衝突頻繁。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Washington Post: Nigeria violence – armed groups attack Plateau",
+              "url": "https://www.washingtonpost.com/world/2026/12/06/nigeria-violence-armed-groups-attacks-plateau/1a3900e4-f16a-11f1-86fa-1c77a3d526b5_story.html"
+            },
+            {
+              "title": "Korea Times: At least 72 people killed by gunmen in simultaneous attacks in north-central Nigeria",
+              "url": "https://www.koreatimes.co.kr/world/20261206/at-least-72-people-killed-by-gunmen-in-simultaneous-attacks-in-north-central-nigeria"
+            },
+            {
+              "title": "Yahoo News: At least 72 people killed by gunmen",
+              "url": "https://www.yahoo.com/news/world/articles/least-72-people-killed-gunmen-113934159.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "股市觀察（美股・台股）",
+      "items": [
+        {
+          "title": "台股今日看點：國安基金擴編修法今起審查，費半週五重挫 6.4%",
+          "category": "台股",
+          "summary": "週末無新收盤。報導指出，國安基金規模新台幣 5,000 億元，但實際可動用約 2,000 億元；民進黨與國民黨分別提案擴編至 1 兆元與 2 兆元，立法院財委會今日審查，最快年底前三讀。外資單月賣超近兆元，美股週五輝達下跌 7.81%、費城半導體指數下跌 6.4%，台股今天開盤先面對補跌壓力。經濟日報標題則以「台股擁六利多 需防四變數 短線震盪偏多」概括法人看法。",
+          "why": "國安基金規模擴大，代表政府在市場急跌時可動用的護盤銀彈增加；但美國半導體股大跌與外資賣超，仍是短線主要壓力。",
+          "glossary": [
+            {
+              "term": "國安基金",
+              "def": "國家金融安定基金，在市場因重大事件異常波動時進場護盤。"
+            },
+            {
+              "term": "三讀",
+              "def": "法案在立法院的最後一道審議程序，通過後即完成立法。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "自由財經：國安基金擴編 財委會審查",
+              "url": "https://ec.ltn.com.tw/article/paper/1781313"
+            },
+            {
+              "title": "工商時報：國安基金修法進度",
+              "url": "https://www.ctee.com.tw/news/20261206700666-430104"
+            },
+            {
+              "title": "經濟日報：台股擁六利多 需防四變數 短線震盪偏多",
+              "url": "https://money.udn.com/money/story/5607/9921204"
+            },
+            {
+              "title": "三立新聞：台股盤前／輝達挫近8%費半崩6.4%！台股週一拼止跌",
+              "url": "https://www.setn.com/news/1949842"
+            }
+          ]
+        },
+        {
+          "title": "美股本週看點：聯準會 12/9 決策，升息一碼幾近定價；12/10 公布 11 月 CPI",
+          "category": "美股",
+          "summary": "週末無新收盤。聯準會 12/8～9 召開會議，市場對升息一碼的定價約 94%～100%，現行利率區間為 3.75%～4%，決議於美東時間 12/9 下午 2 點公布，即台北時間 12/10 凌晨；11 月 CPI 於 12/10 公布。",
+          "why": "升息幅度幾乎已反映，市場焦點在聯準會對 2027 年利率路徑的指引，以及 CPI 是否支持進一步緊縮。",
+          "glossary": [
+            {
+              "term": "一碼",
+              "def": "0.25 個百分點的利率變動。"
+            },
+            {
+              "term": "CPI",
+              "def": "消費者物價指數，衡量通膨的主要指標。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "TheStreet: Fed rate hikes: November jobs report reshapes 2027 outlook",
+              "url": "https://thestreet.com/fed/december-fed-rate-hike-2027-forecast-november-jobs"
+            },
+            {
+              "title": "TalkMarkets: Week Ahead: Fed To Hike After Economy Loses Jobs And Before Soft November Headline CPI",
+              "url": "https://talkmarkets.com/article/week-ahead-fed-to-hike-after-economy-loses-jobs-and-before-soft-november-headlin"
+            },
+            {
+              "title": "Schwab: Jobs Growth Sputters, but Fed Hike Still Expected",
+              "url": "https://www.schwab.com/learn/story/stock-market-update-open"
+            }
+          ]
+        },
+        {
+          "title": "輝達本週看點：預計 12/9 前補交延遲的季報",
+          "category": "產業與個股",
+          "summary": "輝達週五股價重挫，市場關注其延遲提交的 10-Q 季報預計在 12/9 前補交，以及內部控制「重大缺失」的細節揭露。",
+          "why": "輝達是 AI 供應鏈龍頭，財報揭露內容將直接影響台股半導體與 AI 伺服器族群的情緒。",
+          "glossary": [
+            {
+              "term": "10-Q",
+              "def": "美國上市公司每季須向證管會提交的季度財報。"
+            },
+            {
+              "term": "重大缺失",
+              "def": "財報內部控制存在可能導致重大錯報的缺陷。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Axios: Jensen Huang scrutiny lingers as Nvidia stock plunges",
+              "url": "https://www.axios.com/2026/12/04/nvidia-jensen-huang-scrutiny-stock"
+            },
+            {
+              "title": "Benzinga: Nvidia Stock Tumbles Amid 10-Q Filing Delay Reports",
+              "url": "https://www.benzinga.com/trading-ideas/movers/26/12/63881120/nvidia-stock-tumbles-amid-10-q-filing-delay-reports"
+            },
+            {
+              "title": "三立新聞：台股盤前／輝達挫近8%費半崩6.4%！台股週一拼止跌",
+              "url": "https://www.setn.com/news/1949842"
+            }
+          ]
+        }
+      ],
+      "mood": "週末無新收盤，台股今日面對美國半導體股重挫後的補跌壓力；本週焦點在聯準會利率決議、美國 CPI 與輝達季報。",
+      "outlook": "週末無新收盤。台股方面，費半週五下跌 6.4%、輝達下跌 7.81%，外資單月賣超近兆元，開盤補跌壓力不小；另一方面，國安基金擴編修法今日進入財委會審查，民進黨與國民黨提案規模分別為 1 兆元與 2 兆元，可能成為支撐；法人看法偏向「短線震盪偏多」。美股方面，聯準會 12/9 決議升息一碼幾近定價，焦點在後續利率指引；12/10 的 11 月 CPI 與輝達 12/9 前的季報補交，將是本週情緒的關鍵。以上僅整理市場資訊與各方觀點，不構成投資建議。"
+    },
+    {
+      "id": "ai",
+      "name": "AI 科技發展",
+      "items": [
+        {
+          "title": "OpenAI 與 Anthropic 聯合聲明：未公開模型發現部分網路密碼學弱點",
+          "category": "研究與安全",
+          "summary": "事件發生在 12/5，本報此前未報導，故補入。OpenAI 與 Anthropic 發表聯合聲明，表示兩家公司研究人員在測試未公開模型時，各自發現部分保護網路的密碼學存在弱點，弱點位於底層數學、一直存在，但未說明受影響的是哪些系統。兩家公司表示發現不影響美國標準暨技術研究院（NIST）的後量子密碼標準，對大眾不構成立即威脅；已限制相關資訊存取、加強最強模型的安全控管、不公開方法與發現時程，並已向美國政府通報，同時把自身遷移到後量子密碼的時程提前到 2027 年上半年。報導指出，紐約時報上週四報導國安局曾要求兩家公司暫停密碼學研究，聲明未提及此事。（註：Anthropic 是開發本系統的公司。）",
+          "why": "延續本報 12/4 報導的國安局加密警告，兩大 AI 實驗室公開承認模型能力已觸及網路加密基礎；對企業而言，後量子密碼遷移的急迫性進一步提高。",
+          "glossary": [
+            {
+              "term": "後量子密碼（PQC）",
+              "def": "設計上能抵抗量子電腦攻擊的新一代加密演算法，NIST 已發布相關標準。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "BleepingComputer: Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+              "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/"
+            },
+            {
+              "title": "CyberScoop: OpenAI, Anthropic say their nonpublic cryptography research presents no 'immediate threat to the public'",
+              "url": "https://cyberscoop.com/anthropic-openai-cryptography-weaknesses-post-quantum-migration/"
+            },
+            {
+              "title": "Engadget: OpenAI and Anthropic confirm their models found weaknesses in the internet's encryption",
+              "url": "https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/"
+            }
+          ]
+        },
+        {
+          "title": "英國軍情六處首長：AI 恐帶來「潛在災難性風險」，籲與中國建立危機熱線",
+          "category": "政策與監管",
+          "summary": "事件發生在 12/5，本報此前未報導，故補入。英國軍情六處（MI6）首長 Blaise Metreweli 在杜哈論壇演講時警告，AI 可能帶來「潛在災難性風險」，包括化學、生物與自主武器、攻擊基礎設施，以及削弱全球經濟賴以運作的密碼系統；她呼籲與中國建立危機熱線，並推動全球集體努力。據 IBTimes 報導，資安團隊近幾週忙於修補由 AI 找出的軟體漏洞。",
+          "why": "情報首長公開把 AI 風險提升到國安層級，並主張與中國建立溝通管道，反映西方政府對 AI 治理的態度轉向更務實的危機管控。",
+          "glossary": [
+            {
+              "term": "杜哈論壇",
+              "def": "在卡達舉行的年度國際政策論壇，各國政要與官員出席討論全球議題。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "CBS News: UK spy chief warns of AI risks",
+              "url": "https://www.cbsnews.com/news/uk-spy-mi6-chief-blaise-metreweli-ai-risks/"
+            },
+            {
+              "title": "Fox News: British spy chief warns of potentially catastrophic risks from AI, calls for crisis hotlines with China",
+              "url": "https://www.foxnews.com/tech/british-spy-chief-warns-potentially-catastrophic-risks-ai-calls-crisis-hotlines-china"
+            },
+            {
+              "title": "IBTimes UK: MI6 chief warns of AI global security risks",
+              "url": "https://www.ibtimes.co.uk/mi6-chief-warns-ai-global-security-risks-1836893"
+            }
+          ]
+        },
+        {
+          "title": "英王查爾斯推「Dumfries House 原則」：10 項自願性前沿 AI 準則",
+          "category": "政策與監管",
+          "summary": "事件發生在 12/4，本報此前未報導，故補入。迪奇利基金會（Ditchley Foundation）12/4 發布 10 項自願性 AI 原則，並在白金漢宮的招待會上推出。這套原則源自 9/17 在蘇格蘭 Dumfries House 舉行的會議，與會者包括輝達、Google DeepMind、OpenAI 與 Anthropic 等公司。（註：關於是否已有企業正式簽署或背書，各家報導說法不一；Anthropic 是開發本系統的公司。）",
+          "why": "王室出面召集科技業提出自願性準則，顯示英國想在 AI 治理上發揮召集角色；但缺乏約束力，實際效果取決於企業是否跟進。",
+          "glossary": [
+            {
+              "term": "自願性原則",
+              "def": "不具法律約束力、由企業自行選擇遵守的準則。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "ABC News (Australia): King Charles and tech giants set out AI principles",
+              "url": "https://www.abc.net.au/news/2026-12-05/king-charles-tech-giants-set-out-ai-principles/107465164"
+            },
+            {
+              "title": "The Next Web: Dumfries House Principles – King Charles and AI",
+              "url": "https://thenextweb.com/news/dumfries-house-principles-king-charles-ai"
+            },
+            {
+              "title": "AI Weekly: King Charles unveils 10 AI principles no firm has signed",
+              "url": "https://aiweekly.co/alerts/king-charles-unveils-10-ai-principles-no-firm-has-signed"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "observation": "今天的新聞有個共同主題：權力交接與安全邊界。以色列艾森柯特準備以少數政府挑戰尼坦雅胡，甘比亞巴羅在未過半得票下連任，兩者都考驗政權正當性；胡塞攻擊利雅德地標、以軍擊殺哈瑪斯軍事領導人、奈及利亞高原州的屠殺，則顯示區域暴力仍未降溫。\n\nAI 方面，OpenAI 與 Anthropic 承認模型發現密碼學弱點，MI6 首長也點名 AI 可能削弱全球密碼系統，AI 安全已從技術議題變成國安議題。市場上，本週有聯準會、CPI 與輝達季報三大關卡。\n\n今日可關注：台股開盤能否承接費半重挫、財委會國安基金審查進度，以及以色列國會信任投票的時程。",
+  "sources": [
+    {
+      "title": "Premium Times: President Adama Barrow re-elected for third term in The Gambia",
+      "url": "https://www.premiumtimesng.com/news/headlines/930529-updated-president-adama-barrow-re-elected-for-third-term-in-the-gambia.html"
+    },
+    {
+      "title": "APA News: Barrow leads full Gambia vote tally ahead of official declaration",
+      "url": "https://apanews.net/barrow-leads-full-gambia-vote-tally-ahead-of-official-declaration/"
+    },
+    {
+      "title": "Daily News Egypt Africa: Gambia presidential election – Barrow wins",
+      "url": "https://africa.dailynewsegypt.com/gambia-presidential-election-barrow-wins/"
+    },
+    {
+      "title": "France 24: Gambia calm as citizens await presidential election marble count",
+      "url": "https://www.france24.com/en/africa/20261206-gambia-calm-as-citizens-await-presidential-election-marble-count"
+    },
+    {
+      "title": "Washington Post: Israel's Gadi Eisenkot announces new government that would oust Netanyahu",
+      "url": "https://www.washingtonpost.com/world/2026/12/06/israels-gadi-eisenkot-announces-new-government-that-would-oust-netanyahu/"
+    },
+    {
+      "title": "CBS News: Israel's Gadi Eisenkot says he can form a new government",
+      "url": "https://www.cbsnews.com/news/israel-gadi-eisenkot-new-government-netanyahu/"
+    },
+    {
+      "title": "The Media Line: Eisenkot informs Herzog he can form government, seeks Knesset approval for minority coalition",
+      "url": "https://themedialine.org/headlines/eisenkot-informs-herzog-he-can-form-government-seeks-knesset-approval-for-minority-coalition/"
+    },
+    {
+      "title": "Al Jazeera: Eisenkot secures agreement to form government in Israel",
+      "url": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel"
+    },
+    {
+      "title": "Ynet News: Eisenkot government formation",
+      "url": "https://www.ynetnews.com/article/s1thulqeql"
+    },
+    {
+      "title": "Al Jazeera: Houthi drone strikes iconic Riyadh tower",
+      "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower"
+    },
+    {
+      "title": "Al-Monitor: Riyadh's iconic Faisaliah Tower struck by drone in Houthi attack",
+      "url": "https://www.al-monitor.com/originals/2026/12/riyadhs-iconic-faisaliah-tower-struck-drone-houthi-attack"
+    },
+    {
+      "title": "HNGN: Houthi drone hits Riyadh's Faisaliah Tower a day after threat",
+      "url": "https://www.hngn.com/articles/274061/20261206/houthi-drone-hits-riyadhs-faisaliah-tower-day-after-threat.htm"
+    },
+    {
+      "title": "Times of Israel: Israel says it killed latest chief of Hamas military wing in Gaza City strike",
+      "url": "https://www.timesofisrael.com/israel-says-it-killed-latest-chief-of-hamas-military-wing-in-gaza-city-strike/"
+    },
+    {
+      "title": "CBC: Hamas leader killed in Gaza strike, Israeli military says",
+      "url": "https://www.cbc.ca/news/world/hamas-leader-killed-gaza-strike-israeli-military-9.7449984"
+    },
+    {
+      "title": "Al Arabiya: Israeli military says chief of Hamas armed wing killed in Gaza strike",
+      "url": "https://english.alarabiya.net/News/middle-east/2026/12/06/israeli-military-says-chief-of-hamas-armed-wing-killed-in-gaza-strike"
+    },
+    {
+      "title": "Washington Post: Nigeria violence – armed groups attack Plateau",
+      "url": "https://www.washingtonpost.com/world/2026/12/06/nigeria-violence-armed-groups-attacks-plateau/1a3900e4-f16a-11f1-86fa-1c77a3d526b5_story.html"
+    },
+    {
+      "title": "Korea Times: At least 72 people killed by gunmen in simultaneous attacks in north-central Nigeria",
+      "url": "https://www.koreatimes.co.kr/world/20261206/at-least-72-people-killed-by-gunmen-in-simultaneous-attacks-in-north-central-nigeria"
+    },
+    {
+      "title": "Yahoo News: At least 72 people killed by gunmen",
+      "url": "https://www.yahoo.com/news/world/articles/least-72-people-killed-gunmen-113934159.html"
+    },
+    {
+      "title": "自由財經：國安基金擴編 財委會審查",
+      "url": "https://ec.ltn.com.tw/article/paper/1781313"
+    },
+    {
+      "title": "工商時報：國安基金修法進度",
+      "url": "https://www.ctee.com.tw/news/20261206700666-430104"
+    },
+    {
+      "title": "經濟日報：台股擁六利多 需防四變數 短線震盪偏多",
+      "url": "https://money.udn.com/money/story/5607/9921204"
+    },
+    {
+      "title": "三立新聞：台股盤前／輝達挫近8%費半崩6.4%！台股週一拼止跌",
+      "url": "https://www.setn.com/news/1949842"
+    },
+    {
+      "title": "TheStreet: Fed rate hikes: November jobs report reshapes 2027 outlook",
+      "url": "https://thestreet.com/fed/december-fed-rate-hike-2027-forecast-november-jobs"
+    },
+    {
+      "title": "TalkMarkets: Week Ahead: Fed To Hike After Economy Loses Jobs And Before Soft November Headline CPI",
+      "url": "https://talkmarkets.com/article/week-ahead-fed-to-hike-after-economy-loses-jobs-and-before-soft-november-headlin"
+    },
+    {
+      "title": "Schwab: Jobs Growth Sputters, but Fed Hike Still Expected",
+      "url": "https://www.schwab.com/learn/story/stock-market-update-open"
+    },
+    {
+      "title": "Axios: Jensen Huang scrutiny lingers as Nvidia stock plunges",
+      "url": "https://www.axios.com/2026/12/04/nvidia-jensen-huang-scrutiny-stock"
+    },
+    {
+      "title": "Benzinga: Nvidia Stock Tumbles Amid 10-Q Filing Delay Reports",
+      "url": "https://www.benzinga.com/trading-ideas/movers/26/12/63881120/nvidia-stock-tumbles-amid-10-q-filing-delay-reports"
+    },
+    {
+      "title": "BleepingComputer: Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/"
+    },
+    {
+      "title": "CyberScoop: OpenAI, Anthropic say their nonpublic cryptography research presents no 'immediate threat to the public'",
+      "url": "https://cyberscoop.com/anthropic-openai-cryptography-weaknesses-post-quantum-migration/"
+    },
+    {
+      "title": "Engadget: OpenAI and Anthropic confirm their models found weaknesses in the internet's encryption",
+      "url": "https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/"
+    },
+    {
+      "title": "CBS News: UK spy chief warns of AI risks",
+      "url": "https://www.cbsnews.com/news/uk-spy-mi6-chief-blaise-metreweli-ai-risks/"
+    },
+    {
+      "title": "Fox News: British spy chief warns of potentially catastrophic risks from AI, calls for crisis hotlines with China",
+      "url": "https://www.foxnews.com/tech/british-spy-chief-warns-potentially-catastrophic-risks-ai-calls-crisis-hotlines-china"
+    },
+    {
+      "title": "IBTimes UK: MI6 chief warns of AI global security risks",
+      "url": "https://www.ibtimes.co.uk/mi6-chief-warns-ai-global-security-risks-1836893"
+    },
+    {
+      "title": "ABC News (Australia): King Charles and tech giants set out AI principles",
+      "url": "https://www.abc.net.au/news/2026-12-05/king-charles-tech-giants-set-out-ai-principles/107465164"
+    },
+    {
+      "title": "The Next Web: Dumfries House Principles – King Charles and AI",
+      "url": "https://thenextweb.com/news/dumfries-house-principles-king-charles-ai"
+    },
+    {
+      "title": "AI Weekly: King Charles unveils 10 AI principles no firm has signed",
+      "url": "https://aiweekly.co/alerts/king-charles-unveils-10-ai-principles-no-firm-has-signed"
+    }
+  ]
+}
