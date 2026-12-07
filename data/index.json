@@ -22,6 +22,78 @@
  },
  "days": [
   {
+   "date": "2026-12-08",
+   "title": "🌏 每日早報｜2026/12/08",
+   "items": [
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "德國薩克森-安哈特邦今日選邦總理，另類選擇黨力拚首位邦總理",
+     "anchor": "world-1"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "索馬利亞拜多亞激戰進入第二天，政府軍近 80 人陣亡",
+     "anchor": "world-2"
+    },
+    {
+     "section": "world",
+     "category": "台灣與亞太",
+     "title": "印度國會通過選區重劃法案，下議院席次擴編約五成引發抗議",
+     "anchor": "world-3"
+    },
+    {
+     "section": "world",
+     "category": "台灣與亞太",
+     "title": "國安基金擴編修法卡關，財委會決議先開公聽會、擇期再審",
+     "anchor": "world-4"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "伊朗革命衛隊再稱多艘油輪在荷莫茲海峽觸雷起火，美方稱主航道無水雷",
+     "anchor": "world-5"
+    },
+    {
+     "section": "markets",
+     "category": "美股",
+     "title": "美股收黑：標普跌約 1%、那斯達克跌約 1.5%，輝達、特斯拉領跌",
+     "anchor": "markets-1"
+    },
+    {
+     "section": "markets",
+     "category": "台股",
+     "title": "台股重挫 2,077 點收 38,886 點，跌幅 5.07%、史上收盤第 4 大跌點",
+     "anchor": "markets-2"
+    },
+    {
+     "section": "markets",
+     "category": "美股",
+     "title": "那斯達克等交易所啟動每週五天、每天 23 小時交易",
+     "anchor": "markets-3"
+    },
+    {
+     "section": "ai",
+     "category": "政策與監管",
+     "title": "路透：美國國安局考慮限制 AI 密碼破解研究，Google、OpenAI、Anthropic 已暫停相關工作",
+     "anchor": "ai-1"
+    },
+    {
+     "section": "ai",
+     "category": "政策與監管",
+     "title": "Anthropic 執行長阿莫代：除非中國加入，美國不應單方面暫停 AI 發展",
+     "anchor": "ai-2"
+    },
+    {
+     "section": "ai",
+     "category": "產業與投資",
+     "title": "佛州退休基金因 AI 集中風險減持股票，34 億美元轉入固定收益",
+     "anchor": "ai-3"
+    }
+   ]
+  },
+  {
    "date": "2026-12-07",
    "title": "🌏 每日早報｜2026/12/07",
    "items": [
