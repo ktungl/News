@@ -22,6 +22,78 @@
  },
  "days": [
   {
+   "date": "2026-12-09",
+   "title": "🌏 每日早報｜2026/12/09",
+   "items": [
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "德國極右派首度執掌邦政府：AfD 西格蒙德第二輪當選薩克森-安哈特邦總理",
+     "anchor": "world-1"
+    },
+    {
+     "section": "world",
+     "category": "台灣與亞太",
+     "title": "泰國國會展開對總理阿努廷與 17 名部長的不信任辯論，12/11 表決",
+     "anchor": "world-2"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "美國聯邦政府 12/11 經費到期，伊朗戰爭經費限制成國會談判癥結",
+     "anchor": "world-3"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "剛果民主共和國伊波拉疫情：運送物資人員遇襲身亡，世衛警告疫情恐失控",
+     "anchor": "world-4"
+    },
+    {
+     "section": "world",
+     "category": "台灣與亞太",
+     "title": "MH370 新一輪深海搜尋據報 12/6 重啟",
+     "anchor": "world-5"
+    },
+    {
+     "section": "markets",
+     "category": "美股",
+     "title": "美股反彈：道瓊漲 318 點終結三連跌，聯準會會議今日落幕",
+     "anchor": "markets-1"
+    },
+    {
+     "section": "markets",
+     "category": "台股",
+     "title": "台股盤中震盪逾千點，終場小漲 90 點收 38,976 點；外資賣超約 249 億元",
+     "anchor": "markets-2"
+    },
+    {
+     "section": "markets",
+     "category": "產業與個股",
+     "title": "特斯拉與 SpaceX 終止合併談判，特斯拉股價重挫約 10%",
+     "anchor": "markets-3"
+    },
+    {
+     "section": "ai",
+     "category": "研究與安全",
+     "title": "OpenAI 宣稱內部模型推翻光滑四維龐加萊猜想，數學界才剛開始檢驗",
+     "anchor": "ai-1"
+    },
+    {
+     "section": "ai",
+     "category": "產業與投資",
+     "title": "YouTube 停止對「全 AI 生成」音樂分配訂閱收入，推出聲音仿冒偵測工具",
+     "anchor": "ai-2"
+    },
+    {
+     "section": "ai",
+     "category": "模型與產品",
+     "title": "MiniMax 發表 M4 模型：總參數 2.74 兆、上下文長度 100 萬 token",
+     "anchor": "ai-3"
+    }
+   ]
+  },
+  {
    "date": "2026-12-08",
    "title": "🌏 每日早報｜2026/12/08",
    "items": [
