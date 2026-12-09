@@ -1,0 +1,440 @@
+{
+  "date": "2026-12-10",
+  "title": "🌏 每日早報｜2026/12/10",
+  "generated_at": "2026-12-10T07:30:00+08:00",
+  "sections": [
+    {
+      "id": "world",
+      "name": "國際新聞",
+      "items": [
+        {
+          "title": "以色列國會今日信任投票，艾森柯特與極端正統派政黨達成協議；尼坦雅胡號召上街抗議",
+          "category": "國際政治與地緣",
+          "summary": "以色列國會議長表示，艾森柯特（Gadi Eisenkot）政府的信任投票與宣誓就職訂於 12/10（週四）舉行。NBC 報導，艾森柯特已與極端正統派政黨「聯合托拉猶太教」（UTJ）達成協議，提高勝算；Ynet 報導 UTJ 7 名議員預期支持。看守總理尼坦雅胡則稱新政府是「災難政府」，號召支持者到國會外抗議。信任投票只需出席表決者簡單多數。（註：支持席次各家說法不一，有 46 席、54 席等不同估算，宣誓時間的報導也不一致。）",
+          "why": "若信任投票通過，將結束尼坦雅胡的執政，以色列的加薩、伊朗與國內政策都可能出現調整。",
+          "glossary": [
+            {
+              "term": "看守總理",
+              "def": "新政府成立前，暫時代理處理政務的總理。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Haaretz: Knesset Speaker Says Eisenkot's Government Is Set to Be Sworn in Thursday",
+              "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-09/ty-article/.premium/knesset-speaker-says-eisenkots-government-is-set-to-be-sworn-in-thursday/000001a2-5993-d619-adb3-7d9be76a0000"
+            },
+            {
+              "title": "The Media Line: Knesset Sets Thursday Confidence Vote and Swearing-In Ceremony for Eisenkot Government",
+              "url": "https://themedialine.org/news/knesset-sets-thursday-confidence-vote-and-swearing-in-ceremony-for-eisenkot-government/"
+            },
+            {
+              "title": "NBC News: Israel's Gadi Eisenkot strikes deal with ultra-Orthodox party, boosting bid to become prime minister",
+              "url": "https://www.nbcnews.com/world/israel/israels-knesset-confidence-vote-eisenkot-government-netanyahu-rcna613646"
+            },
+            {
+              "title": "Al Jazeera: Israel's Netanyahu turns to the streets as his grip on power fades",
+              "url": "https://aljazeera.com/news/2026/12/9/netanyahu-turns-to-the-streets-as-his-grip-on-power-fades"
+            }
+          ]
+        },
+        {
+          "title": "南韓執政黨提案彈劾大法院院長曹喜大，若通過將是憲政史上首例",
+          "category": "台灣與亞太",
+          "summary": "南韓執政的共同民主黨與四個小黨 12/9 在國會提出彈劾大法院院長曹喜大（Jo Hee-de）的動議，列出六項理由，包括 2024 年 12 月前總統尹錫悅戒嚴事件後未及時作為，以及大法院處理總統李在明選舉法案件的方式。共同民主黨議員表示，彈劾針對的是職權行使方式，而非判決內容。最大在野黨國民力量黨批評這是對不利判決的報復，聯合國特別報告員也表示對「帶有政治色彩的彈劾行動」感到憂心。若國會過半數通過，將是南韓首次彈劾大法院院長，曹喜大將在憲法法院裁決前停職。",
+          "why": "彈劾案牽動南韓司法獨立與行政、立法、司法三權的關係，也可能加劇朝野對立。",
+          "glossary": [
+            {
+              "term": "大法院",
+              "def": "南韓最高法院，院長由總統提名、國會同意後任命。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Al Jazeera: South Korea's governing party files motion to impeach chief justice",
+              "url": "https://www.aljazeera.com/news/2026/12/9/south-koreas-governing-party-files-motion-to-impeach-chief-justice"
+            },
+            {
+              "title": "Korea JoongAng Daily: Ruling party, allies file motion to impeach Chief Justice Jo Hee-de",
+              "url": "https://www.koreajoongangdaily.com/korea/ruling-party-allies-file-motion-to-impeach-chief-justice-jo-heede/13013897"
+            },
+            {
+              "title": "Korea Times: 6 grounds for impeaching chief justice test judicial independence",
+              "url": "https://www.koreatimes.co.kr/southkorea/politics/20261209/6-grounds-for-impeaching-chief-justice-test-judicial-independence"
+            }
+          ]
+        },
+        {
+          "title": "墨西哥多地數千人上街，抗議選舉規則偏袒執政的國家復興運動黨",
+          "category": "國際政治與地緣",
+          "summary": "事件發生在 12/6，本報此前未報導，故補入。路透報導，數千名民眾 12/6 在墨西哥城及全國數十個城市遊行，抗議國家選舉委員會（INE）通過的下議院 200 席比例代表席次分配規則，認為規則偏袒執政的國家復興運動黨（Morena），並要求 INE 保持獨立。反對黨指出，在 2024 年選舉中，Morena 與盟友以約 54% 得票拿下約 73% 下議院席次。抗議前數日，反對黨議員曾占據 INE 主會議廳。墨西哥將於 2027 年 6 月 6 日舉行期中選舉，改選下議院全部 500 席。",
+          "why": "選舉規則爭議攸關墨西哥 2027 年期中選舉的公平性，也牽動外界對墨西哥民主制衡的評價。",
+          "glossary": [
+            {
+              "term": "比例代表制",
+              "def": "依政黨得票比例分配部分國會席次的選舉制度。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "The Star (Reuters): Thousands flood Mexico streets in protest over election rules",
+              "url": "https://www.thestar.com.my/news/world/2026/12/07/thousands-flood-mexico-streets-in-protest-over-election-rules"
+            },
+            {
+              "title": "Internazionale (Reuters): Thousands flood Mexico streets in protest over election rules",
+              "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/06/thousands-flood-mexico-streets-in-protest-over-election-rules"
+            },
+            {
+              "title": "MENAFN: Mexico Protests Erupt Over Electoral Rules Before 2027 Vote",
+              "url": "https://menafn.com/1112074642/Mexico-Protests-Erupt-Over-Electoral-Rules-Before-2027-Vote"
+            }
+          ]
+        },
+        {
+          "title": "普丁稱將拿下整個札波羅熱州；烏克蘭攻擊俄西部 8 死，和談仍無日期",
+          "category": "國際政治與地緣",
+          "summary": "半島電視台報導，俄羅斯總統普丁 12/9 對軍方高層表示，俄國最終將拿下整個札波羅熱州，頓內茨克州其餘地區仍是優先目標；俄軍參謀總長格拉西莫夫稱烏克蘭目前只控制頓內茨克州約 8%。同日報導指出，烏克蘭攻擊俄羅斯西部造成 8 人死亡。俄方空襲 12/8 在文尼察郊區造成 3 人死亡。克里姆林宮發言人培斯科夫表示，新年前的美俄烏三方會談「尚無具體安排」。",
+          "why": "雙方持續擴大攻勢、和談時程遲遲未定，烏克蘭戰事短期內看不到停火跡象。",
+          "glossary": [
+            {
+              "term": "札波羅熱州",
+              "def": "烏克蘭東南部州份，俄軍目前占領其部分地區，境內有歐洲最大的核電廠。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Al Jazeera: Putin pledges to take Zaporizhia; Ukraine attack kills 8 in western Russia",
+              "url": "https://aljazeera.com/news/2026/12/9/putin-says-russia-will-take-all-of-zaporizhzhia-donetsk-regions"
+            },
+            {
+              "title": "HNGN: Russian Strike Kills 3 Near Vinnytsia as Peace Talks Stall",
+              "url": "https://www.hngn.com/articles/274074/20261208/russian-strike-kills-3-near-vinnytsia-peace-talks-stall.htm"
+            },
+            {
+              "title": "Kyiv Post: Russia Pounds Kyiv for Fifth Straight Day as Allies Press Moscow for Peace Talks",
+              "url": "https://www.kyivpost.com/post/92126"
+            }
+          ]
+        },
+        {
+          "title": "胡塞攻擊利雅德地標王國塔 13 人受傷，不到一週內第二座地標大樓遇襲",
+          "category": "國際政治與地緣",
+          "summary": "沙烏地民防單位表示，利雅德地標王國塔（Kingdom Tower）12/9 遭攻擊，造成 13 人受傷，其中 7 人為沙國公民，其餘傷者來自敘利亞、埃及、印度、葉門、突尼西亞與巴勒斯坦。大樓玻璃帷幕受損。官方將攻擊歸咎於葉門胡塞武裝；胡塞事前曾警告王國塔內人員「立即」撤離。王國塔內有購物中心、清真寺與四季酒店。這是本報 12/7 報導的費薩利亞大樓遇襲後，不到一週內又一座利雅德地標遭擊中。",
+          "why": "胡塞對沙國首都商業地標的攻擊開始造成人員傷亡，波斯灣安全風險升高，可能影響當地投資與航空、觀光。",
+          "glossary": [
+            {
+              "term": "胡塞武裝",
+              "def": "控制葉門北部與首都沙那的什葉派武裝組織，與沙國領導的聯軍長期交戰。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "CBC: Iran-backed Houthi rebels strike landmark skyscraper in Saudi capital, injuring 13",
+              "url": "https://www.cbc.ca/news/world/houthi-attack-kingdom-tower-saudi-ariabia-9.7453773"
+            },
+            {
+              "title": "NBC News: Iran-backed Houthis strike iconic skyscraper in Saudi capital, injuring 13",
+              "url": "https://www.nbcnews.com/world/saudi-arabia/missile-hits-central-riyadh-houthis-threaten-attack-tower-reuters-witn-rcna613613"
+            },
+            {
+              "title": "Washington Post: Riyadh's landmark Kingdom Tower damaged in Houthi attack",
+              "url": "https://www.washingtonpost.com/world/2026/12/09/riyadh-landmark-kingdom-tower-damaged-houthi-attack/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "股市觀察（美股・台股）",
+      "items": [
+        {
+          "title": "聯準會升息一碼至 4%～4.25%，點陣圖暗示 2027 年再升兩次",
+          "category": "美股",
+          "summary": "聯準會 12/9 以 12 比 0 一致決議升息 1 碼（25 個基點），聯邦基金利率目標區間升至 4%～4.25%，為今年第二次升息、也是今年最後一次會議。最新點陣圖顯示，官員對 2027 年底利率的中位數預估升至 4.6%，高於 9 月的 4.1%，暗示明年還會升息兩次；9 名官員預估升息兩次、8 名預估三次、1 名預估降息兩碼。官員也上調明年通膨預期，預估 2027 年 PCE 通膨 2.4%。主席華許（Kevin Warsh）表示，2027 年可能調整點陣圖與記者會形式。（註：部分報導稱點陣圖分歧為 10 比 8，與上述分布不完全一致。）",
+          "why": "升息一碼符合預期，但 2027 年再升兩次的指引比部分市場預期更鷹派，壓抑科技股與高估值資產。",
+          "glossary": [
+            {
+              "term": "點陣圖",
+              "def": "聯準會官員對未來利率路徑的匿名預測圖，每點代表一名官員的預估。"
+            },
+            {
+              "term": "PCE",
+              "def": "個人消費支出物價指數，聯準會最重視的通膨指標。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Fox Business: December FOMC – Fed hikes interest rates amid stubborn inflation",
+              "url": "https://www.foxbusiness.com/economy/federal-reserve-interest-rate-decision-december-9-2026"
+            },
+            {
+              "title": "CNBC: Fed interest rate decision December 2026: Live updates",
+              "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+            },
+            {
+              "title": "Yahoo Finance: Interest rates live updates – Federal Reserve raises rates by 25 basis points",
+              "url": "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-federal-reserve-meets-for-final-interest-rate-decision-of-2026-with-dot-plot-in-focus-153511028.html"
+            },
+            {
+              "title": "Kiplinger: December Fed Meeting – Updates and Commentary",
+              "url": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"
+            }
+          ]
+        },
+        {
+          "title": "美股決議後收復跌幅，標普持平、那斯達克小漲；台股量縮跌 344 點",
+          "category": "台股",
+          "summary": "12/9 美股盤中一度重挫，標普 500 與那斯達克最低分別跌 1.4% 與 1.5%，道瓊一度下跌近 600 點，聯準會決議公布後收復大部分跌幅：標普 500 漲 0.01% 收 7,258.07 點，那斯達克漲 0.16% 收 24,063.38 點，道瓊跌 3.63 點收 50,735.17 點。台股方面，12/9 加權指數開低走低，終場下跌 344 點（0.88%）收 38,633 點，成交量萎縮至 5,395.33 億元；台積電下跌 10 元（0.47%）收 2,120 元。（註：台股收盤資料目前僅見單一來源，未查到當日三大法人買賣超數字。）",
+          "why": "美股在升息消息落地後收斂跌幅，顯示市場已大致反映升息；台股量縮回檔，反映投資人在決議前觀望。",
+          "glossary": [
+            {
+              "term": "量縮",
+              "def": "成交金額較前幾日減少，通常代表市場觀望氣氛濃厚。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Yahoo Finance: Stock market today – Dow slips, S&P 500 and Nasdaq eke out gains as Fed signals more rate hikes in 2027",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-fed-hikes-interest-rates-210421172.html"
+            },
+            {
+              "title": "CNBC: S&P 500 ends flat Wednesday as Fed forecast for more rate hikes puts traders on edge: Live updates",
+              "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html"
+            },
+            {
+              "title": "ETtoday：台股量縮收跌344點 台積電跌10元至2120",
+              "url": "https://finance.ettoday.net/news/3285937"
+            }
+          ]
+        },
+        {
+          "title": "輝達補交延遲季報：外部調查仍在進行，盤後股價小漲約 1%",
+          "category": "產業與個股",
+          "summary": "輝達 12/9 補交延遲的第三季 10-Q 季報。CNBC 報導，季報並未公布董事會對執行長黃仁勳調查的結論，並揭露美國證管會、司法部與商務部仍在調查，範圍涵蓋客戶關係、出口管制合規，以及黃仁勳的人際關係與作為；季報也擴充了訴訟相關揭露。公司表示，內控重大缺失並未造成先前公布財報的錯誤陳述。輝達股價自 10 月高點已下跌約 44%，12/9 收盤上漲約 2%，盤後再漲約 1%。",
+          "why": "季報如期補交，消除了輝達無法遵守申報期限的風險，但多項政府調查仍是股價與 AI 供應鏈情緒的不確定因素。",
+          "glossary": [
+            {
+              "term": "10-Q",
+              "def": "美國上市公司每季須向證管會提交的季度財報。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "CNBC: Nvidia files delayed 10-Q after Jensen Huang return",
+              "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html"
+            },
+            {
+              "title": "SEC: NVIDIA CORP – Form 10-Q (quarter ended Oct. 25, 2026)",
+              "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm"
+            },
+            {
+              "title": "Yahoo Finance: Stock market today – Dow slips, S&P 500 and Nasdaq eke out gains as Fed signals more rate hikes in 2027",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-fed-hikes-interest-rates-210421172.html"
+            }
+          ]
+        }
+      ],
+      "mood": "升息落地、靜待數據：美股收復盤中跌幅，台股量縮回檔，焦點轉向今晚的 11 月 CPI 與 12/11 美國政府經費期限。",
+      "outlook": "聯準會如預期升息一碼至 4%～4.25%，但點陣圖暗示 2027 年再升兩次，政策取向偏鷹；美股盤中一度重挫，決議公布後收斂至平盤附近。輝達如期補交季報，盤後小漲，但多項政府調查仍未結束。台股前一交易日量縮下跌 344 點，台積電續弱。接下來的變數包括今晚公布的美國 11 月 CPI、12/11 的美國政府經費期限，以及今日以色列國會信任投票等地緣政治發展。以上僅整理市場資訊與各方觀點，不構成投資建議。"
+    },
+    {
+      "id": "ai",
+      "name": "AI 科技發展",
+      "items": [
+        {
+          "title": "Meta 將 AI 代理 Muse 擴及 Messenger 與 Facebook；Google 推出代理產品「minis」",
+          "category": "模型與產品",
+          "summary": "TechCrunch 報導，Meta 12/9 將 AI 代理 Muse 擴展到 Messenger 獨立應用程式與 Facebook 的聊天中；Meta 表示 Muse 目前已有超過 1,000 萬名用戶，最常見的用途是購物。祖克柏表示，Meta 正在擴建可服務「超過 10 億人」的運算能力。同日，Google 推出代理產品「minis」。報導指出，Google、Anthropic 與 OpenAI 現在都提供面向消費者的代理產品。",
+          "why": "科技巨頭把 AI 代理放進數十億用戶日常使用的通訊軟體，代理型 AI 正從實驗走向大眾市場。",
+          "glossary": [
+            {
+              "term": "AI 代理",
+              "def": "能代替使用者執行多步驟任務（如購物、預約）的 AI 系統。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "TechCrunch: As Google launches its AI agent 'minis,' Meta's Muse comes to Messenger",
+              "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/"
+            },
+            {
+              "title": "Let's Data Science: Meta brings Muse AI agent to Messenger and Facebook",
+              "url": "https://letsdatascience.com/news/meta-brings-muse-ai-agent-to-messenger-and-facebook-8c881707"
+            }
+          ]
+        },
+        {
+          "title": "Tidal 12/9 起移除全 AI 生成音樂，影響約 2,700 萬～2,900 萬首",
+          "category": "產業與投資",
+          "summary": "串流平台 Tidal 宣布，12/9 起從曲庫中移除完全由 AI 生成的歌曲，並禁止發行商上傳此類作品；以 AI 作為輔助製作工具的歌曲仍可保留。報導估計受影響歌曲約 2,700 萬至 2,900 萬首。Tidal 6 月曾只標示全 AI 歌曲並取消分潤，其音樂主管表示那樣做不夠，並指出過去 90 天上傳到 Tidal 的歌曲中，有 43% 被偵測為 AI 生成。（註：移除完成時間報導不一，有年初與 2027 年初等說法。）",
+          "why": "繼 YouTube 取消全 AI 音樂的訂閱分潤後，Tidal 採取更嚴格的全面下架，串流平台對 AI 音樂的立場正快速收緊。",
+          "glossary": [
+            {
+              "term": "串流平台",
+              "def": "以線上即時播放方式提供音樂或影音內容的服務。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Engadget: Tidal is banning AI-generated music entirely",
+              "url": "https://www.engadget.com/2326812/tidal-is-banning-ai-generated-music/"
+            },
+            {
+              "title": "DJ Mag: Tidal bans AI-generated music",
+              "url": "https://djmag.com/news/tidal-bans-ai-generated-music"
+            },
+            {
+              "title": "Notebookcheck: Tidal bans AI-generated music and removes 29 million songs",
+              "url": "https://www.notebookcheck.net/Tidal-bans-AI-generated-music-and-removes-29-million-songs.1459690.0.html"
+            }
+          ]
+        },
+        {
+          "title": "輝達季報揭露美國證管會、司法部與商務部調查仍在進行",
+          "category": "晶片與算力",
+          "summary": "輝達 12/9 補交的 10-Q 季報揭露，美國證管會、司法部與商務部正調查公司的客戶關係、出口管制合規，以及執行長黃仁勳的相關作為；董事會的內部調查由獨立董事委託外部律師進行，季報未公布結論。CNBC 報導，輝達股價自 10 月高點已下跌約 44%，黃仁勳 11 月復職後的漲幅幾乎全數回吐。",
+          "why": "輝達是全球 AI 晶片龍頭，出口管制調查結果可能影響其海外銷售，也牽動整個 AI 算力供應鏈。",
+          "glossary": [
+            {
+              "term": "出口管制",
+              "def": "政府限制特定技術或產品出口到特定國家或對象的規定。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "CNBC: Nvidia files delayed 10-Q after Jensen Huang return",
+              "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html"
+            },
+            {
+              "title": "SEC: NVIDIA CORP – Form 10-Q (quarter ended Oct. 25, 2026)",
+              "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "observation": "聯準會升息一碼後，點陣圖暗示明年還要再升兩次，市場盤中一度恐慌，最後收斂到平盤附近；輝達如期補交季報，但三個聯邦機構的調查仍在進行。\n\n政治上，胡塞又擊中利雅德地標王國塔；以色列國會今天對艾森柯特政府信任投票，南韓執政黨提出彈劾大法院院長，墨西哥民眾上街抗議選舉規則。AI 方面，Tidal 全面下架 AI 音樂，Meta 與 Google 把 AI 代理推向大眾。\n\n今日可關注：美國 11 月 CPI、以色列信任投票結果，以及美國國會能否在 12/11 前通過臨時撥款。",
+  "sources": [
+    {
+      "title": "Haaretz: Knesset Speaker Says Eisenkot's Government Is Set to Be Sworn in Thursday",
+      "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-09/ty-article/.premium/knesset-speaker-says-eisenkots-government-is-set-to-be-sworn-in-thursday/000001a2-5993-d619-adb3-7d9be76a0000"
+    },
+    {
+      "title": "The Media Line: Knesset Sets Thursday Confidence Vote and Swearing-In Ceremony for Eisenkot Government",
+      "url": "https://themedialine.org/news/knesset-sets-thursday-confidence-vote-and-swearing-in-ceremony-for-eisenkot-government/"
+    },
+    {
+      "title": "NBC News: Israel's Gadi Eisenkot strikes deal with ultra-Orthodox party, boosting bid to become prime minister",
+      "url": "https://www.nbcnews.com/world/israel/israels-knesset-confidence-vote-eisenkot-government-netanyahu-rcna613646"
+    },
+    {
+      "title": "Al Jazeera: Israel's Netanyahu turns to the streets as his grip on power fades",
+      "url": "https://aljazeera.com/news/2026/12/9/netanyahu-turns-to-the-streets-as-his-grip-on-power-fades"
+    },
+    {
+      "title": "Al Jazeera: South Korea's governing party files motion to impeach chief justice",
+      "url": "https://www.aljazeera.com/news/2026/12/9/south-koreas-governing-party-files-motion-to-impeach-chief-justice"
+    },
+    {
+      "title": "Korea JoongAng Daily: Ruling party, allies file motion to impeach Chief Justice Jo Hee-de",
+      "url": "https://www.koreajoongangdaily.com/korea/ruling-party-allies-file-motion-to-impeach-chief-justice-jo-heede/13013897"
+    },
+    {
+      "title": "Korea Times: 6 grounds for impeaching chief justice test judicial independence",
+      "url": "https://www.koreatimes.co.kr/southkorea/politics/20261209/6-grounds-for-impeaching-chief-justice-test-judicial-independence"
+    },
+    {
+      "title": "The Star (Reuters): Thousands flood Mexico streets in protest over election rules",
+      "url": "https://www.thestar.com.my/news/world/2026/12/07/thousands-flood-mexico-streets-in-protest-over-election-rules"
+    },
+    {
+      "title": "Internazionale (Reuters): Thousands flood Mexico streets in protest over election rules",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/06/thousands-flood-mexico-streets-in-protest-over-election-rules"
+    },
+    {
+      "title": "MENAFN: Mexico Protests Erupt Over Electoral Rules Before 2027 Vote",
+      "url": "https://menafn.com/1112074642/Mexico-Protests-Erupt-Over-Electoral-Rules-Before-2027-Vote"
+    },
+    {
+      "title": "Al Jazeera: Putin pledges to take Zaporizhia; Ukraine attack kills 8 in western Russia",
+      "url": "https://aljazeera.com/news/2026/12/9/putin-says-russia-will-take-all-of-zaporizhzhia-donetsk-regions"
+    },
+    {
+      "title": "HNGN: Russian Strike Kills 3 Near Vinnytsia as Peace Talks Stall",
+      "url": "https://www.hngn.com/articles/274074/20261208/russian-strike-kills-3-near-vinnytsia-peace-talks-stall.htm"
+    },
+    {
+      "title": "Kyiv Post: Russia Pounds Kyiv for Fifth Straight Day as Allies Press Moscow for Peace Talks",
+      "url": "https://www.kyivpost.com/post/92126"
+    },
+    {
+      "title": "CBC: Iran-backed Houthi rebels strike landmark skyscraper in Saudi capital, injuring 13",
+      "url": "https://www.cbc.ca/news/world/houthi-attack-kingdom-tower-saudi-ariabia-9.7453773"
+    },
+    {
+      "title": "NBC News: Iran-backed Houthis strike iconic skyscraper in Saudi capital, injuring 13",
+      "url": "https://www.nbcnews.com/world/saudi-arabia/missile-hits-central-riyadh-houthis-threaten-attack-tower-reuters-witn-rcna613613"
+    },
+    {
+      "title": "Washington Post: Riyadh's landmark Kingdom Tower damaged in Houthi attack",
+      "url": "https://www.washingtonpost.com/world/2026/12/09/riyadh-landmark-kingdom-tower-damaged-houthi-attack/"
+    },
+    {
+      "title": "Fox Business: December FOMC – Fed hikes interest rates amid stubborn inflation",
+      "url": "https://www.foxbusiness.com/economy/federal-reserve-interest-rate-decision-december-9-2026"
+    },
+    {
+      "title": "CNBC: Fed interest rate decision December 2026: Live updates",
+      "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+    },
+    {
+      "title": "Yahoo Finance: Interest rates live updates – Federal Reserve raises rates by 25 basis points",
+      "url": "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-federal-reserve-meets-for-final-interest-rate-decision-of-2026-with-dot-plot-in-focus-153511028.html"
+    },
+    {
+      "title": "Kiplinger: December Fed Meeting – Updates and Commentary",
+      "url": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"
+    },
+    {
+      "title": "Yahoo Finance: Stock market today – Dow slips, S&P 500 and Nasdaq eke out gains as Fed signals more rate hikes in 2027",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-fed-hikes-interest-rates-210421172.html"
+    },
+    {
+      "title": "CNBC: S&P 500 ends flat Wednesday as Fed forecast for more rate hikes puts traders on edge: Live updates",
+      "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html"
+    },
+    {
+      "title": "ETtoday：台股量縮收跌344點 台積電跌10元至2120",
+      "url": "https://finance.ettoday.net/news/3285937"
+    },
+    {
+      "title": "CNBC: Nvidia files delayed 10-Q after Jensen Huang return",
+      "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html"
+    },
+    {
+      "title": "SEC: NVIDIA CORP – Form 10-Q (quarter ended Oct. 25, 2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm"
+    },
+    {
+      "title": "TechCrunch: As Google launches its AI agent 'minis,' Meta's Muse comes to Messenger",
+      "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/"
+    },
+    {
+      "title": "Let's Data Science: Meta brings Muse AI agent to Messenger and Facebook",
+      "url": "https://letsdatascience.com/news/meta-brings-muse-ai-agent-to-messenger-and-facebook-8c881707"
+    },
+    {
+      "title": "Engadget: Tidal is banning AI-generated music entirely",
+      "url": "https://www.engadget.com/2326812/tidal-is-banning-ai-generated-music/"
+    },
+    {
+      "title": "DJ Mag: Tidal bans AI-generated music",
+      "url": "https://djmag.com/news/tidal-bans-ai-generated-music"
+    },
+    {
+      "title": "Notebookcheck: Tidal bans AI-generated music and removes 29 million songs",
+      "url": "https://www.notebookcheck.net/Tidal-bans-AI-generated-music-and-removes-29-million-songs.1459690.0.html"
+    }
+  ]
+}

@@ -22,6 +22,78 @@
  },
  "days": [
   {
+   "date": "2026-12-10",
+   "title": "🌏 每日早報｜2026/12/10",
+   "items": [
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "以色列國會今日信任投票，艾森柯特與極端正統派政黨達成協議；尼坦雅胡號召上街抗議",
+     "anchor": "world-1"
+    },
+    {
+     "section": "world",
+     "category": "台灣與亞太",
+     "title": "南韓執政黨提案彈劾大法院院長曹喜大，若通過將是憲政史上首例",
+     "anchor": "world-2"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "墨西哥多地數千人上街，抗議選舉規則偏袒執政的國家復興運動黨",
+     "anchor": "world-3"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "普丁稱將拿下整個札波羅熱州；烏克蘭攻擊俄西部 8 死，和談仍無日期",
+     "anchor": "world-4"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "胡塞攻擊利雅德地標王國塔 13 人受傷，不到一週內第二座地標大樓遇襲",
+     "anchor": "world-5"
+    },
+    {
+     "section": "markets",
+     "category": "美股",
+     "title": "聯準會升息一碼至 4%～4.25%，點陣圖暗示 2027 年再升兩次",
+     "anchor": "markets-1"
+    },
+    {
+     "section": "markets",
+     "category": "台股",
+     "title": "美股決議後收復跌幅，標普持平、那斯達克小漲；台股量縮跌 344 點",
+     "anchor": "markets-2"
+    },
+    {
+     "section": "markets",
+     "category": "產業與個股",
+     "title": "輝達補交延遲季報：外部調查仍在進行，盤後股價小漲約 1%",
+     "anchor": "markets-3"
+    },
+    {
+     "section": "ai",
+     "category": "模型與產品",
+     "title": "Meta 將 AI 代理 Muse 擴及 Messenger 與 Facebook；Google 推出代理產品「minis」",
+     "anchor": "ai-1"
+    },
+    {
+     "section": "ai",
+     "category": "產業與投資",
+     "title": "Tidal 12/9 起移除全 AI 生成音樂，影響約 2,700 萬～2,900 萬首",
+     "anchor": "ai-2"
+    },
+    {
+     "section": "ai",
+     "category": "晶片與算力",
+     "title": "輝達季報揭露美國證管會、司法部與商務部調查仍在進行",
+     "anchor": "ai-3"
+    }
+   ]
+  },
+  {
    "date": "2026-12-09",
    "title": "🌏 每日早報｜2026/12/09",
    "items": [
