@@ -22,6 +22,84 @@
  },
  "days": [
   {
+   "date": "2026-12-11",
+   "title": "🌏 每日早報｜2026/12/11",
+   "items": [
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "艾森柯特贏得以色列國會信任投票出任總理，尼坦雅胡下台",
+     "anchor": "world-1"
+    },
+    {
+     "section": "world",
+     "category": "台灣與亞太",
+     "title": "南韓國會通過彈劾大法院院長曹喜大，憲法法院 180 天內裁決",
+     "anchor": "world-2"
+    },
+    {
+     "section": "world",
+     "category": "全球經濟與市場",
+     "title": "美國政府經費今晚到期：眾院通過臨時撥款，參院程序表決失敗",
+     "anchor": "world-3"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "南非總統拉瑪佛沙在國會拒絕下台，稱仍有使命要完成",
+     "anchor": "world-4"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "幾內亞比索軍政府將選舉延到 2028 年，軍事統治再延兩年",
+     "anchor": "world-5"
+    },
+    {
+     "section": "markets",
+     "category": "美股",
+     "title": "美股重挫：道瓊跌 1,587 點，通膨數據與 AI 資金疑慮夾擊",
+     "anchor": "markets-1"
+    },
+    {
+     "section": "markets",
+     "category": "產業與個股",
+     "title": "博通財報優於預期：AI 晶片營收年增 245%，上調明年 AI 營收展望",
+     "anchor": "markets-2"
+    },
+    {
+     "section": "markets",
+     "category": "台股",
+     "title": "台股 12/10 收漲 247 點，台積電除息秒填息卻收黑；三大法人連五賣",
+     "anchor": "markets-3"
+    },
+    {
+     "section": "ai",
+     "category": "產業與投資",
+     "title": "Nscale 暫停為 Anthropic 興建的西維吉尼亞資料中心，待明年第一季完成融資",
+     "anchor": "ai-1"
+    },
+    {
+     "section": "ai",
+     "category": "政策與監管",
+     "title": "微軟總裁史密斯：人類已集體失去對 AI 的控制，促國會 2027 上半年立法",
+     "anchor": "ai-2"
+    },
+    {
+     "section": "ai",
+     "category": "研究與安全",
+     "title": "Anthropic 研究：預訓練資料是 AI 模型錯位的重要來源，後訓練難以完全消除",
+     "anchor": "ai-3"
+    },
+    {
+     "section": "ai",
+     "category": "產業與投資",
+     "title": "AI 代理搜尋引擎 Exa 募資 5 億美元，估值 70 億美元",
+     "anchor": "ai-4"
+    }
+   ]
+  },
+  {
    "date": "2026-12-10",
    "title": "🌏 每日早報｜2026/12/10",
    "items": [
