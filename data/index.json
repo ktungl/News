@@ -22,6 +22,90 @@
  },
  "days": [
   {
+   "date": "2026-12-12",
+   "title": "🌏 每日早報｜2026/12/12",
+   "items": [
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "美國眾院第四度通過伊朗戰爭權力決議，油價跌至 8 月以來低點",
+     "anchor": "world-1"
+    },
+    {
+     "section": "world",
+     "category": "全球經濟與市場",
+     "title": "美國參院以 85 比 14 推進臨時撥款案，政府可能短暫停擺",
+     "anchor": "world-2"
+    },
+    {
+     "section": "world",
+     "category": "台灣與亞太",
+     "title": "泰國總理阿努廷通過不信任投票，反對派指控濫權",
+     "anchor": "world-3"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "基輔市中心汽車炸彈爆炸，烏克蘭准將等 4 名軍人身亡",
+     "anchor": "world-4"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "加拿大總理卡尼宣布成立對外情報機構，降低對美依賴",
+     "anchor": "world-5"
+    },
+    {
+     "section": "world",
+     "category": "ESG／氣候與歐盟法規",
+     "title": "歐盟就數位歐元法律框架達成政治協議，商家須接受現金",
+     "anchor": "world-6"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "伊朗大學因節能停課改線上，德黑蘭等地學生抗議",
+     "anchor": "world-7"
+    },
+    {
+     "section": "markets",
+     "category": "台股",
+     "title": "台股暴跌 2,065 點、寫史上第 6 大跌點，台積電跌百元收 2,010 元",
+     "anchor": "markets-1"
+    },
+    {
+     "section": "markets",
+     "category": "美股",
+     "title": "美股週五漲跌互見：晶片股反彈、那斯達克漲 1%，但主要指數全週下跌",
+     "anchor": "markets-2"
+    },
+    {
+     "section": "markets",
+     "category": "產業與個股",
+     "title": "博通財報效應延燒，股價單日大漲約 7%～9% 領漲晶片股",
+     "anchor": "markets-3"
+    },
+    {
+     "section": "ai",
+     "category": "研究與安全",
+     "title": "Anthropic 調升兩項風險評級：AI 研發自動化風險改列「不確定」，延後新模型預訓練",
+     "anchor": "ai-1"
+    },
+    {
+     "section": "ai",
+     "category": "模型與產品",
+     "title": "Google 企業版 Gemini 代理全球上線，開放採用 Claude 與 OpenAI 模型",
+     "anchor": "ai-2"
+    },
+    {
+     "section": "ai",
+     "category": "產業與投資",
+     "title": "機器人訓練資料新創 Mecka 募資 1.26 億美元，兩個月內再融資",
+     "anchor": "ai-3"
+    }
+   ]
+  },
+  {
    "date": "2026-12-11",
    "title": "🌏 每日早報｜2026/12/11",
    "items": [

@@ -1,0 +1,516 @@
+{
+  "date": "2026-12-12",
+  "title": "🌏 每日早報｜2026/12/12",
+  "generated_at": "2026-12-12T07:30:00+08:00",
+  "sections": [
+    {
+      "id": "world",
+      "name": "國際新聞",
+      "items": [
+        {
+          "title": "美國眾院第四度通過伊朗戰爭權力決議，油價跌至 8 月以來低點",
+          "category": "國際政治與地緣",
+          "summary": "美國眾議院 12/10 以 213 比 208 通過由共和黨議員馬西（Thomas Massie）與民主黨議員康納（Ro Khanna）提出的伊朗戰爭權力決議，要求總統除非獲國會授權，否則撤出與伊朗交戰的美軍；這是眾院第四度通過類似決議，有 4 名共和黨議員跨黨支持。白宮反對，稱決議範圍過廣，可能在危機中造成作戰癱瘓。決議將送交參議院，參院 11 月曾否決前一版決議。受伊朗戰事可能降溫的預期、以色列政權輪替等因素影響，國際油價 12/11 大跌，布蘭特原油跌至 8 月以來低點。（註：油價跌幅各家盤中數字不一，約在 6%～8% 之間。）",
+          "why": "國會限制對伊朗用兵的壓力升高，若戰事降溫，將影響荷莫茲海峽航運、油價與全球通膨走勢。",
+          "glossary": [
+            {
+              "term": "戰爭權力決議",
+              "def": "依美國 1973 年《戰爭權力法》，國會可要求總統撤出未經授權的軍事行動。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Fox News: House passes fourth Iran war powers resolution in effort to limit Trump's authority",
+              "url": "https://www.foxnews.com/politics/house-passes-fourth-iran-war-powers-resolution-effort-limit-trumps-authority"
+            },
+            {
+              "title": "Stars and Stripes: House approves another resolution to stop Iran war",
+              "url": "https://www.stripes.com/theaters/us/2026-12-10/house-passes-war-powers-resolution-23724676.html"
+            },
+            {
+              "title": "Washington Examiner: House passes latest Iran war powers resolution in rebuke to Trump",
+              "url": "https://www.washingtonexaminer.com/news/house/4830536/house-passes-iran-war-powers-resolution-trump/"
+            },
+            {
+              "title": "OilPrice.com: Oil Prices Slide 7% as Peace Hopes Outrun Gulf Risks",
+              "url": "https://oilprice.com/Energy/Energy-General/Oil-Prices-Slide-7-as-Peace-Hopes-Outrun-Gulf-Risks.html"
+            },
+            {
+              "title": "FXEmpire: Crude Oil Price Forecast: WTI and Brent Plunge as War Premium Fades",
+              "url": "https://www.fxempire.com/forecasts/article/crude-oil-price-forecast-wti-and-brent-plunge-as-war-premium-fades-1651553"
+            }
+          ]
+        },
+        {
+          "title": "美國參院以 85 比 14 推進臨時撥款案，政府可能短暫停擺",
+          "category": "全球經濟與市場",
+          "summary": "美國參議院 12/11 以 85 比 14 通過程序表決，推進眾院已通過、將政府經費延長至 2027 年 3 月 19 日的臨時撥款案。不過，要在 12/11 美東時間午夜期限前完成最終表決，需全體參議員同意縮短 30 小時的辯論時間；報導指出，共和黨參議員史考特（Rick Scott）要求另行表決他的日光節約時間相關法案，否則不同意加速。若未達成協議，最終表決可能延到 12/12 傍晚，政府將出現影響很小的短暫停擺。截至本報發稿，尚未查到最終表決結果。",
+          "why": "本報 12/11 報導參院程序表決失敗，如今改推眾院版本並跨過門檻；即使出現短暫停擺，影響預料有限。",
+          "glossary": [
+            {
+              "term": "程序表決",
+              "def": "參議院在正式表決法案前，決定是否結束辯論、進入下一步的表決，通常需 60 票。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Government Executive: Stopgap funding bill to avert government shutdown clears early Senate vote",
+              "url": "https://www.govexec.com/management/2026/12/stopgap-funding-bill-avert-government-shutdown-clears-early-senate-vote/417736/"
+            },
+            {
+              "title": "ABC News: Senate easily advances government funding in key test vote",
+              "url": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823"
+            },
+            {
+              "title": "NPR: Senate inches closer on vote to avoid an end-of-day government shutdown",
+              "url": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote"
+            },
+            {
+              "title": "Washington Times: Senate takes first step to avoid midnight shutdown, but temporary funding lapse still possible",
+              "url": "https://www.washingtontimes.com/news/2026/dec/11/senate-takes-first-step-avoid-midnight-shutdown-temporary-funding/"
+            }
+          ]
+        },
+        {
+          "title": "泰國總理阿努廷通過不信任投票，反對派指控濫權",
+          "category": "台灣與亞太",
+          "summary": "泰國國會 12/11 對總理阿努廷（Anutin Charnvirakul）的不信任案進行表決，阿努廷以大幅差距過關，國防部長也獲得相同結果。這是阿努廷政府在 2 月大選大勝後首度面對不信任案，反對派人民黨在四天辯論中指控政府干預獨立監督機關、濫用權力圖利自身與盟友，政府否認所有指控。路透報導，另外 17 名部長的不信任表決仍在進行。（註：票數各家說法不一，路透與 The Nation 為 346 票支持、148 票反對、5 票棄權，美聯社為 345 票支持、148 票反對、6 票棄權。）",
+          "why": "執政聯盟在下議院握有明顯多數，阿努廷順利過關有助政局穩定，但反對派對濫權的指控可能持續發酵。",
+          "glossary": [
+            {
+              "term": "不信任案",
+              "def": "國會對總理或部長進行的表決，若通過，該官員須去職。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "KSAT (AP): Thai prime minister survives confidence vote after opponents accuse him of abusing power",
+              "url": "https://www.ksat.com/news/world/2026/12/11/thai-prime-minister-survives-no-confidence-vote-after-debate-over-abuse-of-power-allegations/"
+            },
+            {
+              "title": "The Nation: Anutin survives censure vote with 346 votes in favour and 148 against",
+              "url": "https://www.nationthailand.com/news/politics/40074513"
+            },
+            {
+              "title": "Express Tribune (Reuters): Thai PM Anutin, 17 ministers win parliamentary confidence vote",
+              "url": "https://tribune.com.pk/story/2645063/thai-pm-anutin-17-ministers-win-parliamentary-confidence-vote"
+            }
+          ]
+        },
+        {
+          "title": "基輔市中心汽車炸彈爆炸，烏克蘭准將等 4 名軍人身亡",
+          "category": "國際政治與地緣",
+          "summary": "烏克蘭首都基輔市中心 12/11 發生汽車爆炸，警方表示造成 4 人死亡、1 人受傷。CBC 引述執法官員指出，罹難者中軍階最高的是北方作戰司令部副司令西爾琴科（Serhii Sirchenko）准將；他曾於 2024 年至 2026 年 4 月指揮第 11 軍，2023 年獲頒「烏克蘭英雄」稱號。烏克蘭總檢察長辦公室將事件定性為恐怖攻擊並展開調查，烏克蘭國安局（SBU）指稱這是俄羅斯破壞國家穩定的行動，但基輔市長克里契科表示爆炸與俄軍空襲無關。目前尚未公布嫌犯。（註：官方尚未正式確認罹難者姓名。）",
+          "why": "在和談停滯之際，高階將領在首都遇襲，顯示戰事已延伸到前線以外的暗殺與破壞行動。",
+          "glossary": [
+            {
+              "term": "准將",
+              "def": "軍階介於上校與少將之間的將官。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "CBC: Car bomb in central Kyiv kills senior Ukrainian military commander and 3 others",
+              "url": "https://www.cbc.ca/news/world/car-bombing-ukraine-9.7457252"
+            },
+            {
+              "title": "Kyiv Independent: General, officers killed in Kyiv car bombing attack, source says",
+              "url": "https://kyivindependent.com/deadly-car-explosion-rocks-central-kyiv-kills-4/"
+            },
+            {
+              "title": "The Moscow Times: Car Blast in Kyiv Kills Ukrainian General",
+              "url": "https://www.themoscowtimes.com/2026/12/11/car-blast-in-kyiv-kills-ukrainian-general-a812502"
+            }
+          ]
+        },
+        {
+          "title": "加拿大總理卡尼宣布成立對外情報機構，降低對美依賴",
+          "category": "國際政治與地緣",
+          "summary": "加拿大總理卡尼（Mark Carney）12/10 宣布，加拿大將設立對外人力情報機構，在海外蒐集貿易、外交與全球政治相關情報。卡尼表示，加拿大是七大工業國（G7）中唯一沒有對外人力情報機構的國家。新機構將先設於現有的加拿大安全情報局（CSIS）之下，18 個月後檢討是否獨立；卡尼強調任務是蒐集情報，不具「攻擊能力」。報導指出，此舉也是卡尼降低對美國依賴的一環。（註：機構狀態說法不一，CBC 稱已在海外運作，半島電視台則稱將於 2027 年初送國會審議。）",
+          "why": "美加關係緊張下，加拿大強化自主情報能力，反映盟國對美國可靠性的重新評估。",
+          "glossary": [
+            {
+              "term": "人力情報",
+              "def": "透過人員接觸、線人等方式取得的情報，相對於監聽、衛星等技術情報。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Al Jazeera: 'Gap is being filled': Canada's Carney to launch foreign spy service",
+              "url": "https://www.aljazeera.com/news/2026/12/10/gap-is-being-filled-canadas-carney-to-launch-foreign-spy-service"
+            },
+            {
+              "title": "CBC: Canada enters the foreign spy game with secret overseas service",
+              "url": "https://www.cbc.ca/news/politics/canada-foreign-intelligence-service-9.7455312"
+            },
+            {
+              "title": "The Hill: Carney says Canada to create foreign spy agency for the first time",
+              "url": "https://thehill.com/policy/international/6272139-carney-canada-foreign-spy-agency/"
+            }
+          ]
+        },
+        {
+          "title": "歐盟就數位歐元法律框架達成政治協議，商家須接受現金",
+          "category": "ESG／氣候與歐盟法規",
+          "summary": "歐洲議會與歐盟理事會 12/10 就數位歐元的法律框架，以及現金法定貨幣地位的配套法案達成臨時政治協議，歐盟執委會表示歡迎。依協議，個人持有數位歐元的上限由歐洲央行在各國政府設定的總上限內訂定；銀行、電子貨幣業者、郵局與受監管的加密資產業者都可提供數位歐元服務，持有、轉帳與收款等基本服務對消費者免費。另一項法案要求歐盟境內商家原則上須接受歐元紙鈔與硬幣。兩項法案仍待技術定稿與正式通過，之後由歐洲央行決定是否發行及時程。（註：個人持有上限約 3,000 歐元的說法僅見單一報導。）",
+          "why": "數位歐元被視為降低歐洲對美國支付網路依賴的工具，也將改變銀行存款與零售支付生態。",
+          "glossary": [
+            {
+              "term": "數位歐元",
+              "def": "由歐洲央行發行的電子形式歐元，與現金同屬央行貨幣。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "European Commission: Commission welcomes political agreement laying foundation for a digital euro",
+              "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2481"
+            },
+            {
+              "title": "Yahoo Finance: EU reaches agreement on legal framework for digital euro",
+              "url": "https://finance.yahoo.com/news/eu-reaches-agreement-legal-framework-063659964.html"
+            },
+            {
+              "title": "Sofia Globe: European Parliament and EU ministers reach deal on digital euro, cash in EU",
+              "url": "https://sofiaglobe.com/2026/12/10/european-parliament-and-eu-ministers-reach-deal-on-digital-euro-cash-in-eu/"
+            }
+          ]
+        },
+        {
+          "title": "伊朗大學因節能停課改線上，德黑蘭等地學生抗議",
+          "category": "國際政治與地緣",
+          "summary": "伊朗當局宣布大學改為線上上課 10 天、宿舍停供照明與暖氣後，德黑蘭等地學生 12/10 晚間起發起抗議。據美國人權組織 HRANA 等消息，抗議出現在阿拉梅·塔巴塔巴伊大學、德黑蘭大學、哈拉茲米大學與沙希德·貝赫什提大學，大不里士大學也有學生抗議，部分學生拒絕搬離宿舍。學生高喊實體上課與宿舍是基本權利。當局表示停課是為了節約能源並控制流感疫情。（註：抗議影片與規模未經獨立證實，主要依據 HRANA 等單一來源。）",
+          "why": "戰爭與制裁下的能源短缺開始衝擊伊朗民生，大學生抗議可能成為社會不滿的指標。",
+          "glossary": [
+            {
+              "term": "HRANA",
+              "def": "總部設在美國的伊朗人權活動人士新聞社，長期記錄伊朗境內抗議與逮捕。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Times of Israel: Iran students protest move to online classes as universities shut",
+              "url": "https://www.timesofisrael.com/liveblog_entry/iran-students-protest-move-to-online-classes-as-universities-shut"
+            },
+            {
+              "title": "Arab News: Iran students protest move to online classes as universities shut: reports",
+              "url": "https://www.arabnews.com/middle-east/iran-students-protest-move-to-online-classes-as-universities-shut-reports-3016124"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "股市觀察（美股・台股）",
+      "items": [
+        {
+          "title": "台股暴跌 2,065 點、寫史上第 6 大跌點，台積電跌百元收 2,010 元",
+          "category": "台股",
+          "summary": "受美股前一晚重挫與 AI 產業融資疑慮衝擊，台股 12/11 加權指數下跌 2,065.73 點（5.31%），收 36,814.39 點，失守 37,000 點，為史上第 6 大收盤跌點；盤中最低 36,743.82 點。台積電下跌 100 元（4.74%）收 2,010 元，聯發科下跌 310 元（8.17%）收 3,485 元，台達電盤中一度跌停、終場下跌 90 元收 955 元。三大法人合計賣超約 707.89 億元，以外資賣超最多。（註：成交金額報導不一，約 5,762 億～5,774 億元。）",
+          "why": "權值股全面重挫，顯示市場對 AI 基礎建設資金與升息前景的擔憂已直接衝擊台灣 AI 供應鏈。",
+          "glossary": [
+            {
+              "term": "權值股",
+              "def": "市值大、在指數中比重高的股票，漲跌對大盤影響最大。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "公視新聞：AI融資疑慮、Fed升息隱憂 台股收盤跌2065點史上第6大",
+              "url": "https://news.pts.org.tw/article/839719"
+            },
+            {
+              "title": "NOWnews：台股重挫2065點史上第6大收盤跌點 台積電跌100元收2010元",
+              "url": "https://www.nownews.com/news/6900020"
+            },
+            {
+              "title": "經濟日報：台積電陷入2千元保衛戰 大盤收低2,065點、寫史上第六大跌點",
+              "url": "https://money.udn.com/money/story/5607/9934329"
+            },
+            {
+              "title": "Yahoo奇摩新聞：台股暴跌2065點創史上第6大收盤跌點 台積電跌100元、台達電聯發科跌逾8%",
+              "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E6%9A%B4%E8%B7%8C2065%E9%BB%9E%E5%89%B5%E5%8F%B2%E4%B8%8A%E7%AC%AC6%E5%A4%A7%E6%94%B6%E7%9B%A4%E8%B7%8C%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E8%B7%8C100%E5%85%83-%E5%8F%B0%E9%81%94%E9%9B%BB%E8%81%AF%E7%99%BC%E7%A7%91%E8%B7%8C%E9%80%BE8-061500375.html"
+            }
+          ]
+        },
+        {
+          "title": "美股週五漲跌互見：晶片股反彈、那斯達克漲 1%，但主要指數全週下跌",
+          "category": "美股",
+          "summary": "12/11 美股收盤漲跌互見：那斯達克上漲 1.09% 收約 23,588 點，標普 500 上漲 0.28% 收 7,066.17 點，道瓊則因能源股走弱下跌 154.71 點（0.31%）收 48,993.88 點。半導體股從前一天的賣壓中反彈。油價大跌壓抑能源類股。全週來看，道瓊與標普 500 跌幅都超過 3%，那斯達克全週跌逾 2%。",
+          "why": "晶片股反彈顯示部分資金逢低承接，但全週跌幅反映升息與 AI 融資疑慮尚未消散。",
+          "glossary": [
+            {
+              "term": "能源股",
+              "def": "石油、天然氣等能源相關企業的股票，股價常隨油價波動。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "CNBC: Nasdaq jumps 1% Friday as tech stocks rally, but index notches losing week",
+              "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+            },
+            {
+              "title": "Motley Fool: Stock Market Today, Dec. 11: Broadcom Jumps Nearly 9% as Nasdaq Bounces, but Dow Slips",
+              "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/"
+            },
+            {
+              "title": "Yahoo Finance: Stock market today: Dow, S&P 500, Nasdaq post weekly losses after volatile sell-off",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html"
+            }
+          ]
+        },
+        {
+          "title": "博通財報效應延燒，股價單日大漲約 7%～9% 領漲晶片股",
+          "category": "產業與個股",
+          "summary": "博通 12/11 股價大漲，帶動晶片股從 12/10 的 AI 族群賣壓中反彈。本報 12/11 報導，博通公布第四季 AI 半導體營收年增 245% 至 223 億美元，並把 2027 會計年度 AI 營收展望上調至 1,250 億美元。（註：漲幅各家報導不一，Motley Fool 為 8.72%，另有 7.24% 的說法。）",
+          "why": "博通的 AI 營收展望成為市場在 AI 疑慮中少數的正面支撐。",
+          "glossary": [
+            {
+              "term": "ASIC",
+              "def": "特殊應用積體電路，為特定用途客製化設計的晶片，博通為大型雲端業者設計的 AI 晶片即屬此類。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Motley Fool: Why Broadcom Stock Is Jumping Again",
+              "url": "https://www.fool.com/investing/2026/12/11/why-broadcom-stock-is-jumping-again/"
+            },
+            {
+              "title": "Motley Fool: Stock Market Today, Dec. 11: Broadcom Jumps Nearly 9% as Nasdaq Bounces, but Dow Slips",
+              "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/"
+            }
+          ]
+        }
+      ],
+      "mood": "驚魂未定：台股補跌 2,065 點寫史上第 6 大跌點，美股週五晶片股反彈但全週下跌，油價大跌、美國政府撥款仍待參院最終表決。",
+      "outlook": "美股 12/10 重挫後，台股 12/11 反映 AI 融資疑慮與升息隱憂，加權指數大跌 2,065 點，台積電、聯發科等權值股全面走弱，三大法人大幅賣超。美股週五晶片股反彈，博通大漲，那斯達克收漲約 1%，但主要指數全週仍下跌。油價則因市場預期伊朗戰事可能降溫而大跌。接下來的變數包括美國參院撥款案最終表決、甲骨文 12/14 財報，以及 AI 族群能否止穩。以上僅整理市場資訊與各方觀點，不構成投資建議。"
+    },
+    {
+      "id": "ai",
+      "name": "AI 科技發展",
+      "items": [
+        {
+          "title": "Anthropic 調升兩項風險評級：AI 研發自動化風險改列「不確定」，延後新模型預訓練",
+          "category": "研究與安全",
+          "summary": "Anthropic 12/10 更新其 8 月發布的風險報告，指出內部尚未公開的「Model 7」能力超過 8 月報告涵蓋的模型。公司將「自動化 AI 研發」風險從「低」改為「不確定」，表示已無法有信心地稱之為低，但認為「中」或「高」又過度誇大；災難性錯位風險則從「非常低」調升為「低」，並表示這項調整並非源自任何內部事件或特定觀察。Anthropic 也將下一代前沿模型的預訓練延到明年 1 月，以強化模型權重安全與對齊品質，並計畫在未來幾個月發布下一份完整風險報告。（註：Anthropic 是開發本系統的公司。）（註：延後幅度說法不一，部分報導稱至少延後六週。）",
+          "why": "領先 AI 公司公開承認模型可能加速 AI 研發自動化，顯示前沿 AI 風險管理正進入新階段，也可能影響業界與監管者的標準。",
+          "glossary": [
+            {
+              "term": "負責任擴展政策（RSP）",
+              "def": "Anthropic 依模型能力門檻決定安全措施的內部政策。"
+            },
+            {
+              "term": "錯位（misalignment）",
+              "def": "AI 模型的行為偏離開發者或使用者原本意圖的情況。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Anthropic: Updating the alignment and AI R&D risk assessments from our August Risk Report",
+              "url": "https://www.anthropic.com/news/risk-report-updates"
+            },
+            {
+              "title": "Quartz: Anthropic calls AI R&D risk 'uncertain,' delays next model training",
+              "url": "https://qz.com/anthropic-ai-research-risk-uncertain-delays-training-121126"
+            },
+            {
+              "title": "Interesting Engineering: Anthropic raises misalignment risks, delays its next model further",
+              "url": "https://interestingengineering.com/ai-robotics/anthropic-misalignment-risks-model-training-delay"
+            }
+          ]
+        },
+        {
+          "title": "Google 企業版 Gemini 代理全球上線，開放採用 Claude 與 OpenAI 模型",
+          "category": "模型與產品",
+          "summary": "事件發生在 12/9，本報此前未報導，故補入。Axios 獨家報導，Google 12/9 宣布企業版 Gemini 代理全球上線，管理者即日起可選擇啟用 Anthropic 的 Claude Opus 5.5 與 Claude Sonnet 5.5，OpenAI 模型預計下週進入預覽。代理可依任務自動選擇使用的模型，Google 主管表示負責某項任務的「可能是 Google 模型，也可能不是」。Google 也把代理整合進 Workspace，並連接 Microsoft 365、Salesforce、Slack 等企業軟體。（註：Anthropic 是開發本系統的公司。）（註：OpenAI 模型預覽的確切日期報導不一。）",
+          "why": "Google 讓自家企業代理採用競爭對手模型，顯示企業 AI 市場正走向多模型並存，平台角色比單一模型更重要。",
+          "glossary": [
+            {
+              "term": "企業代理",
+              "def": "為企業工作流程設計、可跨應用程式執行任務的 AI 代理。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Yahoo Tech (Axios): Exclusive: Google allows Gemini enterprise agent to tap OpenAI, Anthropic models",
+              "url": "https://tech.yahoo.com/ai/gemini/articles/exclusive-google-allows-gemini-enterprise-140057113.html"
+            },
+            {
+              "title": "Windows Forum: Google Gemini Agent Goes Global With OpenAI Preview, Claude and Microsoft 365 Integration",
+              "url": "https://windowsforum.com/news/google-gemini-agent-goes-global-with-openai-preview-claude-and-microsoft-365-integration.456095/"
+            }
+          ]
+        },
+        {
+          "title": "機器人訓練資料新創 Mecka 募資 1.26 億美元，兩個月內再融資",
+          "category": "產業與投資",
+          "summary": "事件發生在 12/8，本報此前未報導，故補入。TechCrunch 報導，提供機器人訓練資料的新創 Mecka 完成 1.26 億美元 C 輪募資，估值 14 億美元，由 Lightspeed 領投；距上一輪募資僅約兩個月。（註：目前僅見 TechCrunch 單一來源。）",
+          "why": "機器人基礎模型需要大量真實世界資料，資料供應商成為資本追逐的新焦點。",
+          "glossary": [
+            {
+              "term": "C 輪募資",
+              "def": "新創公司在產品與營收初具規模後進行的第三階段股權融資。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "TechCrunch: Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+              "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "observation": "一週之內，AI 情緒從博通財報的樂觀急轉為融資疑慮：美股 12/10 重挫後，台股 12/11 補跌 2,065 點，寫下史上第 6 大跌點；美股週五晶片股反彈，但主要指數全週仍下跌。Anthropic 調升風險評級並延後新模型預訓練，Google 則讓企業代理採用對手模型。\n\n國際上，美國眾院第四度通過限制對伊朗用兵的決議，油價大跌；基輔發生汽車炸彈攻擊，泰國總理阿努廷通過不信任投票，歐盟就數位歐元達成協議，加拿大成立對外情報機構。\n\n今日可關注：美國參院撥款案最終表決結果、油價走勢，以及12/14 甲骨文財報。",
+  "sources": [
+    {
+      "title": "Fox News: House passes fourth Iran war powers resolution in effort to limit Trump's authority",
+      "url": "https://www.foxnews.com/politics/house-passes-fourth-iran-war-powers-resolution-effort-limit-trumps-authority"
+    },
+    {
+      "title": "Stars and Stripes: House approves another resolution to stop Iran war",
+      "url": "https://www.stripes.com/theaters/us/2026-12-10/house-passes-war-powers-resolution-23724676.html"
+    },
+    {
+      "title": "Washington Examiner: House passes latest Iran war powers resolution in rebuke to Trump",
+      "url": "https://www.washingtonexaminer.com/news/house/4830536/house-passes-iran-war-powers-resolution-trump/"
+    },
+    {
+      "title": "OilPrice.com: Oil Prices Slide 7% as Peace Hopes Outrun Gulf Risks",
+      "url": "https://oilprice.com/Energy/Energy-General/Oil-Prices-Slide-7-as-Peace-Hopes-Outrun-Gulf-Risks.html"
+    },
+    {
+      "title": "FXEmpire: Crude Oil Price Forecast: WTI and Brent Plunge as War Premium Fades",
+      "url": "https://www.fxempire.com/forecasts/article/crude-oil-price-forecast-wti-and-brent-plunge-as-war-premium-fades-1651553"
+    },
+    {
+      "title": "Government Executive: Stopgap funding bill to avert government shutdown clears early Senate vote",
+      "url": "https://www.govexec.com/management/2026/12/stopgap-funding-bill-avert-government-shutdown-clears-early-senate-vote/417736/"
+    },
+    {
+      "title": "ABC News: Senate easily advances government funding in key test vote",
+      "url": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823"
+    },
+    {
+      "title": "NPR: Senate inches closer on vote to avoid an end-of-day government shutdown",
+      "url": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote"
+    },
+    {
+      "title": "Washington Times: Senate takes first step to avoid midnight shutdown, but temporary funding lapse still possible",
+      "url": "https://www.washingtontimes.com/news/2026/dec/11/senate-takes-first-step-avoid-midnight-shutdown-temporary-funding/"
+    },
+    {
+      "title": "KSAT (AP): Thai prime minister survives confidence vote after opponents accuse him of abusing power",
+      "url": "https://www.ksat.com/news/world/2026/12/11/thai-prime-minister-survives-no-confidence-vote-after-debate-over-abuse-of-power-allegations/"
+    },
+    {
+      "title": "The Nation: Anutin survives censure vote with 346 votes in favour and 148 against",
+      "url": "https://www.nationthailand.com/news/politics/40074513"
+    },
+    {
+      "title": "Express Tribune (Reuters): Thai PM Anutin, 17 ministers win parliamentary confidence vote",
+      "url": "https://tribune.com.pk/story/2645063/thai-pm-anutin-17-ministers-win-parliamentary-confidence-vote"
+    },
+    {
+      "title": "CBC: Car bomb in central Kyiv kills senior Ukrainian military commander and 3 others",
+      "url": "https://www.cbc.ca/news/world/car-bombing-ukraine-9.7457252"
+    },
+    {
+      "title": "Kyiv Independent: General, officers killed in Kyiv car bombing attack, source says",
+      "url": "https://kyivindependent.com/deadly-car-explosion-rocks-central-kyiv-kills-4/"
+    },
+    {
+      "title": "The Moscow Times: Car Blast in Kyiv Kills Ukrainian General",
+      "url": "https://www.themoscowtimes.com/2026/12/11/car-blast-in-kyiv-kills-ukrainian-general-a812502"
+    },
+    {
+      "title": "Al Jazeera: 'Gap is being filled': Canada's Carney to launch foreign spy service",
+      "url": "https://www.aljazeera.com/news/2026/12/10/gap-is-being-filled-canadas-carney-to-launch-foreign-spy-service"
+    },
+    {
+      "title": "CBC: Canada enters the foreign spy game with secret overseas service",
+      "url": "https://www.cbc.ca/news/politics/canada-foreign-intelligence-service-9.7455312"
+    },
+    {
+      "title": "The Hill: Carney says Canada to create foreign spy agency for the first time",
+      "url": "https://thehill.com/policy/international/6272139-carney-canada-foreign-spy-agency/"
+    },
+    {
+      "title": "European Commission: Commission welcomes political agreement laying foundation for a digital euro",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2481"
+    },
+    {
+      "title": "Yahoo Finance: EU reaches agreement on legal framework for digital euro",
+      "url": "https://finance.yahoo.com/news/eu-reaches-agreement-legal-framework-063659964.html"
+    },
+    {
+      "title": "Sofia Globe: European Parliament and EU ministers reach deal on digital euro, cash in EU",
+      "url": "https://sofiaglobe.com/2026/12/10/european-parliament-and-eu-ministers-reach-deal-on-digital-euro-cash-in-eu/"
+    },
+    {
+      "title": "Times of Israel: Iran students protest move to online classes as universities shut",
+      "url": "https://www.timesofisrael.com/liveblog_entry/iran-students-protest-move-to-online-classes-as-universities-shut"
+    },
+    {
+      "title": "Arab News: Iran students protest move to online classes as universities shut: reports",
+      "url": "https://www.arabnews.com/middle-east/iran-students-protest-move-to-online-classes-as-universities-shut-reports-3016124"
+    },
+    {
+      "title": "公視新聞：AI融資疑慮、Fed升息隱憂 台股收盤跌2065點史上第6大",
+      "url": "https://news.pts.org.tw/article/839719"
+    },
+    {
+      "title": "NOWnews：台股重挫2065點史上第6大收盤跌點 台積電跌100元收2010元",
+      "url": "https://www.nownews.com/news/6900020"
+    },
+    {
+      "title": "經濟日報：台積電陷入2千元保衛戰 大盤收低2,065點、寫史上第六大跌點",
+      "url": "https://money.udn.com/money/story/5607/9934329"
+    },
+    {
+      "title": "Yahoo奇摩新聞：台股暴跌2065點創史上第6大收盤跌點 台積電跌100元、台達電聯發科跌逾8%",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E6%9A%B4%E8%B7%8C2065%E9%BB%9E%E5%89%B5%E5%8F%B2%E4%B8%8A%E7%AC%AC6%E5%A4%A7%E6%94%B6%E7%9B%A4%E8%B7%8C%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E8%B7%8C100%E5%85%83-%E5%8F%B0%E9%81%94%E9%9B%BB%E8%81%AF%E7%99%BC%E7%A7%91%E8%B7%8C%E9%80%BE8-061500375.html"
+    },
+    {
+      "title": "CNBC: Nasdaq jumps 1% Friday as tech stocks rally, but index notches losing week",
+      "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+    },
+    {
+      "title": "Motley Fool: Stock Market Today, Dec. 11: Broadcom Jumps Nearly 9% as Nasdaq Bounces, but Dow Slips",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/"
+    },
+    {
+      "title": "Yahoo Finance: Stock market today: Dow, S&P 500, Nasdaq post weekly losses after volatile sell-off",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html"
+    },
+    {
+      "title": "Motley Fool: Why Broadcom Stock Is Jumping Again",
+      "url": "https://www.fool.com/investing/2026/12/11/why-broadcom-stock-is-jumping-again/"
+    },
+    {
+      "title": "Anthropic: Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "url": "https://www.anthropic.com/news/risk-report-updates"
+    },
+    {
+      "title": "Quartz: Anthropic calls AI R&D risk 'uncertain,' delays next model training",
+      "url": "https://qz.com/anthropic-ai-research-risk-uncertain-delays-training-121126"
+    },
+    {
+      "title": "Interesting Engineering: Anthropic raises misalignment risks, delays its next model further",
+      "url": "https://interestingengineering.com/ai-robotics/anthropic-misalignment-risks-model-training-delay"
+    },
+    {
+      "title": "Yahoo Tech (Axios): Exclusive: Google allows Gemini enterprise agent to tap OpenAI, Anthropic models",
+      "url": "https://tech.yahoo.com/ai/gemini/articles/exclusive-google-allows-gemini-enterprise-140057113.html"
+    },
+    {
+      "title": "Windows Forum: Google Gemini Agent Goes Global With OpenAI Preview, Claude and Microsoft 365 Integration",
+      "url": "https://windowsforum.com/news/google-gemini-agent-goes-global-with-openai-preview-claude-and-microsoft-365-integration.456095/"
+    },
+    {
+      "title": "TechCrunch: Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+      "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/"
+    }
+  ]
+}
