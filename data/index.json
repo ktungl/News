@@ -22,6 +22,84 @@
  },
  "days": [
   {
+   "date": "2026-12-13",
+   "title": "🌏 每日早報｜2026/12/13",
+   "items": [
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "川普：普丁同意跨年與東正教聖誕兩段停火，俄烏完成換俘協議",
+     "anchor": "world-1"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "俄軍空襲札波羅熱兩輛公車，27 人死亡、含一名兒童",
+     "anchor": "world-2"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "塞爾維亞炸藥工廠爆炸至少 11 死、近 1,800 人受傷，全國哀悼三天",
+     "anchor": "world-3"
+    },
+    {
+     "section": "world",
+     "category": "全球經濟與市場",
+     "title": "美國參院 82 比 14 通過臨時撥款案，政府停擺危機解除",
+     "anchor": "world-4"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "祕魯參院通過終止非正式礦工登記制度，礦工封路抗議",
+     "anchor": "world-5"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "特拉維夫兩派集會：支持與反對艾森柯特新政府的民眾各自上街",
+     "anchor": "world-6"
+    },
+    {
+     "section": "markets",
+     "category": "產業與個股",
+     "title": "本週看點：甲骨文 12/14、美光 12/17 財報，考驗 AI 族群",
+     "anchor": "markets-1"
+    },
+    {
+     "section": "markets",
+     "category": "台股",
+     "title": "本週看點：台灣央行 12/17 理監事會，市場關注是否升息半碼",
+     "anchor": "markets-2"
+    },
+    {
+     "section": "markets",
+     "category": "美股",
+     "title": "本週看點：美國 PPI 與零售銷售，歐、英、日央行可能同步升息",
+     "anchor": "markets-3"
+    },
+    {
+     "section": "ai",
+     "category": "模型與產品",
+     "title": "OpenAI 推出 GPT-6.3 Astra，強化程式與視覺設計，奧特曼為前一版致歉",
+     "anchor": "ai-1"
+    },
+    {
+     "section": "ai",
+     "category": "產業與投資",
+     "title": "Google 傳暫停與 AI 資料標註新創 Mercor 合作",
+     "anchor": "ai-2"
+    },
+    {
+     "section": "ai",
+     "category": "政策與監管",
+     "title": "音樂出版商修訂訴狀，指 Anthropic 執行長 Amodei 批准以種子下載 LibGen",
+     "anchor": "ai-3"
+    }
+   ]
+  },
+  {
    "date": "2026-12-12",
    "title": "🌏 每日早報｜2026/12/12",
    "items": [
