@@ -22,6 +22,78 @@
  },
  "days": [
   {
+   "date": "2026-12-14",
+   "title": "🌏 每日早報｜2026/12/14",
+   "items": [
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "比利時總理德韋弗因預算僵局辭職，國王接受、政府轉為看守",
+     "anchor": "world-1"
+    },
+    {
+     "section": "world",
+     "category": "全球經濟與市場",
+     "title": "G20 峰會今起在邁阿密登場，習近平出席、普丁視訊參與",
+     "anchor": "world-2"
+    },
+    {
+     "section": "world",
+     "category": "貿易、關稅與供應鏈",
+     "title": "加拿大與印度完成自由貿易協定談判，九成五以上貨品降免關稅",
+     "anchor": "world-3"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "以色列新外長拉皮德：未來幾年不會建立巴勒斯坦國，但將修復與歐洲關係",
+     "anchor": "world-4"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "黎巴嫩真主黨支持者抗議進入第 13 天，爆裂物案與政府對峙未解",
+     "anchor": "world-5"
+    },
+    {
+     "section": "markets",
+     "category": "台股",
+     "title": "今日看點：費半週五大漲 4.24%，台指期夜盤彈 779 點，台股有望反彈",
+     "anchor": "markets-1"
+    },
+    {
+     "section": "markets",
+     "category": "產業與個股",
+     "title": "今日看點：甲骨文今晚公布財報，選擇權反映約 15% 波動",
+     "anchor": "markets-2"
+    },
+    {
+     "section": "markets",
+     "category": "美股",
+     "title": "本週看點：美國 PPI、零售銷售與週五「三巫日」，台美央行接連決策",
+     "anchor": "markets-3"
+    },
+    {
+     "section": "ai",
+     "category": "產業與投資",
+     "title": "輝達將黃仁勳年薪降為 1 美元，復職前已放棄約 1.89 億美元股票獎酬",
+     "anchor": "ai-1"
+    },
+    {
+     "section": "ai",
+     "category": "政策與監管",
+     "title": "美司法部起訴中國商人，指控協助 Megaspeed 走私輝達 AI 晶片到中國",
+     "anchor": "ai-2"
+    },
+    {
+     "section": "ai",
+     "category": "晶片與算力",
+     "title": "資料中心冷卻新創 Karman 募資 3.2 億美元，以無水熱泵降溫 AI 機房",
+     "anchor": "ai-3"
+    }
+   ]
+  },
+  {
    "date": "2026-12-13",
    "title": "🌏 每日早報｜2026/12/13",
    "items": [

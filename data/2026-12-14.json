@@ -1,0 +1,456 @@
+{
+  "date": "2026-12-14",
+  "title": "🌏 每日早報｜2026/12/14",
+  "generated_at": "2026-12-14T07:30:00+08:00",
+  "sections": [
+    {
+      "id": "world",
+      "name": "國際新聞",
+      "items": [
+        {
+          "title": "比利時總理德韋弗因預算僵局辭職，國王接受、政府轉為看守",
+          "category": "國際政治與地緣",
+          "summary": "比利時總理德韋弗（Bart De Wever）12/12 因五黨執政聯盟無法就明年預算達成共識而辭職，王室表示國王已接受辭呈，並要求政府處理日常事務。德韋弗數月來推動約 100 億歐元的支出刪減，認為是穩定財政所必需；半島電視台指出，這是他一個多月內第二度請辭，上次國王拒絕並要求繼續協商。撙節計畫曾引發多次全國罷工與數萬人上街。歐盟執委會預測比利時明年債務將達 GDP 的 113.4%。接下來是否提前改選仍不明朗；比利時官員表示，看守政府將維持既有的歐盟事務立場。",
+          "why": "本報 12/6 報導比利時預算協商，如今聯合政府垮台；歐盟總部所在國陷入政治空轉，可能拖慢財政整頓，並影響凍結俄國資產等歐盟議題。",
+          "glossary": [
+            {
+              "term": "看守政府",
+              "def": "原政府辭職後、新政府成立前，只處理日常事務、不做重大決策的過渡政府。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "US News (Reuters): Belgian Government Collapses Amid Months-Long Budget Spat",
+              "url": "https://www.usnews.com/news/world/articles/2026-12-12/belgian-government-collapses-premier-de-wever-resigns"
+            },
+            {
+              "title": "Al Jazeera: Belgian government collapses as king accepts prime minister's resignation",
+              "url": "https://www.aljazeera.com/news/2026/12/12/belgian-prime-minister-to-resubmit-resignation-to-king"
+            },
+            {
+              "title": "Kyiv Post: Belgian PM Bart De Wever Resigns After Coalition Collapses Over €10B Austerity Budget",
+              "url": "https://www.kyivpost.com/post/92820"
+            }
+          ]
+        },
+        {
+          "title": "G20 峰會今起在邁阿密登場，習近平出席、普丁視訊參與",
+          "category": "全球經濟與市場",
+          "summary": "二十國集團（G20）領袖峰會 12/14 至 12/15 在美國佛州邁阿密的川普國家多拉度假村舉行。中國外交部 12/11 宣布習近平應川普邀請出席，報導指出川普預計與習近平舉行雙邊晚宴，焦點可能是將 2027 年 1 月 10 日到期的美中貿易休戰短暫延長。克里姆林宮表示普丁將以視訊參與，外長拉夫羅夫親自出席。南非未獲邀請；預計出席的領袖包括加拿大總理卡尼、印度總理莫迪與德國總理梅爾茨。（註：普丁出席方式早期報導說法不一，最新報導指為視訊參與。）",
+          "why": "美中領袖會面可能決定貿易休戰能否延續，牽動關稅、供應鏈與全球市場情緒。",
+          "glossary": [
+            {
+              "term": "G20",
+              "def": "由 19 個主要經濟體加上歐盟、非洲聯盟組成的國際經濟合作論壇。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "WBRC: G20 Summit in Miami: Who Is Attending and What Is on the Agenda",
+              "url": "https://www.wbrc.com/2026/12/11/see-who-is-attending-g20-summit-trump-is-hosting-miami/"
+            },
+            {
+              "title": "Türkiye Today: Trump hosts G20 in Miami with Putin joining remotely, Xi dinner planned",
+              "url": "https://www.turkiyetoday.com/world/trump-hosts-g20-in-miami-with-putin-joining-remotely-xi-dinner-planned-3234409"
+            },
+            {
+              "title": "Outlook India: Inside Trump's G20: The Leaders Invited, The Ones Left Out And The No-Shows",
+              "url": "https://www.outlookindia.com/international/trump-miami-g20-summit-attendees-putin-mbs-modi-south-africa"
+            }
+          ]
+        },
+        {
+          "title": "加拿大與印度完成自由貿易協定談判，九成五以上貨品降免關稅",
+          "category": "貿易、關稅與供應鏈",
+          "summary": "印度總理莫迪 12/12 訪問渥太華，與加拿大總理卡尼宣布完成全面自由貿易協定談判，雙方也簽署國防合作協議。卡尼表示，協定將降低或取消超過 95% 雙邊貨品貿易的關稅；加拿大貿易部長指出，印度同意在一定數量內免關稅進口加拿大扁豆與黃豌豆。兩國目標在 2030 年前將商品與服務貿易額提高一倍以上至 490 億美元。報導指出，這是 2015 年以來印度總理首度對加拿大進行雙邊訪問，也是加拿大在美國關稅衝擊下推動貿易多元化的一環。（註：協定簽署與生效時程尚未公布。）",
+          "why": "兩國關係從外交風暴轉向修復，加拿大加速分散對美國市場的依賴，也牽動全球農產品與貿易布局。",
+          "glossary": [
+            {
+              "term": "自由貿易協定",
+              "def": "兩國或多國間互相降低或取消關稅與貿易障礙的協議。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "CBC: Carney says Canada has concluded free trade negotiations with India as PM Modi visits",
+              "url": "https://www.cbc.ca/news/politics/carney-canada-india-modi-bilateral-meeting-diplomatic-ties-9.7459282"
+            },
+            {
+              "title": "NBC News: Canada clinches India trade deal as Carney seeks alternatives to U.S. ties",
+              "url": "https://www.nbcnews.com/world/canada/canada-clinches-india-trade-deal-farm-tariff-concessions-carney-rcna614288"
+            },
+            {
+              "title": "Bloomberg: Carney, Modi Agree to Trade and Defense Pacts in Canada-India Reset",
+              "url": "https://www.bloomberg.com/news/articles/2026-12-12/carney-modi-agree-to-trade-and-defense-pacts-in-canada-india-reset"
+            }
+          ]
+        },
+        {
+          "title": "以色列新外長拉皮德：未來幾年不會建立巴勒斯坦國，但將修復與歐洲關係",
+          "category": "國際政治與地緣",
+          "summary": "以色列新任外長拉皮德（Yair Lapid）12/13 在耶路撒冷交接儀式上表示，巴勒斯坦國「在未來幾年不會建立」，理由是安全上不可行，且 10/7 攻擊後以色列國內沒有多數支持。他同時宣布以色列將重開駐都柏林大使館、恢復派駐愛爾蘭與西班牙大使，並推動落實川普的加薩計畫、爭取更多國家加入《亞伯拉罕協議》。英國外相米勒班在與拉皮德通話後，重申英國支持巴勒斯坦建國。",
+          "why": "艾森柯特新政府在巴勒斯坦建國問題上立場未變，但外交上轉向修補與歐洲的關係，將影響以巴和談與中東外交格局。",
+          "glossary": [
+            {
+              "term": "亞伯拉罕協議",
+              "def": "2020 年起以色列與阿聯、巴林等阿拉伯國家簽署的關係正常化協議。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "The National: Israel's new Foreign Minister Yair Lapid rules out Palestinian state 'in coming years'",
+              "url": "https://www.thenationalnews.com/news/mena/2026/12/13/israels-new-foreign-minister-yair-lapid-rules-out-palestinian-state-in-coming-years/"
+            },
+            {
+              "title": "Israel Hayom: 'A Palestinian state will not be established in the coming years'",
+              "url": "https://www.israelhayom.com/2026/12/13/lapid-reopen-israel-embassy-ireland-ambassadors-spain/"
+            },
+            {
+              "title": "Jerusalem Post: Yair Lapid stresses no Palestinian state as he ends Israel's diplomatic boycotts",
+              "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918008"
+            }
+          ]
+        },
+        {
+          "title": "黎巴嫩真主黨支持者抗議進入第 13 天，爆裂物案與政府對峙未解",
+          "category": "國際政治與地緣",
+          "summary": "黎巴嫩政府將一起真主黨爆裂物案移交司法委員會審理後，真主黨支持者在貝魯特的抗議 12/13 進入第 13 天。該案涉及 10/5 在檢查哨攔下、載有約 780 公斤 TNT 與 C4 等炸藥的卡車，真主黨表示這批炸藥是要用來對付以色列。這是政府首度對真主黨提出此類移交，總統奧恩表示「國家權威不容破壞」。抗議者燒輪胎、封鎖機場公路等道路，曾阻擋部長前往內閣會議；軍方表示已逮捕 13 名向士兵投擲手榴彈、開槍的人。美國讚揚政府的決定，批評者則稱政府是在美方壓力下行動。（註：移交日期各家報導略有出入。）",
+          "why": "本報 12/5 報導抗議爆發，如今對峙延續近兩週，國家與武裝組織的權力之爭可能動搖黎巴嫩的脆弱穩定。",
+          "glossary": [
+            {
+              "term": "司法委員會",
+              "def": "黎巴嫩審理危害國家安全等重大案件的特別法院，判決不得上訴。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Al Jazeera: Why Hezbollah explosives case triggered Beirut street protests and crisis",
+              "url": "https://www.aljazeera.com/features/2026/12/13/why-hezbollah-explosives-case-triggered-beirut-street-protests-and-crisis"
+            },
+            {
+              "title": "Middle East Eye: Hezbollah supporters block roads into Beirut ahead of 12th day of demonstrations",
+              "url": "https://www.middleeasteye.net/news/hezbollah-supporters-block-roads-beirut-ahead-12th-day-demonstrations"
+            },
+            {
+              "title": "Times of Israel: Pro-Hezbollah protesters rally against Lebanon's government for 13th day straight",
+              "url": "https://timesofisrael.com/pro-hezbollah-protesters-rally-against-lebanons-government-for-13th-day-straight"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "股市觀察（美股・台股）",
+      "items": [
+        {
+          "title": "今日看點：費半週五大漲 4.24%，台指期夜盤彈 779 點，台股有望反彈",
+          "category": "台股",
+          "summary": "今天是週一，台股尚未開盤，美股也沒有新的收盤。台股上週重挫 4,149.07 點（10.13%），週五收 36,814.39 點；上週外資賣超約 1,298.69 億元。週五晚間美股方面，費城半導體指數大漲 4.24%，台積電 ADR 上漲 2.07%，國際油價重挫約 6%。台指期夜盤 12/12 清晨收 37,301 點，上漲 779 點（2.13%）；不過以日盤最後成交價計算，實際只回升 747 點，約收復週五日盤跌點的 31%。本週三（12/16）台指期月契約結算，部位調整可能加劇波動。",
+          "why": "夜盤反彈顯示週一可能出現跌深反彈，但法人提醒在外資賣壓止穩前，中期格局仍偏空。",
+          "glossary": [
+            {
+              "term": "台指期夜盤",
+              "def": "台灣期貨交易所在日盤收盤後的夜間交易時段，常被視為隔日台股開盤的參考。"
+            },
+            {
+              "term": "ADR",
+              "def": "美國存託憑證，外國公司在美國掛牌交易的股票憑證。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "自由財經：美股強彈、台指期夜盤大漲779點 週一有望反攻",
+              "url": "https://ec.ltn.com.tw/article/breakingnews/5671348"
+            },
+            {
+              "title": "民視新聞：星期一大反彈？費半狂噴4.24% 台指期夜盤暴漲779點",
+              "url": "https://www.ftvnews.com.tw/news/detail/2026C12W0087"
+            },
+            {
+              "title": "Yahoo股市：台指期夜盤上揚 法人：台股關注美商務部長聽證會",
+              "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E6%8C%87%E6%9C%9F%E5%A4%9C%E7%9B%A4%E4%B8%8A%E6%8F%9A-%E6%B3%95%E4%BA%BA-%E5%8F%B0%E8%82%A1%E9%97%9C%E6%B3%A8%E7%BE%8E%E5%95%86%E5%8B%99%E9%83%A8%E9%95%B7%E8%81%BD%E8%AD%89%E6%9C%83-054641856.html"
+            },
+            {
+              "title": "經濟日報：本周台股重挫10.1% 周線紅翻黑 法人：AI 融資疑慮增溫 台股回探支撐",
+              "url": "https://money.udn.com/money/story/5607/9936275"
+            }
+          ]
+        },
+        {
+          "title": "今日看點：甲骨文今晚公布財報，選擇權反映約 15% 波動",
+          "category": "產業與個股",
+          "summary": "甲骨文 12/14（美東時間週一）盤後公布 2027 會計年度第二季財報。市場預估每股盈餘 1.89 美元、營收約 213.3 億美元。CNBC 報導，依 Cboe LiveVol 資料，選擇權市場反映財報後股價約 15% 的波動，為 2011 年以來最大的預期波動；不過過去兩季選擇權預期的波動都高於實際股價變化。甲骨文股價今年下跌約一半，市場焦點在雲端業務、AI 資本支出與融資壓力。",
+          "why": "甲骨文是 AI 雲端基礎建設的重要業者，財報將是上週 AI 融資疑慮後第一個重要檢驗。",
+          "glossary": [
+            {
+              "term": "隱含波動",
+              "def": "由選擇權價格反推出的市場預期股價波動幅度。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "CNBC: Options traders see historic earnings move for this Nvidia-linked giant",
+              "url": "https://www.cnbc.com/2026/12/09/options-traders-see-historic-earnings-move-for-this-nvidia-linked-giant.html"
+            },
+            {
+              "title": "MarketBeat: Oracle (ORCL) Projected to Announce Earnings on Monday",
+              "url": "https://www.marketbeat.com/instant-alerts/upcoming-oracle-orcl-projected-to-announce-earnings-on-monday-2026-12-07/"
+            },
+            {
+              "title": "The Bay Area Brief: Oracle stock is down about half this year. What to watch in Monday's earnings",
+              "url": "https://thebayareabrief.com/articles/oracle-earnings-preview-fiscal-q2-2027-dec-14-stock-down-50-percent-capex-664-billion-backlog-openai"
+            }
+          ]
+        },
+        {
+          "title": "本週看點：美國 PPI、零售銷售與週五「三巫日」，台美央行接連決策",
+          "category": "美股",
+          "summary": "本週美國將連續公布 11 月 PPI（12/15）與零售銷售（12/16），美光 12/17 盤後公布財報，12/18（週五）則是股票選擇權與指數期貨同時到期的「三巫日」。台灣央行 12/17 召開理監事會，市場關注是否升息半碼；歐洲央行、英國央行 12/17 與日本央行 12/18 也將公布利率決策。台灣法人另提到，美國商務部長盧特尼克預計 12/17 出席參議院銀行委員會聽證會。",
+          "why": "通膨數據與多家央行決策將左右升息預期，三巫日則可能放大年底前的市場波動。",
+          "glossary": [
+            {
+              "term": "三巫日",
+              "def": "股票選擇權、指數選擇權與指數期貨同日到期結算的交易日，成交量與波動常放大。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "HK MoneyClub: The Week Ahead: US November PPI and Retail Sales Due Back-to-Back, Micron and Oracle Earnings and 'Triple Witching' to Hit",
+              "url": "https://www.hkmoneyclub.com/en/2026/12/13/the-week-ahead-us-november-ppi-and-retail-sales-due-back-to-back-micron-and-oracle-earnings-and-triple-witching-to-hit/"
+            },
+            {
+              "title": "CNBC: More inflation data, AI earnings next week as hopes of a year-end rally dim",
+              "url": "https://www.cnbc.com/2026/12/11/stock-market-next-week-outlook-for-dec-14-18-2026-.html"
+            },
+            {
+              "title": "PChome（卡優新聞網）：台股週報》央行利率成焦點 觀察外資能否回心",
+              "url": "https://news.pchome.com.tw/finance/cardu/20261214/index-17971864747175741003.html"
+            },
+            {
+              "title": "Yahoo股市：台指期夜盤上揚 法人：台股關注美商務部長聽證會",
+              "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E6%8C%87%E6%9C%9F%E5%A4%9C%E7%9B%A4%E4%B8%8A%E6%8F%9A-%E6%B3%95%E4%BA%BA-%E5%8F%B0%E8%82%A1%E9%97%9C%E6%B3%A8%E7%BE%8E%E5%95%86%E5%8B%99%E9%83%A8%E9%95%B7%E8%81%BD%E8%AD%89%E6%9C%83-054641856.html"
+            }
+          ]
+        }
+      ],
+      "mood": "跌深待彈：費半週五大漲、台指期夜盤反彈，但外資賣壓與 AI 融資疑慮未解，本週財報與央行決策密集。",
+      "outlook": "台股上週重挫逾一成，外資大幅賣超；週五晚間費半大漲 4.24%、油價重挫，台指期夜盤反彈 779 點，法人預期今日台股有機會反彈，但夜盤僅收復約三成跌點。今晚甲骨文財報是 AI 融資疑慮後的重要檢驗，選擇權反映約 15% 波動。本週另有美國 PPI 與零售銷售、美光財報、台指期結算、週五三巫日，以及台灣、歐、英、日央行決策。以上僅整理市場資訊與各方觀點，不構成投資建議。"
+    },
+    {
+      "id": "ai",
+      "name": "AI 科技發展",
+      "items": [
+        {
+          "title": "輝達將黃仁勳年薪降為 1 美元，復職前已放棄約 1.89 億美元股票獎酬",
+          "category": "產業與投資",
+          "summary": "事件發生在 12/9，本報此前未報導，故補入。輝達 12/9 提交的 8-K 文件顯示，黃仁勳復任執行長後，薪酬委員會決定、黃仁勳也同意將年度底薪降至 1 美元，至 2028 會計年度不發放現金獎勵，2027 年 3 月的薪酬檢討也不給予新股票獎酬。CNBC 報導，黃仁勳 11/11 辭職時已放棄價值約 1.89 億美元的未歸屬股票。黃仁勳先前因婚外情與董事會所稱「不夠坦誠」辭職，後在白宮遊說下復職。（註：原底薪金額報導不一，有 150 萬與 200 萬美元兩種說法。）",
+          "why": "降薪是董事會回應治理爭議的象徵措施，但多項政府調查與股東訴訟仍是輝達的不確定因素。",
+          "glossary": [
+            {
+              "term": "8-K",
+              "def": "美國上市公司發生重大事件時須向證管會提交的即時報告。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "CNBC: Nvidia's Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
+              "url": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html"
+            },
+            {
+              "title": "NPR: Nvidia cuts Jensen Huang's salary to $1 after affair",
+              "url": "https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary"
+            },
+            {
+              "title": "TechCrunch: Nvidia has reduced CEO Jensen Huang's salary to $1",
+              "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/"
+            }
+          ]
+        },
+        {
+          "title": "美司法部起訴中國商人，指控協助 Megaspeed 走私輝達 AI 晶片到中國",
+          "category": "政策與監管",
+          "summary": "事件發生在 12/8，本報此前未報導，故補入。美國司法部 12/8 公布追加起訴書，指控中國企業執行長邵（Shuwei \"Sam\" Shao）共謀為新加坡公司 Megaspeed 走私輝達 AI 晶片到中國。檢方指稱，他以旗下公司為掩護，隱瞞伺服器訂單實際是替 Megaspeed 與中國客戶下單，並以數千台假伺服器通過合規審查與商務部查核。PBS 指出，這是聯邦檢方首度直接點名 Megaspeed 在走私中的角色；司法部與商務部表示 Megaspeed 正因違反出口管制接受調查。（註：涉案晶片金額說法差距很大，從至少 1.6 億美元到 25 億美元都有。）",
+          "why": "此案與國會調查黃仁勳的 Megaspeed 爭議直接相關，可能促使美國進一步收緊 AI 晶片出口管制與查核。",
+          "glossary": [
+            {
+              "term": "追加起訴書",
+              "def": "檢方在原起訴後補充被告、罪名或事實的新起訴書。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "NPR: DOJ accuses businessman of working with Megaspeed to smuggle Nvidia chips into China",
+              "url": "https://www.npr.org/2026/12/09/nx-s1-6069866/doj-accuses-businessman-of-working-with-megaspeed-to-smuggle-nvidia-chips-into-china"
+            },
+            {
+              "title": "The Hill: Chinese CEO indicted for conspiracy to smuggle Nvidia chips to China",
+              "url": "https://thehill.com/policy/technology/6266248-doj-charges-megaspeed-chip-smuggling-conspiracy/"
+            },
+            {
+              "title": "PBS NewsHour: DOJ says Chinese CEO helped Megaspeed smuggle Nvidia chips into China",
+              "url": "https://www.pbs.org/newshour/show/doj-accuses-chinese-ceo-of-smuggling-nvidia-chips-into-china"
+            }
+          ]
+        },
+        {
+          "title": "資料中心冷卻新創 Karman 募資 3.2 億美元，以無水熱泵降溫 AI 機房",
+          "category": "晶片與算力",
+          "summary": "TechCrunch 12/11 報導，洛杉磯新創 Karman Industries 完成 3.2 億美元 B 輪募資，投後估值 16 億美元，由 Interlagos 與 Riot Ventures 共同領投，Google、微軟、Jane Street 與 Vertiv 等也參與。Karman 從工業熱能轉型做資料中心冷卻，其熱泵設備以二氧化碳在封閉迴路中運作、不需用水，靈感來自 SpaceX 的火箭技術。資金將用於在加州托倫斯設廠量產，首批冷卻系統預計 2027 年夏天交付。",
+          "why": "AI 資料中心的耗電與用水問題日益受關注，節水冷卻技術成為算力擴張的新投資焦點。",
+          "glossary": [
+            {
+              "term": "熱泵",
+              "def": "利用少量電力把熱從一處搬到另一處的設備，可用於加熱或冷卻。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "TechCrunch: SpaceX-inspired heat pump startup raises $320M to cool data centers",
+              "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
+            },
+            {
+              "title": "The Next Web: Karman Industries raises $320M at $1.6B to cool data centres without water",
+              "url": "https://thenextweb.com/news/karman-industries-320m-series-b-1-6b-data-centre-cooling"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "observation": "上週 AI 融資疑慮讓台股單週重挫逾一成，週五晚間費半大漲、台指期夜盤反彈，今晚甲骨文財報將是第一個檢驗。輝達一方面把黃仁勳年薪降為 1 美元，另一方面仍面對 Megaspeed 走私案的調查壓力。\n\n國際上，比利時政府因預算僵局垮台，黎巴嫩真主黨抗議持續；加拿大與印度完成自貿談判，以色列新外長否定近期建立巴勒斯坦國。G20 今起在邁阿密舉行，美中領袖將會面。\n\n今日可關注：台股能否止跌反彈、甲骨文財報，以及川習會是否延長貿易休戰。",
+  "sources": [
+    {
+      "title": "US News (Reuters): Belgian Government Collapses Amid Months-Long Budget Spat",
+      "url": "https://www.usnews.com/news/world/articles/2026-12-12/belgian-government-collapses-premier-de-wever-resigns"
+    },
+    {
+      "title": "Al Jazeera: Belgian government collapses as king accepts prime minister's resignation",
+      "url": "https://www.aljazeera.com/news/2026/12/12/belgian-prime-minister-to-resubmit-resignation-to-king"
+    },
+    {
+      "title": "Kyiv Post: Belgian PM Bart De Wever Resigns After Coalition Collapses Over €10B Austerity Budget",
+      "url": "https://www.kyivpost.com/post/92820"
+    },
+    {
+      "title": "WBRC: G20 Summit in Miami: Who Is Attending and What Is on the Agenda",
+      "url": "https://www.wbrc.com/2026/12/11/see-who-is-attending-g20-summit-trump-is-hosting-miami/"
+    },
+    {
+      "title": "Türkiye Today: Trump hosts G20 in Miami with Putin joining remotely, Xi dinner planned",
+      "url": "https://www.turkiyetoday.com/world/trump-hosts-g20-in-miami-with-putin-joining-remotely-xi-dinner-planned-3234409"
+    },
+    {
+      "title": "Outlook India: Inside Trump's G20: The Leaders Invited, The Ones Left Out And The No-Shows",
+      "url": "https://www.outlookindia.com/international/trump-miami-g20-summit-attendees-putin-mbs-modi-south-africa"
+    },
+    {
+      "title": "CBC: Carney says Canada has concluded free trade negotiations with India as PM Modi visits",
+      "url": "https://www.cbc.ca/news/politics/carney-canada-india-modi-bilateral-meeting-diplomatic-ties-9.7459282"
+    },
+    {
+      "title": "NBC News: Canada clinches India trade deal as Carney seeks alternatives to U.S. ties",
+      "url": "https://www.nbcnews.com/world/canada/canada-clinches-india-trade-deal-farm-tariff-concessions-carney-rcna614288"
+    },
+    {
+      "title": "Bloomberg: Carney, Modi Agree to Trade and Defense Pacts in Canada-India Reset",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-12/carney-modi-agree-to-trade-and-defense-pacts-in-canada-india-reset"
+    },
+    {
+      "title": "The National: Israel's new Foreign Minister Yair Lapid rules out Palestinian state 'in coming years'",
+      "url": "https://www.thenationalnews.com/news/mena/2026/12/13/israels-new-foreign-minister-yair-lapid-rules-out-palestinian-state-in-coming-years/"
+    },
+    {
+      "title": "Israel Hayom: 'A Palestinian state will not be established in the coming years'",
+      "url": "https://www.israelhayom.com/2026/12/13/lapid-reopen-israel-embassy-ireland-ambassadors-spain/"
+    },
+    {
+      "title": "Jerusalem Post: Yair Lapid stresses no Palestinian state as he ends Israel's diplomatic boycotts",
+      "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918008"
+    },
+    {
+      "title": "Al Jazeera: Why Hezbollah explosives case triggered Beirut street protests and crisis",
+      "url": "https://www.aljazeera.com/features/2026/12/13/why-hezbollah-explosives-case-triggered-beirut-street-protests-and-crisis"
+    },
+    {
+      "title": "Middle East Eye: Hezbollah supporters block roads into Beirut ahead of 12th day of demonstrations",
+      "url": "https://www.middleeasteye.net/news/hezbollah-supporters-block-roads-beirut-ahead-12th-day-demonstrations"
+    },
+    {
+      "title": "Times of Israel: Pro-Hezbollah protesters rally against Lebanon's government for 13th day straight",
+      "url": "https://timesofisrael.com/pro-hezbollah-protesters-rally-against-lebanons-government-for-13th-day-straight"
+    },
+    {
+      "title": "自由財經：美股強彈、台指期夜盤大漲779點 週一有望反攻",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5671348"
+    },
+    {
+      "title": "民視新聞：星期一大反彈？費半狂噴4.24% 台指期夜盤暴漲779點",
+      "url": "https://www.ftvnews.com.tw/news/detail/2026C12W0087"
+    },
+    {
+      "title": "Yahoo股市：台指期夜盤上揚 法人：台股關注美商務部長聽證會",
+      "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E6%8C%87%E6%9C%9F%E5%A4%9C%E7%9B%A4%E4%B8%8A%E6%8F%9A-%E6%B3%95%E4%BA%BA-%E5%8F%B0%E8%82%A1%E9%97%9C%E6%B3%A8%E7%BE%8E%E5%95%86%E5%8B%99%E9%83%A8%E9%95%B7%E8%81%BD%E8%AD%89%E6%9C%83-054641856.html"
+    },
+    {
+      "title": "經濟日報：本周台股重挫10.1% 周線紅翻黑 法人：AI 融資疑慮增溫 台股回探支撐",
+      "url": "https://money.udn.com/money/story/5607/9936275"
+    },
+    {
+      "title": "CNBC: Options traders see historic earnings move for this Nvidia-linked giant",
+      "url": "https://www.cnbc.com/2026/12/09/options-traders-see-historic-earnings-move-for-this-nvidia-linked-giant.html"
+    },
+    {
+      "title": "MarketBeat: Oracle (ORCL) Projected to Announce Earnings on Monday",
+      "url": "https://www.marketbeat.com/instant-alerts/upcoming-oracle-orcl-projected-to-announce-earnings-on-monday-2026-12-07/"
+    },
+    {
+      "title": "The Bay Area Brief: Oracle stock is down about half this year. What to watch in Monday's earnings",
+      "url": "https://thebayareabrief.com/articles/oracle-earnings-preview-fiscal-q2-2027-dec-14-stock-down-50-percent-capex-664-billion-backlog-openai"
+    },
+    {
+      "title": "HK MoneyClub: The Week Ahead: US November PPI and Retail Sales Due Back-to-Back, Micron and Oracle Earnings and 'Triple Witching' to Hit",
+      "url": "https://www.hkmoneyclub.com/en/2026/12/13/the-week-ahead-us-november-ppi-and-retail-sales-due-back-to-back-micron-and-oracle-earnings-and-triple-witching-to-hit/"
+    },
+    {
+      "title": "CNBC: More inflation data, AI earnings next week as hopes of a year-end rally dim",
+      "url": "https://www.cnbc.com/2026/12/11/stock-market-next-week-outlook-for-dec-14-18-2026-.html"
+    },
+    {
+      "title": "PChome（卡優新聞網）：台股週報》央行利率成焦點 觀察外資能否回心",
+      "url": "https://news.pchome.com.tw/finance/cardu/20261214/index-17971864747175741003.html"
+    },
+    {
+      "title": "CNBC: Nvidia's Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
+      "url": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html"
+    },
+    {
+      "title": "NPR: Nvidia cuts Jensen Huang's salary to $1 after affair",
+      "url": "https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary"
+    },
+    {
+      "title": "TechCrunch: Nvidia has reduced CEO Jensen Huang's salary to $1",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/"
+    },
+    {
+      "title": "NPR: DOJ accuses businessman of working with Megaspeed to smuggle Nvidia chips into China",
+      "url": "https://www.npr.org/2026/12/09/nx-s1-6069866/doj-accuses-businessman-of-working-with-megaspeed-to-smuggle-nvidia-chips-into-china"
+    },
+    {
+      "title": "The Hill: Chinese CEO indicted for conspiracy to smuggle Nvidia chips to China",
+      "url": "https://thehill.com/policy/technology/6266248-doj-charges-megaspeed-chip-smuggling-conspiracy/"
+    },
+    {
+      "title": "PBS NewsHour: DOJ says Chinese CEO helped Megaspeed smuggle Nvidia chips into China",
+      "url": "https://www.pbs.org/newshour/show/doj-accuses-chinese-ceo-of-smuggling-nvidia-chips-into-china"
+    },
+    {
+      "title": "TechCrunch: SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
+    },
+    {
+      "title": "The Next Web: Karman Industries raises $320M at $1.6B to cool data centres without water",
+      "url": "https://thenextweb.com/news/karman-industries-320m-series-b-1-6b-data-centre-cooling"
+    }
+  ]
+}
