@@ -22,6 +22,84 @@
  },
  "days": [
   {
+   "date": "2026-12-15",
+   "title": "🌏 每日早報｜2026/12/15",
+   "items": [
+    {
+     "section": "world",
+     "category": "全球經濟與市場",
+     "title": "G20 峰會在邁阿密開幕，川習晚宴 12/15 登場，貿易休戰延長與否待確認",
+     "anchor": "world-1"
+    },
+    {
+     "section": "world",
+     "category": "台灣與亞太",
+     "title": "甘肅白銀市會寧縣 5.4 級地震，至少 62 人罹難",
+     "anchor": "world-2"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "以色列艾森柯特內閣一致通過成立 10/7 國家調查委員會",
+     "anchor": "world-3"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "歐盟就第 22 輪對俄制裁達成政治協議，約 60 家銀行遭禁、觀光客禁令破局",
+     "anchor": "world-4"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "阿根廷眾議院 12/16 表決暫停 2027 年初選，反對派批評有利執政黨",
+     "anchor": "world-5"
+    },
+    {
+     "section": "world",
+     "category": "台灣與亞太",
+     "title": "尼泊爾反對黨不滿政府以行政命令治國，連署請總統召開國會特別會議",
+     "anchor": "world-6"
+    },
+    {
+     "section": "markets",
+     "category": "台股",
+     "title": "台股開高走低收漲 213 點，外資終結連 6 賣、買超 249 億元",
+     "anchor": "markets-1"
+    },
+    {
+     "section": "markets",
+     "category": "美股",
+     "title": "美股四大指數收黑，標普跌 1.15%，晶片與銀行股領跌",
+     "anchor": "markets-2"
+    },
+    {
+     "section": "markets",
+     "category": "產業與個股",
+     "title": "甲骨文財報營收、獲利優於預期，但自由現金流負 244 億美元",
+     "anchor": "markets-3"
+    },
+    {
+     "section": "ai",
+     "category": "模型與產品",
+     "title": "Google 推出免費 Gemini 代理，可整理信件、比價並代為購物",
+     "anchor": "ai-1"
+    },
+    {
+     "section": "ai",
+     "category": "政策與監管",
+     "title": "兩黨四位參議員致函盧特尼克，要求撤銷輝達對中國與東南亞的晶片出口許可",
+     "anchor": "ai-2"
+    },
+    {
+     "section": "ai",
+     "category": "產業與投資",
+     "title": "Anthropic 首批閉鎖期今日到期，最多約 3.03 億股可出售",
+     "anchor": "ai-3"
+    }
+   ]
+  },
+  {
    "date": "2026-12-14",
    "title": "🌏 每日早報｜2026/12/14",
    "items": [
