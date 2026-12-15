@@ -1,0 +1,546 @@
+{
+  "date": "2026-12-16",
+  "title": "🌏 每日早報｜2026/12/16",
+  "generated_at": "2026-12-16T07:30:00+08:00",
+  "sections": [
+    {
+      "id": "world",
+      "name": "國際新聞",
+      "items": [
+        {
+          "title": "G20 邁阿密峰會閉幕發表《多拉宣言》，重商、主權優先，未直接提及烏克蘭與伊朗戰事",
+          "category": "全球經濟與市場",
+          "summary": "G20 峰會 12/15 閉幕，發表《多拉宣言》。土耳其 TRT 報導，19 個 G20 成員（包括中國、俄國與歐盟）及 17 個受邀國表態支持，川普稱之為「傑出的聲明」。宣言強調改善經商環境、減少官僚障礙、吸引投資與提升生產力，也譴責將糧食武器化與強迫勞動，並歡迎逾 25 億美元的伊波拉疫情援助。韓國 SBS 報導，宣言在 AI 等新科技政策上強調維護國家主權，同時支持自願性國際合作；報導也指出，宣言未直接提及烏克蘭或伊朗戰爭。川普與習近平的晚宴訂在峰會尾聲，路透報導，美國貿易代表葛里爾行前表示，若雙邊貿易關係維持現狀，短期延長休戰看來可行，白宮則表示不預期有重大宣布。（註：截至發稿，川習晚宴結果與休戰是否延長尚無官方說法。）",
+          "why": "本報 12/14、12/15 追蹤 G20 峰會，宣言反映美國主導下的議程轉向；川習晚宴後的休戰安排仍是關稅與市場的關鍵變數。",
+          "glossary": [
+            {
+              "term": "領袖宣言",
+              "def": "峰會結束時各國領袖共同發表的文件，表達共識但通常不具法律約束力。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "White House: Doral Declaration",
+              "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/"
+            },
+            {
+              "title": "TRT World: Trump hails G20 summit's Doral Declaration",
+              "url": "https://www.trtworld.com/article/1d50f7d35c14"
+            },
+            {
+              "title": "SBS: G20 'Doral Declaration' Unveiled... Emphasizing National Sovereignty on New Tech Policies",
+              "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008894867"
+            },
+            {
+              "title": "The Tribune: G20 leaders adopt Doral Declaration; urge deregulation, freer trade and counter-terrorism action",
+              "url": "https://www.tribuneindia.com/news/usa-news/g20-leaders-adopt-doral-declaration-urge-deregulation-freer-trade-and-counter-terrorism-action"
+            },
+            {
+              "title": "ThePrint (Reuters): US trade chief eyes short-term China truce extension ahead of Trump-Xi dinner",
+              "url": "https://theprint.in/world/us-trade-chief-eyes-short-term-china-truce-extension-ahead-of-trump-xi-dinner/3127739/"
+            },
+            {
+              "title": "Yahoo Finance: Trump and Xi dine tonight. Trade truce, rare earth exports, and chip regulations may not be on the menu.",
+              "url": "https://finance.yahoo.com/markets/article/trump-and-xi-dine-tonight-trade-truce-rare-earth-exports-and-chip-regulations-may-not-be-on-the-menu-161144114.html"
+            },
+            {
+              "title": "Investing.com (Reuters): Trump to host Xi for dinner at end of G20 summit",
+              "url": "https://www.investing.com/news/commodities-news/trump-to-host-xi-fordinner-at-end-of-g20-summit-5083591"
+            }
+          ]
+        },
+        {
+          "title": "美、土、亞塞拜然、亞美尼亞與中亞兩國簽署「川普路線」宣言，擴大歐亞運輸走廊",
+          "category": "國際政治與地緣",
+          "summary": "川普 12/15 在 G20 峰會期間，與亞塞拜然、亞美尼亞、哈薩克、烏茲別克與土耳其領袖簽署「川普國際和平與繁榮路線」（TRIPP）協議宣言。宣言以南高加索與中亞的「持久和平」為目標，重申尊重主權、領土完整與國際承認的邊界，並把 TRIPP 從亞塞拜然與亞美尼亞之間的通道，擴大為連結亞洲與歐洲的運輸走廊，哈薩克、烏茲別克與土耳其加入。Euronews 報導，這條約 43.5 公里的走廊從亞塞拜然本土經亞美尼亞南部通往納希契凡飛地，宣言延續 2025 年 8 月兩國領袖在白宮簽署的和平宣言。川普表示希望 TRIPP 在 2027 年全面運作。",
+          "why": "走廊擴大到中亞與土耳其，牽動南高加索和平進程與歐亞運輸布局。",
+          "glossary": [
+            {
+              "term": "納希契凡",
+              "def": "亞塞拜然的飛地，被亞美尼亞領土與本土隔開。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Anadolu Agency: US, Türkiye, Azerbaijan, Armenia, Kazakhstan, Uzbekistan sign declaration advancing TRIPP transit corridor",
+              "url": "https://aa.com.tr/en/turkiye/us-turkiye-azerbaijan-armenia-kazakhstan-uzbekistan-sign-declaration-advancing-tripp-transit-corridor/4160249"
+            },
+            {
+              "title": "Euronews: Leaders sign historic Trump Route Accords Declaration to reinforce key Eurasian transit project",
+              "url": "https://www.euronews.com/2026/12/15/leaders-sign-historic-trump-route-accords-declaration-to-reinforce-key-eurasian-transit-pr"
+            },
+            {
+              "title": "PBS NewsHour: Trump signs declaration with leaders from Armenia, Azerbaijan and others at G20",
+              "url": "https://www.pbs.org/newshour/world/watch-trump-signs-declaration-with-leaders-from-armenia-azerbaijan-and-others-at-g20"
+            }
+          ]
+        },
+        {
+          "title": "俄烏開始戰爭以來最大規模換俘，首階段各交換 500 人",
+          "category": "國際政治與地緣",
+          "summary": "俄國與烏克蘭 12/15 在白俄羅斯戈梅利州的邊境開始換俘，首階段雙方各交換 500 名戰俘，換俘預計 12/16 完成。烏克蘭總統澤倫斯基在 X 上表示，基輔正在準備「整場戰爭中規模最大的交換」。川普先前表示，這次安排總計將讓 3,404 名戰俘返家，雙方各半。NBC 指出，這是最近一輪美國斡旋和談唯一明顯的具體成果，雙方在和平協議上仍有很大差距。美聯社報導，換俘數小時後，俄軍空襲基輔造成 4 人死亡。",
+          "why": "本報 12/13 報導換俘協議，如今開始執行；這是和談少數落地的成果，但戰火未停，假期停火能否實現仍待觀察。",
+          "glossary": [
+            {
+              "term": "戰俘交換",
+              "def": "交戰雙方依協議互相釋放被俘軍人，通常由第三方斡旋並在中立地點進行。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "CBS News: Russia and Ukraine begin 2-day U.S.-mediated prisoner exchange at Belarus border",
+              "url": "https://www.cbsnews.com/news/russia-ukraine-prisoner-exchange-belarus-border-us-mediated/"
+            },
+            {
+              "title": "NBC News: Ukraine and Russia begin largest prisoner swap of the war in U.S.-brokered deal",
+              "url": "https://www.nbcnews.com/world/russia/ukraine-russia-execute-largest-prisoner-swap-war-us-brokered-deal-rcna614676"
+            },
+            {
+              "title": "ABC News (AP): Russia and Ukraine say major prisoner swap is underway, exchanging 500 from each side",
+              "url": "https://abcnews.com/International/wireStory/biggest-prisoner-swap-russia-ukraine-war-expected-place-138933195"
+            },
+            {
+              "title": "Philadelphia Inquirer (AP): Russia and Ukraine say they've exchanged 500 prisoners from each side in the first stage of a swap",
+              "url": "https://www.inquirer.com/news/nation-world/russia-ukraine-prisoner-swap-first-stage-zelensky-putin-trump-g20-nato-20261215.html"
+            }
+          ]
+        },
+        {
+          "title": "法國總理勒科爾尼再度挺過不信任投票，極右派棄權讓 2027 年預算過關在望",
+          "category": "國際政治與地緣",
+          "summary": "事件發生在 12/11 起，本報此前未報導，故補入。法國總理勒科爾尼動用憲法第 49 條第 3 款，不經表決推動 2027 年社會安全與國家預算，反對派隨即提出多項不信任案。12/11 兩項不信任案都未達推翻政府所需的 288 票；12/14 政府再挺過針對國家預算的不信任投票。彭博報導，在勒科爾尼於退休金議題讓步後，極右派國民聯盟棄權，實際上確保政府存活。（註：12/14 的不信任案數量，路透報導為 4 項、新華社為 2 項；12/11 左派不信任案得票數也有 125 與 130 票兩種說法。）",
+          "why": "法國政局與財政長期受市場關注，預算能否過關攸關法國的財政信用。",
+          "glossary": [
+            {
+              "term": "憲法第 49 條第 3 款",
+              "def": "法國政府可不經國民議會表決通過法案的條款，但反對派可隨即提出不信任案。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "US News (Reuters): Macron's Government Survives 4 More No-Confidence Votes Over Budget",
+              "url": "https://www.usnews.com/news/top-news/articles/2026-12-14/french-government-survives-latest-no-confidence-vote"
+            },
+            {
+              "title": "Bloomberg: France's PM Lecornu Survives No-Confidence Vote in Boost for Budget",
+              "url": "https://www.bloomberg.com/news/articles/2026-12-14/french-premier-survives-no-confidence-vote-in-boost-for-budget"
+            },
+            {
+              "title": "TimesLIVE (Reuters): French PM Lecornu survives no-confidence votes over budget as standoff drags on",
+              "url": "https://www.timeslive.co.za/news/world/2026-12-11-french-pm-lecornu-survives-no-confidence-votes-over-budget-as-standoff-drags-on/"
+            },
+            {
+              "title": "Xinhua: French gov't survives no-confidence votes over state budget",
+              "url": "https://english.news.cn/20261214/056b8e206c27440a97975b2c3b828edb/c.html"
+            }
+          ]
+        },
+        {
+          "title": "尼泊爾總統依反對黨連署，召集眾議院 12/23 開議",
+          "category": "台灣與亞太",
+          "summary": "尼泊爾總統包德爾 12/15 依憲法第 93 條第 3 項，召集眾議院在 12/23 下午 2 時開會。此前五個反對黨約 75 至 76 名議員 12/14 遞交請願書，依規定只要四分之一議員書面請求，總統就應召會。包德爾在發布召集令前先與反對黨領袖會談。請願書聚焦政府倚賴行政命令治國，以及新聞自由、財產權、天然資源、水災救助、違建戶與貪腐等議題。國家獨立黨（RSP）一名領袖則表示，政府原本就計畫在一週內召開國會，請願並無必要。（註：連署人數各家報導為 75 或 76 人。）",
+          "why": "本報 12/15 報導反對黨連署，如今總統依憲法召會；國會將成為檢驗巴倫．沙阿政府施政的場域。",
+          "glossary": [
+            {
+              "term": "召集令",
+              "def": "國家元首依憲法宣布國會開議日期與時間的正式命令。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Kathmandu Post: President summons House of Representatives session for December 23",
+              "url": "https://kathmandupost.com/national/2026/12/15/president-summons-house-of-representatives-session-for-december-23"
+            },
+            {
+              "title": "OnlineKhabar: President Paudel summons House of Representatives session for December 23",
+              "url": "https://english.onlinekhabar.com/president-summon-house-of-representatives.html"
+            },
+            {
+              "title": "myRepublica: President summons House session following opposition petition",
+              "url": "https://myrepublica.nagariknetwork.com/news/president-summons-house-session-following-opposition-petition-69-82.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "股市觀察（美股・台股）",
+      "items": [
+        {
+          "title": "台股重挫約 926 點失守 37,000 點，投信賣超逾 200 億元",
+          "category": "台股",
+          "summary": "台股 12/15 加權指數收 36,102.06 點，下跌約 926 點，跌幅約 2.5%，盤中一度跌破 36,000 點。三大法人合計賣超 298.43 億元，其中投信賣超約 214 億元，是最大賣方；外資在前一日買超後轉為賣超約 90 億元，台指期淨空單增至約 9.3 萬口。半導體類股領跌，台積電盤中一度跌破 2,000 元。經濟日報盤前指出，市場正在檢視 AI 投資的變現能力。（註：外資賣超金額各家報導為 89.76 億或約 90 億元。）",
+          "why": "台股前一日的反彈只維持一天，法人同步賣超，今日台指期結算前波動恐加劇。",
+          "glossary": [
+            {
+              "term": "投信",
+              "def": "證券投資信託公司，即發行與管理共同基金、ETF 的機構法人。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "豐雲學堂：【1215台股盤後】權值股遭提款、加權重挫926點，外資期現貨雙殺、投信同步調節逾200億",
+              "url": "https://www.sinotrade.com.tw/richclub/MarketTrends/-1215%E5%8F%B0%E8%82%A1%E7%9B%A4%E5%BE%8C-%E6%AC%8A%E5%80%BC%E8%82%A1%E9%81%AD%E6%8F%90%E6%AC%BE-%E5%8A%A0%E6%AC%8A%E9%87%8D%E6%8C%AB926%E9%BB%9E-%E5%A4%96%E8%B3%87%E6%9C%9F%E7%8F%BE%E8%B2%A8%E9%9B%99%E6%AE%BA-%E6%8A%95%E4%BF%A1%E5%90%8C%E6%AD%A5%E8%AA%BF%E7%AF%80%E9%80%BE200%E5%84%84-%E7%87%9F%E6%94%B6%E5%89%B5%E9%AB%98%E7%AD%96%E7%95%A5%E9%80%86%E5%8B%A2%E9%8E%96%E5%AE%9A-%E9%BA%97%E8%87%BA---%E5%BE%AE%E7%AB%AF---%E9%A8%B0%E8%BC%9D%E9%9B%BB%E5%AD%90-KY--6b2103a331469d21f81f42b9"
+            },
+            {
+              "title": "Yahoo股市：12/15集中市場三大法人合計賣超298.43億元",
+              "url": "https://tw.stock.yahoo.com/news/12-15%E9%9B%86%E4%B8%AD%E5%B8%82%E5%A0%B4%E4%B8%89%E5%A4%A7%E6%B3%95%E4%BA%BA%E5%90%88%E8%A8%88%E8%B3%A3%E8%B6%85298-43%E5%84%84%E5%85%83-070700873.html"
+            },
+            {
+              "title": "5news：台灣股市大跌 加權指數跌幅達2.5%",
+              "url": "https://www.5news.com.hk/taiwan-stock-market-drop-20261215/"
+            },
+            {
+              "title": "經濟日報：12月15日盤前／市場檢視 AI 投資變現能力 台股技術籌碼皆弱勢 操作保持資金彈性",
+              "url": "https://money.udn.com/money/story/5607/9941103"
+            }
+          ]
+        },
+        {
+          "title": "核心 PPI 高於預期，升息預期升溫，道瓊重挫 786 點、輝達創今年新低",
+          "category": "美股",
+          "summary": "美國 11 月生產者物價指數（PPI）月減 0.1%，年增率降至 5.7%，但扣除食品與能源的核心 PPI 月增 0.4%，是市場預期 0.2% 的兩倍。美股 12/15 收盤，道瓊下跌 786.04 點（1.62%），收 47,713.51 點；標普 500 指數下跌 1.30%，收 6,893.46 點；那斯達克指數下跌 0.87%，收 23,106.43 點，道瓊與那指今年漲幅歸零。輝達股價創今年新低；甲骨文則在財報激勵下上漲約 10%。investingLive 報導，市場預期聯準會 1 月至少升息 1 碼的機率升至約 82.7%。台灣盤前報導指出，台指期夜盤下跌 196 點。（註：道瓊收盤點數另有 47,718.78 點的說法；升息機率各家估計約八成。）",
+          "why": "核心通膨黏著，強化聯準會續升息的預期，對估值偏高的科技股形成壓力。",
+          "glossary": [
+            {
+              "term": "核心 PPI",
+              "def": "扣除食品與能源後的生產者物價指數，用來觀察較穩定的上游通膨趨勢。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "investingLive: Americas FX news wrap 15 Dec: Dow and Nasdaq erase their 2026 gains",
+              "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-15-dec-dow-and-nasdaq-erase-their-2026-gains/"
+            },
+            {
+              "title": "FXEmpire: Nasdaq 100 and S&P500: Nvidia Hits New Low as Hot Core PPI Pressures Stocks",
+              "url": "https://www.fxempire.com/forecasts/article/nasdaq-100-and-sp500-nvidia-hits-new-low-as-hot-core-ppi-pressures-stocks-1652502"
+            },
+            {
+              "title": "Finwire: Dow Jones falls 780 points as Nvidia slides, Oracle jumps 10%",
+              "url": "https://finwire.io/news/stock-markets-news/dow-jones-falls-780-points-as-nvidia-slides-oracle-jumps-10"
+            },
+            {
+              "title": "鏡週刊（三立）：【盤前】台指夜盤跌196點 台股3萬6告急",
+              "url": "https://www.mirrormedia.mg/external/setn_1956314"
+            }
+          ]
+        },
+        {
+          "title": "今日看點：台指期結算；明日台灣央行理監事會，多數預期升息半碼",
+          "category": "台股",
+          "summary": "今天（12/16）是台指期 12 月契約結算日，晚間美國公布 11 月零售銷售。台灣央行 12/17 召開理監事會，工商時報問卷顯示 63.6% 的金融業者預期升息半碼，若實施，重貼現率將由 2% 調升至 2.125%，結束連續 10 次利率不變。主張升息的理由包括 11 月 CPI 年增 2.53%、連 7 個月高於 2% 警戒線，以及新台幣貶值帶來的輸入性通膨；但也有銀行經濟學家認為央行會維持利率不變。學者預期房市信用管制大幅鬆綁的可能性不高。",
+          "why": "台灣央行若升息，將影響房貸與企業融資成本，也牽動新台幣匯率與股市資金。",
+          "glossary": [
+            {
+              "term": "重貼現率",
+              "def": "央行對銀行融通資金時收取的利率，是台灣央行的主要政策利率。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "中央社：學者看央行17日升息半碼機率高 房市管制維持審慎基調",
+              "url": "https://www.cna.com.tw/news/afe/202612130032.aspx"
+            },
+            {
+              "title": "自由財經：央行17日理監事會登場 利率「連11凍」或預防性升半碼受矚",
+              "url": "https://ec.ltn.com.tw/article/breakingnews/5671197"
+            },
+            {
+              "title": "數位時代：央行升息嗎？升息半碼對房貸、新青安利率影響，12/17見真章",
+              "url": "https://www.bnext.com.tw/article/93500/taiwan-central-bank-rate-hike-mortgage-youth-loan-202612"
+            }
+          ]
+        }
+      ],
+      "mood": "偏空：核心 PPI 高於預期推升升息預期，美股重挫、輝達創今年新低，台股反彈一日即止，今日台指期結算、明日央行決策。",
+      "outlook": "台股 12/15 重挫約 926 點，投信與外資同步賣超，前一日的反彈僅維持一天。美國 11 月核心 PPI 月增 0.4%，高於預期，市場預期聯準會 1 月升息的機率升至約八成，道瓊重挫 786 點、輝達創今年新低，甲骨文則逆勢上漲約 10%。台指期夜盤下跌 196 點。今日有台指期結算與美國零售銷售，明日台灣央行理監事會，多數預期升息半碼。以上僅整理市場資訊與各方觀點，不構成投資建議。"
+    },
+    {
+      "id": "ai",
+      "name": "AI 科技發展",
+      "items": [
+        {
+          "title": "美兩黨參議員提案，授權商務部暫停具國安風險的前沿 AI 模型",
+          "category": "政策與監管",
+          "summary": "共和黨參議員班克斯與民主黨參議員金安迪 12/14 提出《前沿模型能見度法案》。The Hill 報導，法案將授權商務部檢視模型的國安風險，並可對可能造成重大傷害的活動發出暫時停止令，暫停特定模型的測試或推出。開發商須至少每季向商務部報告模型能力與新興威脅，並在得知重大威脅事件後 72 小時內通報。法案只適用年營收至少 5 億美元、或每年前沿模型開發支出至少 10 億美元的開發商，不授權商務部管理開放權重模型。自由派雜誌 Reason 批評法案讓單一機關握有過大權力。（註：停止令期限有報導指最長 30 天，各家對「阻擋」或「暫停」的描述不一。）",
+          "why": "法案若通過，商務部將可暫停前沿 AI 模型的測試或推出，直接影響大型 AI 公司的發布節奏。",
+          "glossary": [
+            {
+              "term": "前沿模型",
+              "def": "能力位居最前端、規模與算力投入最大的 AI 模型。"
+            },
+            {
+              "term": "開放權重模型",
+              "def": "公開模型參數、可供他人下載與修改的 AI 模型。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "The Hill: Bipartisan lawmakers unveil measure strengthening Commerce role in new AI models",
+              "url": "https://thehill.com/policy/technology/6279364-banks-kim-ai-bill-commerce/"
+            },
+            {
+              "title": "Yahoo News (Reason): Senators Want the Commerce Department To Decide Which AI Models Get Released",
+              "url": "https://www.yahoo.com/news/politics/articles/senators-want-commerce-department-decide-221224240.html"
+            }
+          ]
+        },
+        {
+          "title": "英國競爭主管機關下令 Meta，調查期間須讓對手 AI 代理繼續使用 WhatsApp",
+          "category": "政策與監管",
+          "summary": "事件起於 12/9，本報此前未報導，故補入。英國競爭及市場管理局（CMA）12/9 對 Meta 展開反壟斷調查，檢視 Meta 是否在 11/23 推出自家代理 Muse 後，阻擋對手 AI 代理透過 WhatsApp 服務用戶，構成濫用市場支配地位；Meta 對此有異議。TechCrunch 12/15 報導，CMA 已下令 Meta 在調查期間，透過 WhatsApp 商業平台讓對手代理繼續服務英國（+44）號碼，條件不得差於其他企業客戶。觸發點之一是 AI 代理 Instinct 在 12/14 後被迫停止服務 WhatsApp 用戶。歐盟執委會今年 6 月也曾要求 Meta 開放 WhatsApp 商業 API 給對手 AI 助理。（註：CMA 官方新聞稿最初寫的是「傾向」實施臨時措施。）",
+          "why": "通訊平台是 AI 代理接觸用戶的重要入口，監管機關介入將影響大型平台能否獨厚自家 AI。",
+          "glossary": [
+            {
+              "term": "臨時措施",
+              "def": "競爭主管機關在調查結束前，為避免損害擴大而先行要求企業遵守的命令。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "TechCrunch: UK's CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+              "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"
+            },
+            {
+              "title": "GOV.UK: CMA launches investigation into Meta preventing rival AI agents being used via WhatsApp",
+              "url": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp"
+            },
+            {
+              "title": "TechRepublic: UK Orders Meta to Allow Rival AI Agents on WhatsApp",
+              "url": "https://www.techrepublic.com/article/news-uk-cma-meta-whatsapp-rival-ai-agents-emea/"
+            }
+          ]
+        },
+        {
+          "title": "Perplexity 完成新一輪募資，估值 350 億美元、輝達大舉參與",
+          "category": "產業與投資",
+          "summary": "AI 搜尋公司 Perplexity 執行長斯里尼瓦斯 12/14 在年終業務更新中宣布，公司完成新一輪募資，估值 350 億美元，輝達大舉參與，但未透露募資金額、輝達持股比例或其他投資人。SiliconANGLE 報導，這比 2025 年 9 月約 200 億美元的估值大幅提高。斯里尼瓦斯表示，企業客戶已占 Perplexity 營收的 48%，包括 52 家財星百大企業。Perplexity 原本就使用輝達 GPU 執行搜尋工作，並以輝達的 Nemotron 開放模型分派查詢。",
+          "why": "AI 搜尋業者轉向企業市場，輝達也再度入股使用其晶片的 AI 公司。",
+          "glossary": [
+            {
+              "term": "估值",
+              "def": "投資人在募資時對公司整體價值的評定，用來決定每股價格。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "SiliconANGLE: Perplexity AI reveals Nvidia backed it with fresh funding at a cool $35B valuation",
+              "url": "https://siliconangle.com/2026/12/14/perplexity-ai-reveals-nvidia-backed-it-with-fresh-funding-at-a-cool-35b-valuation/"
+            },
+            {
+              "title": "Benzinga: Nvidia Backs Perplexity's Latest Fundraise at $35B Valuation, CEO Says",
+              "url": "https://www.benzinga.com/markets/private-markets/26/12/64175640/nvidia-backs-perplexitys-latest-fundraise-at-35b-valuation-ceo-says"
+            },
+            {
+              "title": "Investing.com: Perplexity CEO unveils $35B valuation, Nvidia backing in year-end business update",
+              "url": "https://uk.investing.com/news/stock-market-news/perplexity-ceo-unveils-35b-valuation-nvidia-backing-in-yearend-business-update-5035717"
+            }
+          ]
+        },
+        {
+          "title": "Anthropic 首批解禁未引發賣壓，股價盤中創新高",
+          "category": "產業與投資",
+          "summary": "Anthropic 首批最多約 3.03 億股的閉鎖期 12/15 到期，股價不跌反漲。雅虎財經報導，Anthropic 股價盤中一度上漲約 7%、創新高，摩根大通形容解禁是「明顯但暫時的壓力」；The Motley Fool 指出，股價盤中上漲約 5%，主要股東亞馬遜、Alphabet 與輝達預料不會拋售持股。Bloomberg 則報導，解禁前一天股價因解禁疑慮與 OpenAI 新模型發布而下跌。Anthropic 預計 12/21 開盤前納入那斯達克 100 指數，1 月起還有多批解禁。（註：Anthropic 是開發本系統的公司。）（註：盤中漲幅各家報導為約 5% 至 7%，後續解禁規模各家說法不一。）",
+          "why": "首批解禁平穩度過，顯示市場對大型 AI 公司仍有承接力，但後續解禁仍可能帶來供給壓力。",
+          "glossary": [
+            {
+              "term": "那斯達克 100 指數",
+              "def": "由在那斯達克上市、市值最大的 100 家非金融公司組成的股價指數。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Yahoo Finance: Anthropic Soars 7% on Lockup Day as Oracle Lifts AI: JPMorgan Sees \"A Notable but Temporary Overhang\"",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-soars-7-lockup-day-152559793.html"
+            },
+            {
+              "title": "The Motley Fool: Why Anthropic Stock Was Climbing Again Today",
+              "url": "https://www.fool.com/investing/2026/12/15/why-anthropic-stock-was-climbing-again-today/"
+            },
+            {
+              "title": "Bloomberg: Anthropic Shares Fall as Lockup Expiry, OpenAI Model Launch Weigh on Stock",
+              "url": "https://bloomberg.com/news/articles/2026-12-14/anthropic-shares-drop-on-lockup-jitters-new-openai-model"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "observation": "美國核心 PPI 高於預期，市場押注聯準會 1 月再升息，美股重挫、輝達創今年新低；台股前一日的反彈只維持一天，今日台指期結算，明日台灣央行可能升息半碼。AI 族群走勢分歧，甲骨文大漲、Anthropic 解禁平穩，但美國國會提案授權暫停前沿模型推出，監管壓力升溫。\n\n國際上，G20 以重商的《多拉宣言》閉幕，川普另推動歐亞運輸走廊；俄烏開始大規模換俘，法國與尼泊爾則出現預算與國會召開的朝野攻防。\n\n今日可關注：川習晚宴後的休戰說法、台指期結算、美國零售銷售，以及阿根廷眾議院初選表決。",
+  "sources": [
+    {
+      "title": "White House: Doral Declaration",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/"
+    },
+    {
+      "title": "TRT World: Trump hails G20 summit's Doral Declaration",
+      "url": "https://www.trtworld.com/article/1d50f7d35c14"
+    },
+    {
+      "title": "SBS: G20 'Doral Declaration' Unveiled... Emphasizing National Sovereignty on New Tech Policies",
+      "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008894867"
+    },
+    {
+      "title": "The Tribune: G20 leaders adopt Doral Declaration; urge deregulation, freer trade and counter-terrorism action",
+      "url": "https://www.tribuneindia.com/news/usa-news/g20-leaders-adopt-doral-declaration-urge-deregulation-freer-trade-and-counter-terrorism-action"
+    },
+    {
+      "title": "ThePrint (Reuters): US trade chief eyes short-term China truce extension ahead of Trump-Xi dinner",
+      "url": "https://theprint.in/world/us-trade-chief-eyes-short-term-china-truce-extension-ahead-of-trump-xi-dinner/3127739/"
+    },
+    {
+      "title": "Yahoo Finance: Trump and Xi dine tonight. Trade truce, rare earth exports, and chip regulations may not be on the menu.",
+      "url": "https://finance.yahoo.com/markets/article/trump-and-xi-dine-tonight-trade-truce-rare-earth-exports-and-chip-regulations-may-not-be-on-the-menu-161144114.html"
+    },
+    {
+      "title": "Investing.com (Reuters): Trump to host Xi for dinner at end of G20 summit",
+      "url": "https://www.investing.com/news/commodities-news/trump-to-host-xi-fordinner-at-end-of-g20-summit-5083591"
+    },
+    {
+      "title": "Anadolu Agency: US, Türkiye, Azerbaijan, Armenia, Kazakhstan, Uzbekistan sign declaration advancing TRIPP transit corridor",
+      "url": "https://aa.com.tr/en/turkiye/us-turkiye-azerbaijan-armenia-kazakhstan-uzbekistan-sign-declaration-advancing-tripp-transit-corridor/4160249"
+    },
+    {
+      "title": "Euronews: Leaders sign historic Trump Route Accords Declaration to reinforce key Eurasian transit project",
+      "url": "https://www.euronews.com/2026/12/15/leaders-sign-historic-trump-route-accords-declaration-to-reinforce-key-eurasian-transit-pr"
+    },
+    {
+      "title": "PBS NewsHour: Trump signs declaration with leaders from Armenia, Azerbaijan and others at G20",
+      "url": "https://www.pbs.org/newshour/world/watch-trump-signs-declaration-with-leaders-from-armenia-azerbaijan-and-others-at-g20"
+    },
+    {
+      "title": "CBS News: Russia and Ukraine begin 2-day U.S.-mediated prisoner exchange at Belarus border",
+      "url": "https://www.cbsnews.com/news/russia-ukraine-prisoner-exchange-belarus-border-us-mediated/"
+    },
+    {
+      "title": "NBC News: Ukraine and Russia begin largest prisoner swap of the war in U.S.-brokered deal",
+      "url": "https://www.nbcnews.com/world/russia/ukraine-russia-execute-largest-prisoner-swap-war-us-brokered-deal-rcna614676"
+    },
+    {
+      "title": "ABC News (AP): Russia and Ukraine say major prisoner swap is underway, exchanging 500 from each side",
+      "url": "https://abcnews.com/International/wireStory/biggest-prisoner-swap-russia-ukraine-war-expected-place-138933195"
+    },
+    {
+      "title": "Philadelphia Inquirer (AP): Russia and Ukraine say they've exchanged 500 prisoners from each side in the first stage of a swap",
+      "url": "https://www.inquirer.com/news/nation-world/russia-ukraine-prisoner-swap-first-stage-zelensky-putin-trump-g20-nato-20261215.html"
+    },
+    {
+      "title": "US News (Reuters): Macron's Government Survives 4 More No-Confidence Votes Over Budget",
+      "url": "https://www.usnews.com/news/top-news/articles/2026-12-14/french-government-survives-latest-no-confidence-vote"
+    },
+    {
+      "title": "Bloomberg: France's PM Lecornu Survives No-Confidence Vote in Boost for Budget",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/french-premier-survives-no-confidence-vote-in-boost-for-budget"
+    },
+    {
+      "title": "TimesLIVE (Reuters): French PM Lecornu survives no-confidence votes over budget as standoff drags on",
+      "url": "https://www.timeslive.co.za/news/world/2026-12-11-french-pm-lecornu-survives-no-confidence-votes-over-budget-as-standoff-drags-on/"
+    },
+    {
+      "title": "Xinhua: French gov't survives no-confidence votes over state budget",
+      "url": "https://english.news.cn/20261214/056b8e206c27440a97975b2c3b828edb/c.html"
+    },
+    {
+      "title": "Kathmandu Post: President summons House of Representatives session for December 23",
+      "url": "https://kathmandupost.com/national/2026/12/15/president-summons-house-of-representatives-session-for-december-23"
+    },
+    {
+      "title": "OnlineKhabar: President Paudel summons House of Representatives session for December 23",
+      "url": "https://english.onlinekhabar.com/president-summon-house-of-representatives.html"
+    },
+    {
+      "title": "myRepublica: President summons House session following opposition petition",
+      "url": "https://myrepublica.nagariknetwork.com/news/president-summons-house-session-following-opposition-petition-69-82.html"
+    },
+    {
+      "title": "豐雲學堂：【1215台股盤後】權值股遭提款、加權重挫926點，外資期現貨雙殺、投信同步調節逾200億",
+      "url": "https://www.sinotrade.com.tw/richclub/MarketTrends/-1215%E5%8F%B0%E8%82%A1%E7%9B%A4%E5%BE%8C-%E6%AC%8A%E5%80%BC%E8%82%A1%E9%81%AD%E6%8F%90%E6%AC%BE-%E5%8A%A0%E6%AC%8A%E9%87%8D%E6%8C%AB926%E9%BB%9E-%E5%A4%96%E8%B3%87%E6%9C%9F%E7%8F%BE%E8%B2%A8%E9%9B%99%E6%AE%BA-%E6%8A%95%E4%BF%A1%E5%90%8C%E6%AD%A5%E8%AA%BF%E7%AF%80%E9%80%BE200%E5%84%84-%E7%87%9F%E6%94%B6%E5%89%B5%E9%AB%98%E7%AD%96%E7%95%A5%E9%80%86%E5%8B%A2%E9%8E%96%E5%AE%9A-%E9%BA%97%E8%87%BA---%E5%BE%AE%E7%AB%AF---%E9%A8%B0%E8%BC%9D%E9%9B%BB%E5%AD%90-KY--6b2103a331469d21f81f42b9"
+    },
+    {
+      "title": "Yahoo股市：12/15集中市場三大法人合計賣超298.43億元",
+      "url": "https://tw.stock.yahoo.com/news/12-15%E9%9B%86%E4%B8%AD%E5%B8%82%E5%A0%B4%E4%B8%89%E5%A4%A7%E6%B3%95%E4%BA%BA%E5%90%88%E8%A8%88%E8%B3%A3%E8%B6%85298-43%E5%84%84%E5%85%83-070700873.html"
+    },
+    {
+      "title": "5news：台灣股市大跌 加權指數跌幅達2.5%",
+      "url": "https://www.5news.com.hk/taiwan-stock-market-drop-20261215/"
+    },
+    {
+      "title": "經濟日報：12月15日盤前／市場檢視 AI 投資變現能力 台股技術籌碼皆弱勢 操作保持資金彈性",
+      "url": "https://money.udn.com/money/story/5607/9941103"
+    },
+    {
+      "title": "investingLive: Americas FX news wrap 15 Dec: Dow and Nasdaq erase their 2026 gains",
+      "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-15-dec-dow-and-nasdaq-erase-their-2026-gains/"
+    },
+    {
+      "title": "FXEmpire: Nasdaq 100 and S&P500: Nvidia Hits New Low as Hot Core PPI Pressures Stocks",
+      "url": "https://www.fxempire.com/forecasts/article/nasdaq-100-and-sp500-nvidia-hits-new-low-as-hot-core-ppi-pressures-stocks-1652502"
+    },
+    {
+      "title": "Finwire: Dow Jones falls 780 points as Nvidia slides, Oracle jumps 10%",
+      "url": "https://finwire.io/news/stock-markets-news/dow-jones-falls-780-points-as-nvidia-slides-oracle-jumps-10"
+    },
+    {
+      "title": "鏡週刊（三立）：【盤前】台指夜盤跌196點 台股3萬6告急",
+      "url": "https://www.mirrormedia.mg/external/setn_1956314"
+    },
+    {
+      "title": "中央社：學者看央行17日升息半碼機率高 房市管制維持審慎基調",
+      "url": "https://www.cna.com.tw/news/afe/202612130032.aspx"
+    },
+    {
+      "title": "自由財經：央行17日理監事會登場 利率「連11凍」或預防性升半碼受矚",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5671197"
+    },
+    {
+      "title": "數位時代：央行升息嗎？升息半碼對房貸、新青安利率影響，12/17見真章",
+      "url": "https://www.bnext.com.tw/article/93500/taiwan-central-bank-rate-hike-mortgage-youth-loan-202612"
+    },
+    {
+      "title": "The Hill: Bipartisan lawmakers unveil measure strengthening Commerce role in new AI models",
+      "url": "https://thehill.com/policy/technology/6279364-banks-kim-ai-bill-commerce/"
+    },
+    {
+      "title": "Yahoo News (Reason): Senators Want the Commerce Department To Decide Which AI Models Get Released",
+      "url": "https://www.yahoo.com/news/politics/articles/senators-want-commerce-department-decide-221224240.html"
+    },
+    {
+      "title": "TechCrunch: UK's CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"
+    },
+    {
+      "title": "GOV.UK: CMA launches investigation into Meta preventing rival AI agents being used via WhatsApp",
+      "url": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp"
+    },
+    {
+      "title": "TechRepublic: UK Orders Meta to Allow Rival AI Agents on WhatsApp",
+      "url": "https://www.techrepublic.com/article/news-uk-cma-meta-whatsapp-rival-ai-agents-emea/"
+    },
+    {
+      "title": "SiliconANGLE: Perplexity AI reveals Nvidia backed it with fresh funding at a cool $35B valuation",
+      "url": "https://siliconangle.com/2026/12/14/perplexity-ai-reveals-nvidia-backed-it-with-fresh-funding-at-a-cool-35b-valuation/"
+    },
+    {
+      "title": "Benzinga: Nvidia Backs Perplexity's Latest Fundraise at $35B Valuation, CEO Says",
+      "url": "https://www.benzinga.com/markets/private-markets/26/12/64175640/nvidia-backs-perplexitys-latest-fundraise-at-35b-valuation-ceo-says"
+    },
+    {
+      "title": "Investing.com: Perplexity CEO unveils $35B valuation, Nvidia backing in year-end business update",
+      "url": "https://uk.investing.com/news/stock-market-news/perplexity-ceo-unveils-35b-valuation-nvidia-backing-in-yearend-business-update-5035717"
+    },
+    {
+      "title": "Yahoo Finance: Anthropic Soars 7% on Lockup Day as Oracle Lifts AI: JPMorgan Sees \"A Notable but Temporary Overhang\"",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-soars-7-lockup-day-152559793.html"
+    },
+    {
+      "title": "The Motley Fool: Why Anthropic Stock Was Climbing Again Today",
+      "url": "https://www.fool.com/investing/2026/12/15/why-anthropic-stock-was-climbing-again-today/"
+    },
+    {
+      "title": "Bloomberg: Anthropic Shares Fall as Lockup Expiry, OpenAI Model Launch Weigh on Stock",
+      "url": "https://bloomberg.com/news/articles/2026-12-14/anthropic-shares-drop-on-lockup-jitters-new-openai-model"
+    }
+  ]
+}

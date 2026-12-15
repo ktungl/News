@@ -22,6 +22,84 @@
  },
  "days": [
   {
+   "date": "2026-12-16",
+   "title": "🌏 每日早報｜2026/12/16",
+   "items": [
+    {
+     "section": "world",
+     "category": "全球經濟與市場",
+     "title": "G20 邁阿密峰會閉幕發表《多拉宣言》，重商、主權優先，未直接提及烏克蘭與伊朗戰事",
+     "anchor": "world-1"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "美、土、亞塞拜然、亞美尼亞與中亞兩國簽署「川普路線」宣言，擴大歐亞運輸走廊",
+     "anchor": "world-2"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "俄烏開始戰爭以來最大規模換俘，首階段各交換 500 人",
+     "anchor": "world-3"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "法國總理勒科爾尼再度挺過不信任投票，極右派棄權讓 2027 年預算過關在望",
+     "anchor": "world-4"
+    },
+    {
+     "section": "world",
+     "category": "台灣與亞太",
+     "title": "尼泊爾總統依反對黨連署，召集眾議院 12/23 開議",
+     "anchor": "world-5"
+    },
+    {
+     "section": "markets",
+     "category": "台股",
+     "title": "台股重挫約 926 點失守 37,000 點，投信賣超逾 200 億元",
+     "anchor": "markets-1"
+    },
+    {
+     "section": "markets",
+     "category": "美股",
+     "title": "核心 PPI 高於預期，升息預期升溫，道瓊重挫 786 點、輝達創今年新低",
+     "anchor": "markets-2"
+    },
+    {
+     "section": "markets",
+     "category": "台股",
+     "title": "今日看點：台指期結算；明日台灣央行理監事會，多數預期升息半碼",
+     "anchor": "markets-3"
+    },
+    {
+     "section": "ai",
+     "category": "政策與監管",
+     "title": "美兩黨參議員提案，授權商務部暫停具國安風險的前沿 AI 模型",
+     "anchor": "ai-1"
+    },
+    {
+     "section": "ai",
+     "category": "政策與監管",
+     "title": "英國競爭主管機關下令 Meta，調查期間須讓對手 AI 代理繼續使用 WhatsApp",
+     "anchor": "ai-2"
+    },
+    {
+     "section": "ai",
+     "category": "產業與投資",
+     "title": "Perplexity 完成新一輪募資，估值 350 億美元、輝達大舉參與",
+     "anchor": "ai-3"
+    },
+    {
+     "section": "ai",
+     "category": "產業與投資",
+     "title": "Anthropic 首批解禁未引發賣壓，股價盤中創新高",
+     "anchor": "ai-4"
+    }
+   ]
+  },
+  {
    "date": "2026-12-15",
    "title": "🌏 每日早報｜2026/12/15",
    "items": [
