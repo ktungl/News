@@ -22,6 +22,78 @@
  },
  "days": [
   {
+   "date": "2026-12-17",
+   "title": "🌏 每日早報｜2026/12/17",
+   "items": [
+    {
+     "section": "world",
+     "category": "全球經濟與市場",
+     "title": "川習邁阿密晚宴落幕，未宣布延長貿易休戰",
+     "anchor": "world-1"
+    },
+    {
+     "section": "world",
+     "category": "ESG／氣候與歐盟法規",
+     "title": "巴西拒簽 G20《多拉宣言》，魯拉批評未提氣候變遷是「無用文件」",
+     "anchor": "world-2"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "俄烏完成第二階段換俘，兩天合計各交換 1,002 人，年底前擬再換約 700 人",
+     "anchor": "world-3"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "阿根廷眾議院 139 比 113 通過暫停 2027 年初選，米雷政府勝出",
+     "anchor": "world-4"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "挪威國會一致通過撤換諾貝爾和平獎委員會主席弗里德內斯",
+     "anchor": "world-5"
+    },
+    {
+     "section": "markets",
+     "category": "台股",
+     "title": "台股結算日先殺後拉，收漲 764 點，盤中低點至收盤拉回逾 2,000 點",
+     "anchor": "markets-1"
+    },
+    {
+     "section": "markets",
+     "category": "美股",
+     "title": "美股反彈、費半大漲近 6%，蘋果與美光簽 85 億美元記憶體協議",
+     "anchor": "markets-2"
+    },
+    {
+     "section": "markets",
+     "category": "產業與個股",
+     "title": "今日看點：台灣央行利率決議、美光財報、歐英央行與盧特尼克聽證會",
+     "anchor": "markets-3"
+    },
+    {
+     "section": "ai",
+     "category": "政策與監管",
+     "title": "美國四州聯合起訴 OpenAI、Anthropic、Google 等 AI 公司，要求暫停高風險模型",
+     "anchor": "ai-1"
+    },
+    {
+     "section": "ai",
+     "category": "政策與監管",
+     "title": "Google 與 FTC 以 10 億美元和解，學校與家長可關閉搜尋 AI 功能",
+     "anchor": "ai-2"
+    },
+    {
+     "section": "ai",
+     "category": "晶片與算力",
+     "title": "彭博：Anthropic 洽談 170 億美元債務融資，用於採購輝達晶片",
+     "anchor": "ai-3"
+    }
+   ]
+  },
+  {
    "date": "2026-12-16",
    "title": "🌏 每日早報｜2026/12/16",
    "items": [
