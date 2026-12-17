@@ -1,0 +1,486 @@
+{
+  "date": "2026-12-18",
+  "title": "🌏 每日早報｜2026/12/18",
+  "generated_at": "2026-12-18T07:30:00+08:00",
+  "sections": [
+    {
+      "id": "world",
+      "name": "國際新聞",
+      "items": [
+        {
+          "title": "歐洲央行升息一碼至 2.75%，英國央行 5 比 4 意外維持 4% 不變",
+          "category": "全球經濟與市場",
+          "summary": "歐洲央行 12/17 將存款利率由 2.5% 調升至 2.75%，為今年第三度升息，並預估通膨約 3.1%。同日英國央行以 5 比 4 的票數維持基準利率 4% 不變，結果出乎市場意料。",
+          "why": "歐美主要央行政策方向分歧，會影響匯率與跨國資金流向；歐洲央行今年第三度升息，反映其仍以壓抑通膨為優先。",
+          "glossary": [
+            {
+              "term": "存款利率",
+              "def": "歐洲央行對銀行存放於央行資金所支付的利率，是歐元區主要的政策利率。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "CNBC: Bank of England, ECB and Fed interest rate decisions",
+              "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
+            }
+          ]
+        },
+        {
+          "title": "台灣央行升息半碼，重貼現率升至 2.125% 創 18 年新高，同步鬆綁房市管制",
+          "category": "台灣與亞太",
+          "summary": "央行理監事會 12/17 一致決議升息半碼（0.125 個百分點），重貼現率由 2% 升至 2.125%，創 18 年新高；擔保放款融通利率升至 2.5%、短期融通利率升至 4.375%，12/18 起生效，結束連續 10 次按兵不動。央行同時放寬選擇性信用管制，取消自然人第二戶購屋貸款成數上限，並將高價住宅認定門檻提高新台幣 1,000 萬元。（註：有媒體報導央行同步上修經濟成長率預測至 13.5%，目前僅見單一來源。）",
+          "why": "升息直接影響房貸與企業借款成本，房市管制鬆綁則與升息方向相反，顯示央行在抑制通膨與照顧房市之間取得平衡。",
+          "glossary": [
+            {
+              "term": "重貼現率",
+              "def": "銀行以票據向央行融通資金時適用的利率，是央行調整貨幣政策的重要利率。"
+            },
+            {
+              "term": "選擇性信用管制",
+              "def": "央行針對特定貸款（如房貸）限制貸款成數等條件，用以調控特定市場。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Business Insider 台灣：央行升息半碼",
+              "url": "https://www.businessinsider.tw/article/11143"
+            },
+            {
+              "title": "新頭殼：央行理監事會決議",
+              "url": "https://newtalk.tw/news/view/2026-12-17/1077572"
+            },
+            {
+              "title": "Yahoo 股市：央行升息半碼 重貼現率寫18年新高 房市管制再鬆綁",
+              "url": "https://tw.stock.yahoo.com/news/%E5%A4%AE%E8%A1%8C%E5%8D%87%E6%81%AF%E5%8D%8A%E7%A2%BC-%E9%87%8D%E8%B2%BC%E7%8F%BE%E7%8E%87%E5%AF%AB18%E5%B9%B4%E6%96%B0%E9%AB%98-%E6%88%BF%E5%B8%82%E7%AE%A1%E5%88%B6%E5%86%8D%E9%AC%86%E7%B6%81-090130434.html"
+            },
+            {
+              "title": "商業周刊：央行升息與房市管制",
+              "url": "https://businessweekly.com.tw/business/blog/3022405"
+            },
+            {
+              "title": "壹蘋新聞網：央行理監事會",
+              "url": "https://news.nextapple.com/finance/20261217/7638FF31E3995F73A69E5CBDC55D535D"
+            }
+          ]
+        },
+        {
+          "title": "英國首相伯納姆宣布廢除上議院，改設民選「國家與地區參議院」",
+          "category": "國際政治與地緣",
+          "summary": "英國首相伯納姆 12/17 在下議院發表十年國家計畫，宣布以民選的「國家與地區參議院」取代沿革約 700 年、議員非民選的上議院，新議院將依下屆大選的投票結果產生。工黨在 2024 年競選政見中已承諾改革上議院，但前任首相施凱爾任內未提出具體方案。上議院議員表示有意阻擋，理由是政府未將這項具體方案列入競選政見；上議院議長也警告，兩個都具民主正當性的議院可能引發憲政衝突。（註：各家報導對時程說法不一，有的稱自下屆大選起實施、大選最晚須於 2029 年 8 月前舉行，有的稱 2030 年前完成廢除。）",
+          "why": "這是英國國會結構的重大改革提案，但仍須立法通過，且可能遭上議院抵制，後續政治攻防值得關注。",
+          "glossary": [
+            {
+              "term": "上議院",
+              "def": "英國國會的第二院，議員由任命或世襲產生而非選舉，可審議並延後下議院通過的法案。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "CBS News: U.K. leader Andy Burnham announces plan to abolish House of Lords",
+              "url": "https://www.cbsnews.com/news/uk-house-of-lords-andy-burnham-plan-to-abolish-parliamentary-chamber/"
+            },
+            {
+              "title": "Washington Post: U.K.'s Burnham seeks to replace 700-year-old House of Lords with elected senate",
+              "url": "https://www.washingtonpost.com/world/2026/12/17/uks-burnham-seeks-replace-700-year-old-house-lords-with-elected-senate/"
+            },
+            {
+              "title": "ABC News (Australia): Burnham unveils plan to abolish unelected House of Lords",
+              "url": "https://www.abc.net.au/news/2026-12-18/burnham-plans-to-abolish-house-of-lords/107514810"
+            }
+          ]
+        },
+        {
+          "title": "菲律賓參議院彈劾法庭 15 比 4 定罪副總統莎拉・杜特蒂，解職並終身禁任公職",
+          "category": "台灣與亞太",
+          "summary": "菲律賓參議院彈劾法庭 12/17 以 15 票贊成、4 票反對、1 票棄權，就第二條款判定副總統莎拉・杜特蒂有罪，該條款涉及財產申報（SALN）未說明的財富與不完整或不實申報。判決將她解除職務，並禁止她擔任任何公職。報導指出，她是繼 2012 年前首席大法官科羅納之後，第二位遭參議院彈劾法庭定罪的官員。（註：《馬尼拉公報》所寫票數順序為 15-1-4，與多數媒體的 15-4-1 不同，應為筆誤。）",
+          "why": "莎拉・杜特蒂被視為 2028 年總統大選的潛在參選人，判決禁止她再任公職，《馬尼拉公報》形容她的政治前途就此崩解。",
+          "glossary": [
+            {
+              "term": "SALN",
+              "def": "菲律賓公職人員須定期申報的「資產、負債與淨值聲明」。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Manila Times: Sara Duterte convicted",
+              "url": "https://www.manilatimes.net/2026/12/17/news/sara-duterte-convicted/2493290"
+            },
+            {
+              "title": "PNA: Senate court convicts VP Sara, bars her from public office",
+              "url": "https://www.pna.gov.ph/article/senate-court-convicts-vp-sara-bars-her-from-public-office"
+            },
+            {
+              "title": "GMA News: Sara Duterte found guilty, 15 votes oust VP",
+              "url": "https://www.gmanetwork.com/news/topstories/nation/1012946/senate-reaches-14-votes-to-convict-sara-duterte/story/"
+            },
+            {
+              "title": "Manila Bulletin: Guilty! Sara Duterte's political future collapses",
+              "url": "https://mb.com.ph/2026/12/17/guilty-sara-dutertes-political-future-collapses-in-historic-senate-impeachment-court-verdict"
+            }
+          ]
+        },
+        {
+          "title": "芬蘭安全情報局：俄國情報單位以釣魚手法試圖盜用政府人員 Signal 帳號",
+          "category": "國際政治與地緣",
+          "summary": "芬蘭安全情報局（SUPO）12/17 表示，俄國情報單位試圖接管負責外交與安全政策的政府人員 Signal 帳號，並指今年透過通訊軟體蒐集情報的活動增加，對象也包括社會意見領袖與民間企業，國防企業高層是主要目標之一。攻擊者假冒「Signal 客服」或目標熟人，傳送連結或 QR code 誘騙掃描，並非破解 Signal 加密。SUPO 未說明是否有帳號遭入侵。",
+          "why": "顯示通訊軟體帳號已成為情報攻擊的重點，政府與企業人員需留意社交工程手法，而非只依賴加密技術。",
+          "glossary": [
+            {
+              "term": "釣魚攻擊",
+              "def": "假冒可信對象誘使受害者點擊連結或提供資料，以竊取帳號或資訊的手法。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "ABC News (AP): Finland says Russian intelligence targeted government workers' Signal accounts",
+              "url": "https://abcnews.com/International/wireStory/finland-russian-intelligence-targeted-government-workers-signal-accounts-139000921"
+            },
+            {
+              "title": "Meduza: Finland accuses Russian intelligence services of trying to hack officials' Signal accounts",
+              "url": "https://meduza.io/en/news/2026/12/17/finland-accuses-russian-intelligence-services-of-trying-to-hack-officials-signal-accounts"
+            },
+            {
+              "title": "TVP World: Finland warns of Russian phishing attacks on Signal users",
+              "url": "https://tvpworld.com/97093142/supo-russian-agents-target-finnish-security-and-defense-signal-accounts"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "股市觀察（美股・台股）",
+      "items": [
+        {
+          "title": "台股大漲 1,400 點收 38,267 點，央行升息未阻反彈，投信大買",
+          "category": "台股",
+          "summary": "加權指數 12/17 收 38,267.23 點，上漲 1,400.71 點（3.8%），以最低點 37,487.85 點開出，盤中最高 38,411.45 點，成交值約 7,366.66 億元；台積電收 2,090 元。三大法人合計買超 129.50 億元，其中外資賣超 96.22 億元、投信買超 168.78 億元、自營商買超 56.94 億元。櫃買指數收 303.62 點，上漲 4.37%。",
+          "why": "美股前一晚科技股反彈帶動台股收復失土，但外資仍站在賣方，上漲主要由內資推動。",
+          "glossary": [
+            {
+              "term": "三大法人",
+              "def": "外資、投信、自營商三類機構投資人，其買賣動向常被視為市場資金指標。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "中央社：台股收盤",
+              "url": "https://www.cna.com.tw/news/afe/202612170325.aspx"
+            },
+            {
+              "title": "Yahoo 股市：12/17 集中市場三大法人合計買超 129.50 億元",
+              "url": "https://tw.stock.yahoo.com/news/12-17%E9%9B%86%E4%B8%AD%E5%B8%82%E5%A0%B4%E4%B8%89%E5%A4%A7%E6%B3%95%E4%BA%BA%E5%90%88%E8%A8%88%E8%B2%B7%E8%B6%85129-50%E5%84%84%E5%85%83-070600813.html"
+            }
+          ]
+        },
+        {
+          "title": "美股三大指數同步大漲，那斯達克漲逾 4%，科技股領軍",
+          "category": "美股",
+          "summary": "12/17 道瓊收 48,973.79 點，上漲 1,057.37 點（2.21%）；標普 500 收 7,196.60 點，上漲 3.19%；那斯達克收 24,420.18 點，上漲 4.14%。科技股領漲，市場同時關注商務部長盧特尼克的國會聽證與美光盤後財報。",
+          "why": "半導體與 AI 股的強彈帶動指數大漲，顯示近期壓抑科技股的疑慮暫時緩解。",
+          "glossary": [
+            {
+              "term": "那斯達克綜合指數",
+              "def": "涵蓋在那斯達克交易所上市股票的指數，科技股比重高。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Yahoo Finance: Stock market today, Thursday December 17",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+            },
+            {
+              "title": "TipRanks: Stock Market Today Dec 17 – Tech stocks lead rebound",
+              "url": "https://www.tipranks.com/news/stock-market-today-dec-17-tech-stocks-lead-rebound-as-investors-await-micron-earnings"
+            }
+          ]
+        },
+        {
+          "title": "輝達大漲約一成：Anthropic 傳洽談 170 億美元購晶片融資、盧特尼克聽證被視為利空出盡",
+          "category": "產業與個股",
+          "summary": "輝達股價 12/17 大漲，各家報導盤中漲幅約 8% 至 12% 不等。報導歸因於彭博報導 Anthropic 正與高盛、阿波羅、黑石洽談約 170 億美元債務融資以購買輝達晶片，將是輝達 AI 基礎設施融資計畫下的第一筆交易，但仍在早期階段、規模與結構可能變動；另有分析認為盧特尼克出席參院聽證，被投資人視為監管疑慮的「出清事件」。投資人貝瑞也揭露已平倉輝達賣權並買進買權。報導也指出，目前沒有單一原因被確認為主因。（註：Anthropic 是開發本系統的公司。）",
+          "why": "AI 晶片需求與融資能力是支撐輝達股價的核心，但也有報導指出，這類融資安排引發「循環融資」的質疑。",
+          "glossary": [
+            {
+              "term": "賣權／買權",
+              "def": "選擇權的兩種類型，買進賣權押注股價下跌、買進買權押注股價上漲。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "TipRanks: Why Nvidia Stock Is Surging Today",
+              "url": "https://www.tipranks.com/news/why-nvidia-stock-is-surging-today-december-17-2026"
+            },
+            {
+              "title": "Investing.com: Why is NVIDIA stock surging today?",
+              "url": "https://ca.investing.com/news/stock-market-news/why-is-nvidia-stock-surging-today-93CH-5018744"
+            },
+            {
+              "title": "Yahoo Finance: Anthropic in talks to buy $17 billion in Nvidia chips",
+              "url": "https://finance.yahoo.com/markets/stocks/article/anthropic-in-talks-to-buy-17-billion-in-nvidia-chips-171327710.html"
+            }
+          ]
+        },
+        {
+          "title": "美光上季營收 636 億美元年增 366%，財測未達部分市場期待，盤後下跌",
+          "category": "產業與個股",
+          "summary": "美光 12/17 盤後公布 2027 會計年度第一季財報，營收 636.1 億美元，年增 366%，調整後每股盈餘 39.93 美元，均高於公司先前財測上緣。本季營收財測為 680 億美元（上下 15 億美元），路透指以中位數計僅成長 7%，低於上季的 17%；董事會另增加 360 億美元庫藏股授權。股價盤後下跌約 4% 至 5%（各家數字不一）。",
+          "why": "美光是記憶體景氣的風向球，財測成長放緩可能影響台股記憶體與相關供應鏈的表現。",
+          "glossary": [
+            {
+              "term": "財測",
+              "def": "公司對下一期營收或獲利的預估，常比實際財報更牽動股價。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Benzinga: Micron Stock Slips Despite Record Q1 Earnings",
+              "url": "https://www.benzinga.com/markets/earnings/26/12/64277691/micron-earnings-q1-fy2027"
+            },
+            {
+              "title": "Stock Titan: Micron Posts Record $63.61 Billion in Fiscal Q1 2027 Revenue",
+              "url": "https://www.stocktitan.net/news/MU/micron-technology-inc-reports-record-results-for-the-first-quarter-qjlfmydl3gzl.html"
+            },
+            {
+              "title": "Seoul Economic Daily: Micron Beats Estimates but Shares Slide on Demand Worries",
+              "url": "https://en.sedaily.com/world/2026/12/18/micron-beats-estimates-but-shares-slide-as-investors-want"
+            }
+          ]
+        }
+      ],
+      "mood": "台美股同步大漲、科技股領軍，但美光盤後轉弱、外資仍賣超，反彈力道待確認。",
+      "outlook": "台股在美股科技股強彈下大漲 1,400 點，台灣央行升息半碼並未打斷漲勢，但外資仍賣超，上漲主要由投信與自營商撐盤。美股方面，輝達受融資消息與聽證會帶動大漲，不過美光財報雖創新高，本季財測成長放緩，盤後股價走低，可能使今日台股記憶體族群面臨震盪。日本央行今日公布利率決議，市場普遍預期升息一碼，日圓與亞洲資金動向值得留意。以上僅整理市場資訊與各方觀點，不構成投資建議。"
+    },
+    {
+      "id": "ai",
+      "name": "AI 科技發展",
+      "items": [
+        {
+          "title": "Google DeepMind 推出限定使用的資安模型 Gemini Titanium，測試中找出逾百個零時差漏洞",
+          "category": "研究與安全",
+          "summary": "Google DeepMind 推出資安專用模型 Gemini Titanium，透過新的「Fairwind Beacon」層級只開放給審核過的合作夥伴，不會作為一般 Gemini 模型推出。Google 表示，五組外部研究人員在 48 小時測試中回報超過 100 個零時差漏洞，正進行負責任揭露；Chrome 資安團隊搭配 CodeMender 代理在 Chromium 中找出 140 個先前未知的漏洞。上述數字多為 Google 自身說法，尚未見獨立驗證。事件發生在 12/16，本報此前未報導，故補入。",
+          "why": "AI 找漏洞的能力快速提升，可協助防守方，但同樣能力若外流也可能被用於攻擊，因此 Google 選擇限制使用。",
+          "glossary": [
+            {
+              "term": "零時差漏洞",
+              "def": "軟體廠商尚未知悉或尚未修補的安全漏洞。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "The New Stack: Google gave researchers 48 hours with Gemini Titanium",
+              "url": "https://thenewstack.io/gemini-titanium-cybersecurity-model/"
+            },
+            {
+              "title": "Dataconomy: Google Unveils Gemini Titanium After 100 Critical Flaws Found In 48 Hours",
+              "url": "https://dataconomy.com/2026/12/17/google-unveils-gemini-titanium-after-100-critical-flaws/"
+            },
+            {
+              "title": "Technology.org: Google Gemini Titanium Cybersecurity Model Debuts",
+              "url": "https://www.technology.org/2026/12/17/google-gemini-titanium-cybersecurity-model-fairwind-beacon/"
+            }
+          ]
+        },
+        {
+          "title": "Anthropic、OpenAI、Meta 聯手瓦解俄國以假工作招募外國人參戰的網路行動",
+          "category": "研究與安全",
+          "summary": "Anthropic、OpenAI 與 Meta 宣布，各自在旗下服務發現並封鎖一個以假民間工作機會誘騙外國人加入俄國對烏克蘭戰爭的行動，目標涵蓋 20 個國家、以低收入國家民眾為主。Anthropic 與 OpenAI 將行動連結到莫斯科註冊的軟體公司 SKALA Technologies，該公司向路透表示未涉入招募。成效數字各家說法不同：OpenAI 稱自 2025 年以來約招募 70 人，Anthropic 則稱至少 61 人辦理簽證、15 人前往俄國、1 人入伍。Anthropic 表示 Claude 在其中被用作行政與技術工具。事件發生在 12/16，本報此前未報導，故補入。（註：Anthropic 是開發本系統的公司。）",
+          "why": "顯示 AI 工具也可能被濫用於詐騙與軍事招募，AI 公司之間分享威脅情報成為防堵濫用的重要做法。",
+          "glossary": [
+            {
+              "term": "威脅情報分享",
+              "def": "企業之間交換攻擊者帳號、手法等資訊，以便共同偵測與封鎖。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Anthropic: Disrupting a deceptive recruitment operation",
+              "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+            },
+            {
+              "title": "Al Jazeera: Tech firms say they busted recruitment campaign for Russia's war in Ukraine",
+              "url": "https://www.aljazeera.com/economy/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine"
+            },
+            {
+              "title": "Bangkok Post: AI labs take down Russian military recruiting scam",
+              "url": "https://bangkokpost.com/world/3373405/ai-labs-take-down-russian-military-recruiting-scam"
+            }
+          ]
+        },
+        {
+          "title": "盧特尼克參院聽證為輝達晶片走私案辯護，稱預期 Megaspeed 高層將遭起訴",
+          "category": "政策與監管",
+          "summary": "美國商務部長盧特尼克 12/17 出席參議院銀行委員會出口管制聽證，兩黨參議員追問為何直到上月才將涉嫌轉運輝達晶片至中國的新加坡資料中心公司 Megaspeed 列入黑名單。盧特尼克在開場表示預期該公司高層將很快遭起訴，但司法部長布蘭奇同日稍早與此說法保持距離；他也表示不認為黃仁勳應被起訴或危害國安。多位委員對答覆不滿意，委員會主席提姆・史考特呼籲貝森特與葛里爾未來出席作證；川普則稱盧特尼克「為自己辯護得很好」。",
+          "why": "AI 晶片出口管制的執行成效受到國會質疑，後續可能影響管制規定與輝達等業者的對中銷售。",
+          "glossary": [
+            {
+              "term": "出口管制",
+              "def": "政府限制特定技術或產品出口至特定國家或對象的措施，AI 晶片是近年重點。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "NPR: In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia",
+              "url": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia"
+            },
+            {
+              "title": "CNBC: Howard Lutnick testimony live updates",
+              "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html"
+            },
+            {
+              "title": "NBC News: Lutnick says he expects Megaspeed executive to be indicted",
+              "url": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-howard-lutnick-senate-nvidia-huang-china-epstein-live-updates-rcna615075"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "observation": "昨日全球央行密集出手：台灣央行升息半碼、歐洲央行升息一碼，英國央行則意外按兵不動，市場也普遍預期日本央行今日升息。各國央行步調不一，利率走向仍是牽動市場的主要變數。\n\n股市則由 AI 晶片股主導情緒，輝達在融資消息與聽證會後大漲，帶動美股與台股同步反彈；但美光財報創新高仍因財測成長放緩而盤後下跌，顯示市場對 AI 需求的期待已經很高。政治面，英國提出廢除上議院、菲律賓副總統遭彈劾定罪，兩國國內政局都出現重大變化。\n\n今日可關注：日本央行利率決議（市場普遍預期升至 1.50%）、美光盤後下跌對台股記憶體族群的影響，以及台灣央行新利率今日生效後的市場反應。",
+  "sources": [
+    {
+      "title": "CNBC: Bank of England, ECB and Fed interest rate decisions",
+      "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
+    },
+    {
+      "title": "Business Insider 台灣：央行升息半碼",
+      "url": "https://www.businessinsider.tw/article/11143"
+    },
+    {
+      "title": "新頭殼：央行理監事會決議",
+      "url": "https://newtalk.tw/news/view/2026-12-17/1077572"
+    },
+    {
+      "title": "Yahoo 股市：央行升息半碼 重貼現率寫18年新高 房市管制再鬆綁",
+      "url": "https://tw.stock.yahoo.com/news/%E5%A4%AE%E8%A1%8C%E5%8D%87%E6%81%AF%E5%8D%8A%E7%A2%BC-%E9%87%8D%E8%B2%BC%E7%8F%BE%E7%8E%87%E5%AF%AB18%E5%B9%B4%E6%96%B0%E9%AB%98-%E6%88%BF%E5%B8%82%E7%AE%A1%E5%88%B6%E5%86%8D%E9%AC%86%E7%B6%81-090130434.html"
+    },
+    {
+      "title": "商業周刊：央行升息與房市管制",
+      "url": "https://businessweekly.com.tw/business/blog/3022405"
+    },
+    {
+      "title": "壹蘋新聞網：央行理監事會",
+      "url": "https://news.nextapple.com/finance/20261217/7638FF31E3995F73A69E5CBDC55D535D"
+    },
+    {
+      "title": "CBS News: U.K. leader Andy Burnham announces plan to abolish House of Lords",
+      "url": "https://www.cbsnews.com/news/uk-house-of-lords-andy-burnham-plan-to-abolish-parliamentary-chamber/"
+    },
+    {
+      "title": "Washington Post: U.K.'s Burnham seeks to replace 700-year-old House of Lords with elected senate",
+      "url": "https://www.washingtonpost.com/world/2026/12/17/uks-burnham-seeks-replace-700-year-old-house-lords-with-elected-senate/"
+    },
+    {
+      "title": "ABC News (Australia): Burnham unveils plan to abolish unelected House of Lords",
+      "url": "https://www.abc.net.au/news/2026-12-18/burnham-plans-to-abolish-house-of-lords/107514810"
+    },
+    {
+      "title": "Manila Times: Sara Duterte convicted",
+      "url": "https://www.manilatimes.net/2026/12/17/news/sara-duterte-convicted/2493290"
+    },
+    {
+      "title": "PNA: Senate court convicts VP Sara, bars her from public office",
+      "url": "https://www.pna.gov.ph/article/senate-court-convicts-vp-sara-bars-her-from-public-office"
+    },
+    {
+      "title": "GMA News: Sara Duterte found guilty, 15 votes oust VP",
+      "url": "https://www.gmanetwork.com/news/topstories/nation/1012946/senate-reaches-14-votes-to-convict-sara-duterte/story/"
+    },
+    {
+      "title": "Manila Bulletin: Guilty! Sara Duterte's political future collapses",
+      "url": "https://mb.com.ph/2026/12/17/guilty-sara-dutertes-political-future-collapses-in-historic-senate-impeachment-court-verdict"
+    },
+    {
+      "title": "ABC News (AP): Finland says Russian intelligence targeted government workers' Signal accounts",
+      "url": "https://abcnews.com/International/wireStory/finland-russian-intelligence-targeted-government-workers-signal-accounts-139000921"
+    },
+    {
+      "title": "Meduza: Finland accuses Russian intelligence services of trying to hack officials' Signal accounts",
+      "url": "https://meduza.io/en/news/2026/12/17/finland-accuses-russian-intelligence-services-of-trying-to-hack-officials-signal-accounts"
+    },
+    {
+      "title": "TVP World: Finland warns of Russian phishing attacks on Signal users",
+      "url": "https://tvpworld.com/97093142/supo-russian-agents-target-finnish-security-and-defense-signal-accounts"
+    },
+    {
+      "title": "中央社：台股收盤",
+      "url": "https://www.cna.com.tw/news/afe/202612170325.aspx"
+    },
+    {
+      "title": "Yahoo 股市：12/17 集中市場三大法人合計買超 129.50 億元",
+      "url": "https://tw.stock.yahoo.com/news/12-17%E9%9B%86%E4%B8%AD%E5%B8%82%E5%A0%B4%E4%B8%89%E5%A4%A7%E6%B3%95%E4%BA%BA%E5%90%88%E8%A8%88%E8%B2%B7%E8%B6%85129-50%E5%84%84%E5%85%83-070600813.html"
+    },
+    {
+      "title": "Yahoo Finance: Stock market today, Thursday December 17",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+    },
+    {
+      "title": "TipRanks: Stock Market Today Dec 17 – Tech stocks lead rebound",
+      "url": "https://www.tipranks.com/news/stock-market-today-dec-17-tech-stocks-lead-rebound-as-investors-await-micron-earnings"
+    },
+    {
+      "title": "TipRanks: Why Nvidia Stock Is Surging Today",
+      "url": "https://www.tipranks.com/news/why-nvidia-stock-is-surging-today-december-17-2026"
+    },
+    {
+      "title": "Investing.com: Why is NVIDIA stock surging today?",
+      "url": "https://ca.investing.com/news/stock-market-news/why-is-nvidia-stock-surging-today-93CH-5018744"
+    },
+    {
+      "title": "Yahoo Finance: Anthropic in talks to buy $17 billion in Nvidia chips",
+      "url": "https://finance.yahoo.com/markets/stocks/article/anthropic-in-talks-to-buy-17-billion-in-nvidia-chips-171327710.html"
+    },
+    {
+      "title": "Benzinga: Micron Stock Slips Despite Record Q1 Earnings",
+      "url": "https://www.benzinga.com/markets/earnings/26/12/64277691/micron-earnings-q1-fy2027"
+    },
+    {
+      "title": "Stock Titan: Micron Posts Record $63.61 Billion in Fiscal Q1 2027 Revenue",
+      "url": "https://www.stocktitan.net/news/MU/micron-technology-inc-reports-record-results-for-the-first-quarter-qjlfmydl3gzl.html"
+    },
+    {
+      "title": "Seoul Economic Daily: Micron Beats Estimates but Shares Slide on Demand Worries",
+      "url": "https://en.sedaily.com/world/2026/12/18/micron-beats-estimates-but-shares-slide-as-investors-want"
+    },
+    {
+      "title": "The New Stack: Google gave researchers 48 hours with Gemini Titanium",
+      "url": "https://thenewstack.io/gemini-titanium-cybersecurity-model/"
+    },
+    {
+      "title": "Dataconomy: Google Unveils Gemini Titanium After 100 Critical Flaws Found In 48 Hours",
+      "url": "https://dataconomy.com/2026/12/17/google-unveils-gemini-titanium-after-100-critical-flaws/"
+    },
+    {
+      "title": "Technology.org: Google Gemini Titanium Cybersecurity Model Debuts",
+      "url": "https://www.technology.org/2026/12/17/google-gemini-titanium-cybersecurity-model-fairwind-beacon/"
+    },
+    {
+      "title": "Anthropic: Disrupting a deceptive recruitment operation",
+      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+    },
+    {
+      "title": "Al Jazeera: Tech firms say they busted recruitment campaign for Russia's war in Ukraine",
+      "url": "https://www.aljazeera.com/economy/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine"
+    },
+    {
+      "title": "Bangkok Post: AI labs take down Russian military recruiting scam",
+      "url": "https://bangkokpost.com/world/3373405/ai-labs-take-down-russian-military-recruiting-scam"
+    },
+    {
+      "title": "NPR: In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia"
+    },
+    {
+      "title": "CNBC: Howard Lutnick testimony live updates",
+      "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html"
+    },
+    {
+      "title": "NBC News: Lutnick says he expects Megaspeed executive to be indicted",
+      "url": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-howard-lutnick-senate-nvidia-huang-china-epstein-live-updates-rcna615075"
+    },
+    {
+      "title": "Yahoo Finance: Bank of Japan preview December: 25 bps rate hike on tap",
+      "url": "https://finance.yahoo.com/economy/policy/articles/bank-japan-preview-december-25-032516505.html"
+    }
+  ]
+}
