@@ -22,6 +22,84 @@
  },
  "days": [
   {
+   "date": "2026-12-19",
+   "title": "🌏 每日早報｜2026/12/19",
+   "items": [
+    {
+     "section": "world",
+     "category": "全球經濟與市場",
+     "title": "日本央行升息一碼至 1.5%，植田和男稱未來升息時機與步調未預設",
+     "anchor": "world-1"
+    },
+    {
+     "section": "world",
+     "category": "台灣與亞太",
+     "title": "日本內閣通過新版安保三文件，五年防衛支出 66.3 兆日圓，並為長期衝突做準備",
+     "anchor": "world-2"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "聯合國安理會通過決議，聯合國駐黎巴嫩維和部隊將於 2027 年分階段撤出",
+     "anchor": "world-3"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "伊朗 24 小時內攻擊至少 8 艘油輪，創開戰以來單日新高",
+     "anchor": "world-4"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "法國總理勒科爾尼撐過 14 次不信任投票，2027 年預算全數過關",
+     "anchor": "world-5"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "科索沃國會審預算爆發鬥毆，前總理哈拉迪納伊掌摑執政黨議員遭拘留",
+     "anchor": "world-6"
+    },
+    {
+     "section": "markets",
+     "category": "台股",
+     "title": "台股開高走低再收紅，加權收 38,437 點，成交量破兆，外資買超逾 200 億",
+     "anchor": "markets-1"
+    },
+    {
+     "section": "markets",
+     "category": "美股",
+     "title": "美股連三漲，標普 500 收 7,301 點、本週漲 3.33%，遇史上最大選擇權到期",
+     "anchor": "markets-2"
+    },
+    {
+     "section": "markets",
+     "category": "產業與個股",
+     "title": "Anthropic 股價大漲約 12.8%，下週一加入那斯達克 100 前指數基金搶進",
+     "anchor": "markets-3"
+    },
+    {
+     "section": "ai",
+     "category": "研究與安全",
+     "title": "Anthropic 公開數百項由 Claude 產生的生物學假說，提供最高 1 億美元補助供科學家驗證",
+     "anchor": "ai-1"
+    },
+    {
+     "section": "ai",
+     "category": "模型與產品",
+     "title": "Google 正式推出 Gemini Helium，主打高流量代理與程式工作，同步上架 GitHub Copilot",
+     "anchor": "ai-2"
+    },
+    {
+     "section": "ai",
+     "category": "研究與安全",
+     "title": "OpenAI 自家研究：研究人員對 Codex 代理所做關鍵決策，只有 51% 能正確回想",
+     "anchor": "ai-3"
+    }
+   ]
+  },
+  {
    "date": "2026-12-18",
    "title": "🌏 每日早報｜2026/12/18",
    "items": [

@@ -1,0 +1,498 @@
+{
+  "date": "2026-12-19",
+  "title": "🌏 每日早報｜2026/12/19",
+  "generated_at": "2026-12-19T07:30:00+08:00",
+  "sections": [
+    {
+      "id": "world",
+      "name": "國際新聞",
+      "items": [
+        {
+          "title": "日本央行升息一碼至 1.5%，植田和男稱未來升息時機與步調未預設",
+          "category": "全球經濟與市場",
+          "summary": "日本央行 12/18 以 7 比 2 的票數，將短期政策利率由約 1.25% 調升至約 1.5%，符合市場預期。彭博形容這是日本自 1989 年以來升息最密集的一段時期。總裁植田和男在記者會上表示，未來升息的時機與步調並未預設，將在包括 1 月在內的每次會議評估情勢，並指正式數據顯示金融環境仍相當寬鬆。由於未出現更鷹派的發言，日圓漲幅收斂，日經 225 指數收漲 1.2%。",
+          "why": "日本利率走高會影響日圓匯率與全球套利交易資金，台灣投資人持有的日圓資產與日股也會受到牽動。",
+          "glossary": [
+            {
+              "term": "套利交易",
+              "def": "借入低利率貨幣（過去常是日圓）去投資高收益資產，日本升息會提高這類交易的成本。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Bloomberg: BOJ Live News: Japan Raises Rates, Most Hikes Since 1989",
+              "url": "https://www.bloomberg.com/news/live-blog/2026-12-18/bank-of-japan-monetary-policy-decision"
+            },
+            {
+              "title": "Yahoo Finance (Reuters): Bank of Japan Governor Ueda's comments at news conference",
+              "url": "https://finance.yahoo.com/economy/policy/articles/bank-japan-governor-uedas-comments-065804744.html"
+            },
+            {
+              "title": "AOL (Reuters): Investors react to BOJ's decision to raise rates",
+              "url": "https://www.aol.com/articles/investors-react-bojs-decision-raise-031000000.html"
+            }
+          ]
+        },
+        {
+          "title": "日本內閣通過新版安保三文件，五年防衛支出 66.3 兆日圓，並為長期衝突做準備",
+          "category": "台灣與亞太",
+          "summary": "日本首相高市早苗的內閣 12/18 通過修訂後的國家安全三文件，目標是強化面對可能長期衝突的準備，包括軍事、產業與社會層面。文件編列五年 66.3 兆日圓（約 4,110 億美元）防衛支出，連同相關措施到 2031 會計年度合計 90 兆日圓。文件承諾討論是否取得核動力潛艦，並在 2028 年 3 月前做出決定；「非核三原則」維持不變。文件稱中國是「前所未有且最大的戰略挑戰」。三文件上次修訂是 2022 年，這次提前一年檢討。",
+          "why": "日本防衛政策調整直接關係台海與東亞安全情勢，文件對中國的定位也值得台灣關注。",
+          "glossary": [
+            {
+              "term": "安保三文件",
+              "def": "日本的《國家安全保障戰略》、《國家防衛戰略》與《防衛力整備計畫》，是日本安全政策的最高指導文件。"
+            },
+            {
+              "term": "非核三原則",
+              "def": "日本「不擁有、不製造、不引進」核武的政策原則。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "ABC News (AP): Japan adopts security strategy calling for record spending and more military buildup",
+              "url": "https://abcnews.com/International/wireStory/japan-adopts-security-strategy-calling-record-spending-military-139035195"
+            },
+            {
+              "title": "Courthouse News: Japan overhauls defense strategy citing 'strong sense of crisis'",
+              "url": "https://www.courthousenews.com/japan-overhauls-defense-strategy-citing-strong-sense-of-crisis/"
+            },
+            {
+              "title": "Washington Times: Japan adopts security strategy calling for record spending",
+              "url": "https://www.washingtontimes.com/news/2026/dec/18/japan-adopting-security-strategy-calling-record-spending-military/"
+            }
+          ]
+        },
+        {
+          "title": "聯合國安理會通過決議，聯合國駐黎巴嫩維和部隊將於 2027 年分階段撤出",
+          "category": "國際政治與地緣",
+          "summary": "聯合國安理會 12/18 通過法國起草的決議，確認聯合國駐黎巴嫩臨時部隊（UNIFIL）的任務於 2026 年 12/31 結束，並在 2027 年分階段撤出，最晚 2027 年 12/31 完成。安理會須在 2027 年 3/31 前決定未來是否設置其他國際駐留形式；撤離期間仍會支援黎巴嫩軍隊與人道援助。黎巴嫩總理薩拉姆表示歡迎，但稱內容未達黎巴嫩期待；真主黨則反對，理由是決議未要求以色列撤軍或停止攻擊。（註：多數媒體報導 13 票贊成、俄國與中國棄權，另有一家媒體寫 13 比 0。）",
+          "why": "維和部隊撤出後，以黎邊境的安全真空如何填補，將影響中東局勢的穩定。",
+          "glossary": [
+            {
+              "term": "UNIFIL",
+              "def": "聯合國駐黎巴嫩臨時部隊，駐守黎巴嫩南部，監督以黎邊境情勢。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "US News (Reuters): UN Security Council Backs Phased UNIFIL Exit From Lebanon",
+              "url": "https://www.usnews.com/news/world/articles/2026-12-18/un-security-council-backs-phased-unifil-exit-from-lebanon"
+            },
+            {
+              "title": "Al-Monitor: UNSC approves France's resolution for gradual UNIFIL withdrawal from Lebanon",
+              "url": "https://www.al-monitor.com/originals/2026/12/unsc-approves-frances-resolution-gradual-unifil-withdrawal-lebanon-what-know"
+            },
+            {
+              "title": "RTÉ: UN Security Council backs phased UNIFIL exit from Lebanon",
+              "url": "https://www.rte.ie/news/world/2026/1218/1603450-unifil-lebanon/"
+            }
+          ]
+        },
+        {
+          "title": "伊朗 24 小時內攻擊至少 8 艘油輪，創開戰以來單日新高",
+          "category": "國際政治與地緣",
+          "summary": "報導指出，伊朗在波斯灣、荷莫茲海峽與阿曼灣 24 小時內攻擊至少 8 艘油輪，是今年 2 月美國、以色列與伊朗開戰以來單日最高紀錄。伊朗革命衛隊稱海峽中有 4 艘油輪起火，歸因於水雷，並宣布對海峽進入「新階段管理」，稱被擊中的是走未經授權航道的船隻。聯合海事資訊中心（JMIC）表示沒有官方報告與 4 艘船爆炸的說法相符，並統計本週至少 12 艘商船遭攻擊。攻擊發生在美國封鎖伊朗港口、伊朗回應之後。事件發生在 12/16 至 12/17，本報此前未報導，故補入。",
+          "why": "荷莫茲海峽是全球原油運輸要道，航運受攻擊會推升油價與運費，影響全球通膨與能源供應。",
+          "glossary": [
+            {
+              "term": "荷莫茲海峽",
+              "def": "連接波斯灣與阿曼灣的狹窄海峽，是中東原油輸出的主要航道。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Stars and Stripes: Surge in ship attacks near Hormuz tests US efforts to keep waterway open",
+              "url": "https://www.stripes.com/branches/navy/2026-12-18/iran-attacks-strait-hormuz-us-23796292.html"
+            },
+            {
+              "title": "The New Arab: 8 oil tankers hit in Hormuz",
+              "url": "https://www.newarab.com/news/8-oil-tankers-hit-hormuz-fighting-centres-yemens-taiz"
+            },
+            {
+              "title": "Ynet: Iran strikes 8 oil tankers in 24 hours in biggest single-day assault on shipping since war",
+              "url": "https://www.ynetnews.com/article/bytct911b7g"
+            }
+          ]
+        },
+        {
+          "title": "法國總理勒科爾尼撐過 14 次不信任投票，2027 年預算全數過關",
+          "category": "國際政治與地緣",
+          "summary": "法國總理勒科爾尼的政府 12/18 再撐過最後 4 次不信任投票，累計共撐過 14 次，2027 年預算各部分全數通過。政府在國會沒有自己的多數，報導指出是靠對極右派國民聯盟（RN）做出代價高昂的讓步才得以過關；政府也動用憲法特別條款跳過表決。路透指出，預算過關讓擔心法國政治與經濟不穩的投資人鬆一口氣，也是明年總統大選前馬克宏任內最後一份預算。",
+          "why": "法國是歐元區主要經濟體，預算僵局一度引發市場對其財政的疑慮，過關後短期政治風險下降。",
+          "glossary": [
+            {
+              "term": "不信任投票",
+              "def": "國會對政府提出的表決，若過半數通過，政府須總辭。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "KFGO (Reuters): French government passes budget after surviving all no-confidence votes",
+              "url": "https://kfgo.com/2026/12/18/french-government-passes-budget-after-surviving-all-no-confidence-votes/"
+            },
+            {
+              "title": "Internazionale (Reuters): France passes 2027 budget, Macron's last, ahead of presidential vote",
+              "url": "https://internazionale.it/ultime-notizie-reuters/2026/12/18/french-government-passes-budget-after-surviving-all-no-confidence-votes"
+            },
+            {
+              "title": "Yahoo News UK: French government passes budget after surviving all no-confidence votes",
+              "url": "https://uk.news.yahoo.com/french-government-passes-budget-surviving-202311781.html"
+            }
+          ]
+        },
+        {
+          "title": "科索沃國會審預算爆發鬥毆，前總理哈拉迪納伊掌摑執政黨議員遭拘留",
+          "category": "國際政治與地緣",
+          "summary": "科索沃國會 12/17 審議明年預算時爆發衝突，反對派議員、前總理哈拉迪納伊掌摑執政黨議員扎伊巴，引發扭打，議長哈吉烏召來警察。檢方下令以涉嫌傷害將哈拉迪納伊拘留 48 小時；總統席羅卡．普拉表示，言語衝突、辱罵與肢體暴力都不可接受。報導指出事件也引發首都街頭抗議。事件發生在 12/17，本報此前未報導，故補入。",
+          "why": "事件發生在預算審議期間，並延燒到街頭抗議，反映科索沃朝野對立升高。",
+          "glossary": [
+            {
+              "term": "拘留",
+              "def": "檢方在調查期間短期限制嫌疑人人身自由的措施。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "US News (Reuters): Brawl Erupts in Kosovo Parliament After Lawmaker Slaps Colleague",
+              "url": "https://www.usnews.com/news/world/articles/2026-12-17/brawl-erupts-in-kosovo-parliament-after-lawmaker-slaps-colleague"
+            },
+            {
+              "title": "Arab News: Brawl erupts in Kosovo parliament after lawmaker slaps colleague",
+              "url": "https://www.arabnews.com/world/brawl-erupts-in-kosovo-parliament-after-lawmaker-slaps-colleague-3016857"
+            },
+            {
+              "title": "Yahoo News Singapore: Kosovo parliament scuffle triggers protests in the capital",
+              "url": "https://sg.news.yahoo.com/kosovo-parliament-scuffle-triggers-protests-075434245.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "股市觀察（美股・台股）",
+      "items": [
+        {
+          "title": "台股開高走低再收紅，加權收 38,437 點，成交量破兆，外資買超逾 200 億",
+          "category": "台股",
+          "summary": "加權指數 12/18 開在 39,030.44 點，盤中最高 39,409.04 點，最低 38,131.29 點，一度翻黑，終場收 38,437.38 點，上漲 170.15 點（0.44%），成交值約 1 兆 212 億元（各家數字略有出入）。台積電收 2,125 元，上漲 35 元。受美光盤後重挫影響，記憶體族群走弱；櫃買指數收 300.16 點，下跌 1.14%。三大法人合計買超約 205.01 億元，其中外資買超約 207.70 億元、投信賣超約 20.50 億元、自營商買超約 17.81 億元。當天也是富時指數調整生效日。",
+          "why": "大盤由台積電撐住，但中小型股與記憶體股走弱，顯示資金集中在權值股。",
+          "glossary": [
+            {
+              "term": "櫃買指數",
+              "def": "反映在證券櫃檯買賣中心上櫃股票表現的指數，以中小型股為主。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "ETtoday：台股收漲170點、成交量破兆 台積電漲35元至2125",
+              "url": "https://finance.ettoday.net/news/3291047"
+            },
+            {
+              "title": "經濟日報：美股四巫日 VS. 富時指數調整生效 台股收盤上漲170點爆量突破兆元",
+              "url": "https://money.udn.com/money/story/5607/9948429"
+            },
+            {
+              "title": "Yahoo 新聞：三大法人買超台股205.01億元",
+              "url": "https://tw.news.yahoo.com/%E4%B8%89%E5%A4%A7%E6%B3%95%E4%BA%BA%E8%B2%B7%E8%B6%85%E5%8F%B0%E8%82%A1205-01%E5%84%84%E5%85%83-071008898.html"
+            },
+            {
+              "title": "口袋學堂：【12/18 台股收盤】漲逾千點後回吐 85%，記憶體與 PCB 材料重挫",
+              "url": "https://www.pocket.tw/school/articles/article-mxsnqvlx/"
+            }
+          ]
+        },
+        {
+          "title": "美股連三漲，標普 500 收 7,301 點、本週漲 3.33%，遇史上最大選擇權到期",
+          "category": "美股",
+          "summary": "12/18 標普 500 收 7,301.33 點，上漲 1.46%，連續三天收高，本週累計上漲 3.33%；道瓊收 49,574.63 點，上漲 600.84 點（1.23%）；那斯達克收 24,888.18 點，上漲 1.92%。當天適逢標普 500 季度調整與那斯達克 100 年度成分股調整，花旗估計這是史上規模最大的選擇權到期日，名目金額約 7.6 兆美元。",
+          "why": "指數調整與大量選擇權到期會放大收盤前成交量與波動，當日漲跌不一定反映基本面。",
+          "glossary": [
+            {
+              "term": "四巫日／三巫日",
+              "def": "股票選擇權、指數期貨與指數選擇權等衍生性商品同一天到期，常伴隨成交量放大。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Seattle Times (AP): How major US stock indexes fared Friday 12/18/2026",
+              "url": "https://www.seattletimes.com/business/how-major-us-stock-indexes-fared-friday-12-18-2026/"
+            },
+            {
+              "title": "Yahoo Finance: Stock market today: Dow, S&P 500, Nasdaq extend gains for third day",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html"
+            },
+            {
+              "title": "TheStreet Pro: Stock Market Today: December 18, 2026",
+              "url": "https://pro.thestreet.com/stock-market-today/2026-12-18"
+            }
+          ]
+        },
+        {
+          "title": "Anthropic 股價大漲約 12.8%，下週一加入那斯達克 100 前指數基金搶進",
+          "category": "產業與個股",
+          "summary": "Anthropic（ANT）12/18 收漲約 12.8%，報導指收盤價 155.07 美元。那斯達克先前宣布該股將在 12/21（週一）開盤前納入那斯達克 100 指數，追蹤該指數的基金通常在前一個週五收盤集合競價時買進；摩根大通估計被動買盤可能超過 180 億美元。StockAnalysis 指其市值首度收在 2 兆美元以上，Benzinga 則稱市值超越 Meta、台積電與博通。（註：各家對市值的估算不一，約在 1.6 兆至 2 兆美元之間；也有分析指出，這類被動買盤不代表公司基本面改變。）（註：Anthropic 是開發本系統的公司。）",
+          "why": "大型新股納入指數會引發被動資金集中買進，短期推升股價，但納入後走勢仍要看基本面與後續解禁賣壓。",
+          "glossary": [
+            {
+              "term": "被動資金",
+              "def": "依指數成分與權重自動買賣的指數基金與 ETF 資金。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "StockAnalysis: Anthropic closes above $2T market cap for first time after 12.8% jump",
+              "url": "https://stockanalysis.com/news/anthropic-closes-above-2-trillion-market-cap/"
+            },
+            {
+              "title": "Benzinga: Anthropic Overtakes Meta, Broadcom Before Nasdaq 100 Entry",
+              "url": "https://www.benzinga.com/markets/equities/26/12/64322265/anthropic-overtakes-meta-tsmc-broadcom-nasdaq-100-inclusion"
+            },
+            {
+              "title": "Motley Fool: Why Anthropic Stock Is Up Again",
+              "url": "https://www.fool.com/investing/2026/12/18/why-anthropic-stock-is-up-again/"
+            }
+          ]
+        }
+      ],
+      "mood": "美股連三漲、指數調整日成交放大；台股由台積電撐盤，但記憶體與中小型股走弱。",
+      "outlook": "美股在週五完成史上規模最大的選擇權到期與指數調整，標普 500 本週累計上漲 3.33%，Anthropic 則在納入那斯達克 100 前大漲。台股週五盤中震盪逾千點，最終靠台積電收紅，外資買超逾 200 億元，但記憶體族群受美光財報後的跌勢拖累。日本央行升息至 1.5% 且未釋出更鷹派訊號，市場反應平穩。以上僅整理市場資訊與各方觀點，不構成投資建議。"
+    },
+    {
+      "id": "ai",
+      "name": "AI 科技發展",
+      "items": [
+        {
+          "title": "Anthropic 公開數百項由 Claude 產生的生物學假說，提供最高 1 億美元補助供科學家驗證",
+          "category": "研究與安全",
+          "summary": "Anthropic 推出「Claude Conjectures」，表示與 Claude 合作產生數萬項分子生物學的候選發現，先公開其中數百項，並提供最高 1 億美元補助讓科學家驗證。每項入選計畫可獲 12 萬美元現金（含最多 2 萬美元間接成本），另加 10 萬美元 Claude 使用額度；補助對象限學術與非營利研究者，審查從 2027 年 1 月第一週開始，受補助者須在六個月內公開結果，包括負面結果。Anthropic 強調這些條目並非已確立的發現，其自家實驗室測試後有四項出現初步證據。事件發生在 12/17，本報此前未報導，故補入。（註：Anthropic 是開發本系統的公司。）",
+          "why": "AI 產生科學假說、再由人類實驗驗證，是 AI 加速科研的新模式，但假說品質仍須經實驗檢驗。",
+          "glossary": [
+            {
+              "term": "假說",
+              "def": "尚待實驗或觀察驗證的科學推測。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Anthropic: Introducing Claude Conjectures",
+              "url": "https://www.anthropic.com/conjectures"
+            },
+            {
+              "title": "SiliconANGLE: Anthropic launches Claude Conjectures biology catalog with up to $100M in grants",
+              "url": "https://siliconangle.com/2026/12/17/anthropic-launches-claude-conjectures-biology-catalog-with-up-to-100m-in-grants/"
+            },
+            {
+              "title": "R&D World: Claude Conjectures: Anthropic offers $100M biology grants",
+              "url": "https://www.rdworldonline.com/anthropic-claude-conjectures-100-million-biology-grants/"
+            }
+          ]
+        },
+        {
+          "title": "Google 正式推出 Gemini Helium，主打高流量代理與程式工作，同步上架 GitHub Copilot",
+          "category": "模型與產品",
+          "summary": "Google 12/18 正式推出 Gemini Helium，定位為高流量代理與程式開發工作的模型，接替 Gemini 4 Hydrogen，價格維持每百萬 token 輸入 1.5 美元、輸出 7.5 美元，可在 Google AI Studio 與 Gemini API 使用。GitHub 同日宣布 Gemini Helium 在 GitHub Copilot 正式上線，提供給多種付費方案。效能數據多為 Google 自行公布。",
+          "why": "模型降本提速，讓企業更容易大量部署 AI 代理，也加劇各家在開發者工具市場的競爭。",
+          "glossary": [
+            {
+              "term": "AI 代理",
+              "def": "能自行規劃並執行多步驟任務的 AI 系統，例如自動撰寫與修改程式。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Google DeepMind: Gemini Helium Model Card",
+              "url": "https://deepmind.google/models/model-cards/gemini-helium/"
+            },
+            {
+              "title": "GitHub Changelog: Gemini Helium in GitHub Copilot",
+              "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/"
+            },
+            {
+              "title": "Unite.AI: Google Releases Gemini Helium for High-Volume AI Workloads",
+              "url": "https://www.unite.ai/google-releases-gemini-helium-for-high-volume-ai-workloads/"
+            }
+          ]
+        },
+        {
+          "title": "OpenAI 自家研究：研究人員對 Codex 代理所做關鍵決策，只有 51% 能正確回想",
+          "category": "研究與安全",
+          "summary": "OpenAI 發布內部研究，讓 94 名研究人員回答 540 道選擇題，測試他們是否掌握自己使用的 Codex 代理在近期工作中做了什麼。在研究人員認為最重要的決策上，答對率為 51%，隨機猜測基準為 33%。研究也發現 Codex 在 11 月做出的設計決策是 4 月的 16 倍，同期流量增加 8 倍；Codex 只揭露約六成決策，研究人員提出異議的比例約 6%。OpenAI 也指出許多實驗風險不高、重要結果會另經審查，且測驗是事後進行。",
+          "why": "AI 代理承擔越來越多工作，人類是否真的掌握它們的決策，是 AI 監督與安全的核心問題。",
+          "glossary": [
+            {
+              "term": "人類監督",
+              "def": "由人類檢查並可修正 AI 系統行為，以降低錯誤或失控風險。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Unite.AI: OpenAI Finds Researchers Struggle to Track Codex Research Decisions",
+              "url": "https://www.unite.ai/openai-finds-researchers-struggle-to-track-codex-research-decisions/"
+            },
+            {
+              "title": "Interesting Engineering: OpenAI study exposes how autonomous agents slip past human oversight",
+              "url": "https://interestingengineering.com/ai-robotics/openai-agents-change-research-experiments-autonomously"
+            },
+            {
+              "title": "Let's Data Science: OpenAI measures how well researchers oversee Codex research decisions",
+              "url": "https://letsdatascience.com/news/openai-measures-how-well-researchers-oversee-codex-research-aa23583f"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "observation": "昨日亞洲焦點在日本：日本央行升息至 1.5%，內閣同日通過新版安保三文件，五年防衛支出大幅增加，並把中國列為最大戰略挑戰。中東方面，伊朗對荷莫茲海峽油輪的攻擊創單日新高，聯合國駐黎巴嫩部隊也確定在 2027 年撤出，區域安全仍高度不確定。\n\n市場方面，美股在大規模選擇權到期與指數調整中連三漲，Anthropic 納入那斯達克 100 前大漲；台股則靠台積電撐盤，記憶體股受美光拖累。AI 領域則有科研假說、程式代理與代理監督研究等新進展。\n\n今日可關注：週末無台美股交易；下週一（12/21）Anthropic 正式納入那斯達克 100，荷莫茲海峽航運與油價動向也值得留意。",
+  "sources": [
+    {
+      "title": "Bloomberg: BOJ Live News: Japan Raises Rates, Most Hikes Since 1989",
+      "url": "https://www.bloomberg.com/news/live-blog/2026-12-18/bank-of-japan-monetary-policy-decision"
+    },
+    {
+      "title": "Yahoo Finance (Reuters): Bank of Japan Governor Ueda's comments at news conference",
+      "url": "https://finance.yahoo.com/economy/policy/articles/bank-japan-governor-uedas-comments-065804744.html"
+    },
+    {
+      "title": "AOL (Reuters): Investors react to BOJ's decision to raise rates",
+      "url": "https://www.aol.com/articles/investors-react-bojs-decision-raise-031000000.html"
+    },
+    {
+      "title": "ABC News (AP): Japan adopts security strategy calling for record spending and more military buildup",
+      "url": "https://abcnews.com/International/wireStory/japan-adopts-security-strategy-calling-record-spending-military-139035195"
+    },
+    {
+      "title": "Courthouse News: Japan overhauls defense strategy citing 'strong sense of crisis'",
+      "url": "https://www.courthousenews.com/japan-overhauls-defense-strategy-citing-strong-sense-of-crisis/"
+    },
+    {
+      "title": "Washington Times: Japan adopts security strategy calling for record spending",
+      "url": "https://www.washingtontimes.com/news/2026/dec/18/japan-adopting-security-strategy-calling-record-spending-military/"
+    },
+    {
+      "title": "US News (Reuters): UN Security Council Backs Phased UNIFIL Exit From Lebanon",
+      "url": "https://www.usnews.com/news/world/articles/2026-12-18/un-security-council-backs-phased-unifil-exit-from-lebanon"
+    },
+    {
+      "title": "Al-Monitor: UNSC approves France's resolution for gradual UNIFIL withdrawal from Lebanon",
+      "url": "https://www.al-monitor.com/originals/2026/12/unsc-approves-frances-resolution-gradual-unifil-withdrawal-lebanon-what-know"
+    },
+    {
+      "title": "RTÉ: UN Security Council backs phased UNIFIL exit from Lebanon",
+      "url": "https://www.rte.ie/news/world/2026/1218/1603450-unifil-lebanon/"
+    },
+    {
+      "title": "Stars and Stripes: Surge in ship attacks near Hormuz tests US efforts to keep waterway open",
+      "url": "https://www.stripes.com/branches/navy/2026-12-18/iran-attacks-strait-hormuz-us-23796292.html"
+    },
+    {
+      "title": "The New Arab: 8 oil tankers hit in Hormuz",
+      "url": "https://www.newarab.com/news/8-oil-tankers-hit-hormuz-fighting-centres-yemens-taiz"
+    },
+    {
+      "title": "Ynet: Iran strikes 8 oil tankers in 24 hours in biggest single-day assault on shipping since war",
+      "url": "https://www.ynetnews.com/article/bytct911b7g"
+    },
+    {
+      "title": "KFGO (Reuters): French government passes budget after surviving all no-confidence votes",
+      "url": "https://kfgo.com/2026/12/18/french-government-passes-budget-after-surviving-all-no-confidence-votes/"
+    },
+    {
+      "title": "Internazionale (Reuters): France passes 2027 budget, Macron's last, ahead of presidential vote",
+      "url": "https://internazionale.it/ultime-notizie-reuters/2026/12/18/french-government-passes-budget-after-surviving-all-no-confidence-votes"
+    },
+    {
+      "title": "Yahoo News UK: French government passes budget after surviving all no-confidence votes",
+      "url": "https://uk.news.yahoo.com/french-government-passes-budget-surviving-202311781.html"
+    },
+    {
+      "title": "US News (Reuters): Brawl Erupts in Kosovo Parliament After Lawmaker Slaps Colleague",
+      "url": "https://www.usnews.com/news/world/articles/2026-12-17/brawl-erupts-in-kosovo-parliament-after-lawmaker-slaps-colleague"
+    },
+    {
+      "title": "Arab News: Brawl erupts in Kosovo parliament after lawmaker slaps colleague",
+      "url": "https://www.arabnews.com/world/brawl-erupts-in-kosovo-parliament-after-lawmaker-slaps-colleague-3016857"
+    },
+    {
+      "title": "Yahoo News Singapore: Kosovo parliament scuffle triggers protests in the capital",
+      "url": "https://sg.news.yahoo.com/kosovo-parliament-scuffle-triggers-protests-075434245.html"
+    },
+    {
+      "title": "ETtoday：台股收漲170點、成交量破兆 台積電漲35元至2125",
+      "url": "https://finance.ettoday.net/news/3291047"
+    },
+    {
+      "title": "經濟日報：美股四巫日 VS. 富時指數調整生效 台股收盤上漲170點爆量突破兆元",
+      "url": "https://money.udn.com/money/story/5607/9948429"
+    },
+    {
+      "title": "Yahoo 新聞：三大法人買超台股205.01億元",
+      "url": "https://tw.news.yahoo.com/%E4%B8%89%E5%A4%A7%E6%B3%95%E4%BA%BA%E8%B2%B7%E8%B6%85%E5%8F%B0%E8%82%A1205-01%E5%84%84%E5%85%83-071008898.html"
+    },
+    {
+      "title": "口袋學堂：【12/18 台股收盤】漲逾千點後回吐 85%，記憶體與 PCB 材料重挫",
+      "url": "https://www.pocket.tw/school/articles/article-mxsnqvlx/"
+    },
+    {
+      "title": "Seattle Times (AP): How major US stock indexes fared Friday 12/18/2026",
+      "url": "https://www.seattletimes.com/business/how-major-us-stock-indexes-fared-friday-12-18-2026/"
+    },
+    {
+      "title": "Yahoo Finance: Stock market today: Dow, S&P 500, Nasdaq extend gains for third day",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html"
+    },
+    {
+      "title": "TheStreet Pro: Stock Market Today: December 18, 2026",
+      "url": "https://pro.thestreet.com/stock-market-today/2026-12-18"
+    },
+    {
+      "title": "StockAnalysis: Anthropic closes above $2T market cap for first time after 12.8% jump",
+      "url": "https://stockanalysis.com/news/anthropic-closes-above-2-trillion-market-cap/"
+    },
+    {
+      "title": "Benzinga: Anthropic Overtakes Meta, Broadcom Before Nasdaq 100 Entry",
+      "url": "https://www.benzinga.com/markets/equities/26/12/64322265/anthropic-overtakes-meta-tsmc-broadcom-nasdaq-100-inclusion"
+    },
+    {
+      "title": "Motley Fool: Why Anthropic Stock Is Up Again",
+      "url": "https://www.fool.com/investing/2026/12/18/why-anthropic-stock-is-up-again/"
+    },
+    {
+      "title": "Anthropic: Introducing Claude Conjectures",
+      "url": "https://www.anthropic.com/conjectures"
+    },
+    {
+      "title": "SiliconANGLE: Anthropic launches Claude Conjectures biology catalog with up to $100M in grants",
+      "url": "https://siliconangle.com/2026/12/17/anthropic-launches-claude-conjectures-biology-catalog-with-up-to-100m-in-grants/"
+    },
+    {
+      "title": "R&D World: Claude Conjectures: Anthropic offers $100M biology grants",
+      "url": "https://www.rdworldonline.com/anthropic-claude-conjectures-100-million-biology-grants/"
+    },
+    {
+      "title": "Google DeepMind: Gemini Helium Model Card",
+      "url": "https://deepmind.google/models/model-cards/gemini-helium/"
+    },
+    {
+      "title": "GitHub Changelog: Gemini Helium in GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/"
+    },
+    {
+      "title": "Unite.AI: Google Releases Gemini Helium for High-Volume AI Workloads",
+      "url": "https://www.unite.ai/google-releases-gemini-helium-for-high-volume-ai-workloads/"
+    },
+    {
+      "title": "Unite.AI: OpenAI Finds Researchers Struggle to Track Codex Research Decisions",
+      "url": "https://www.unite.ai/openai-finds-researchers-struggle-to-track-codex-research-decisions/"
+    },
+    {
+      "title": "Interesting Engineering: OpenAI study exposes how autonomous agents slip past human oversight",
+      "url": "https://interestingengineering.com/ai-robotics/openai-agents-change-research-experiments-autonomously"
+    },
+    {
+      "title": "Let's Data Science: OpenAI measures how well researchers oversee Codex research decisions",
+      "url": "https://letsdatascience.com/news/openai-measures-how-well-researchers-oversee-codex-research-aa23583f"
+    }
+  ]
+}
