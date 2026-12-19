@@ -22,6 +22,78 @@
  },
  "days": [
   {
+   "date": "2026-12-20",
+   "title": "🌏 每日早報｜2026/12/20",
+   "items": [
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "美國國會參眾兩院推翻川普否決，《艾普斯坦檔案透明法》第二版成為法律",
+     "anchor": "world-1"
+    },
+    {
+     "section": "world",
+     "category": "台灣與亞太",
+     "title": "川普與李在明海湖莊園會談，威脅南韓不多付費、不縮減順差就撤出駐韓美軍",
+     "anchor": "world-2"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "羅馬尼亞外海三艘商船遭無人機攻擊，羅國總統稱無人機自克里米亞起飛",
+     "anchor": "world-3"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "以色列特拉維夫反艾森柯特政府示威再度失控，尼坦雅胡號召推翻新政府",
+     "anchor": "world-4"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "突尼西亞數千人上街抗議經濟惡化與打壓異議，總統賽義德壓力升高",
+     "anchor": "world-5"
+    },
+    {
+     "section": "markets",
+     "category": "美股",
+     "title": "本週看點（美股）：聖誕假期縮短週，週三 PCE 物價與第三季 GDP 是焦點",
+     "anchor": "markets-1"
+    },
+    {
+     "section": "markets",
+     "category": "台股",
+     "title": "本週看點（台股）：投顧看指數區間震盪，聖誕節後作帳行情受關注",
+     "anchor": "markets-2"
+    },
+    {
+     "section": "markets",
+     "category": "產業與個股",
+     "title": "本週看點（個股）：Anthropic 週一正式納入那斯達克 100 指數",
+     "anchor": "markets-3"
+    },
+    {
+     "section": "ai",
+     "category": "研究與安全",
+     "title": "Google DeepMind 可解釋性團隊負責人南達辭職，警告 AI 安全進度落後",
+     "anchor": "ai-1"
+    },
+    {
+     "section": "ai",
+     "category": "政策與監管",
+     "title": "《紐約時報》報導美國聯邦航空總署考慮讓 AI 接手部分航管工作，FAA 否認要取代航管員",
+     "anchor": "ai-2"
+    },
+    {
+     "section": "ai",
+     "category": "模型與產品",
+     "title": "Perplexity 推出可隨時切換模型的程式代理「Perplexity for Engineering」",
+     "anchor": "ai-3"
+    }
+   ]
+  },
+  {
    "date": "2026-12-19",
    "title": "🌏 每日早報｜2026/12/19",
    "items": [

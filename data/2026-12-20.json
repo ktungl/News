@@ -1,0 +1,440 @@
+{
+  "date": "2026-12-20",
+  "title": "🌏 每日早報｜2026/12/20",
+  "generated_at": "2026-12-20T07:30:00+08:00",
+  "sections": [
+    {
+      "id": "world",
+      "name": "國際新聞",
+      "items": [
+        {
+          "title": "美國國會參眾兩院推翻川普否決，《艾普斯坦檔案透明法》第二版成為法律",
+          "category": "國際政治與地緣",
+          "summary": "美國眾議院 12/17 以 415 比 5、參議院隨後以 98 比 1，推翻川普對《艾普斯坦檔案透明法》第二版的否決，法案在沒有總統簽署的情況下生效。川普是在前一天深夜、法案原定自動生效前否決。新法讓國會議員、州與地方檢察官及受害者可起訴司法部，要求公開更多艾普斯坦相關檔案。司法部長布蘭奇表示，司法部準備在法院挑戰；受害者與奧克拉荷馬州檢察長已依新法提告。事件發生在 12/17，本報此前未報導，故補入。",
+          "why": "國會兩黨以壓倒性票數推翻總統否決，顯示川普與國會在此議題上的落差，後續法律攻防仍會持續。",
+          "glossary": [
+            {
+              "term": "推翻否決",
+              "def": "美國總統否決法案後，國會參眾兩院各以三分之二多數再次通過，法案即可生效。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "NBC News: Congress overrides Trump's veto of the Epstein files enforcement bill",
+              "url": "https://www.nbcnews.com/politics/congress/house-votes-override-trumps-veto-epstein-files-enforcement-bill-rcna615136"
+            },
+            {
+              "title": "CBS News: House and Senate override Trump's veto of bill to release more Epstein files",
+              "url": "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/"
+            },
+            {
+              "title": "Yahoo News: Congress overrode Trump's Epstein bill veto. Here's why the legal fight is not over.",
+              "url": "https://www.yahoo.com/news/politics/article/congress-overrode-trumps-epstein-bill-veto-heres-why-the-legal-fight-is-not-over-191410904.html"
+            }
+          ]
+        },
+        {
+          "title": "川普與李在明海湖莊園會談，威脅南韓不多付費、不縮減順差就撤出駐韓美軍",
+          "category": "台灣與亞太",
+          "summary": "南韓總統李在明 12/18 與川普在佛州海湖莊園會談。川普會前施壓，表示除非南韓為駐軍支付更多費用並消除對美貿易順差，否則將撤出駐韓美軍，並稱美國有 4 萬 5 千名士兵駐韓卻「什麼都沒得到」。（註：其他報導指實際駐韓美軍約 2 萬 8,500 人，與川普所說不同。）李在明表示南韓持續增加國防預算，長期目標是達到 GDP 的 3.5%，並會履行盟友角色；會後他在 X 上表示雙方將共同落實已達成的協議。報導未顯示有具體撤軍決定。事件發生在 12/18，本報此前未報導，故補入。",
+          "why": "川普把駐軍與貿易議題綁在一起，對盟友的施壓比以往更明確，美韓同盟的後續協商值得關注。",
+          "glossary": [
+            {
+              "term": "駐韓美軍",
+              "def": "依美韓同盟長期駐紮南韓的美軍部隊，是嚇阻北韓的重要力量。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "CNBC: Trump presses South Korea on trade gap, troop costs at summit",
+              "url": "https://www.cnbc.com/2026/12/19/trump-presses-south-korea-on-trade-gap-troop-costs-at-summit.html"
+            },
+            {
+              "title": "Korea JoongAng Daily: Trump signals possible U.S. troop withdrawal from South Korea over trade deficit",
+              "url": "https://www.koreajoongangdaily.com/korea/trump-floats-us-troop-withdrawal-as-he-presses-lee-on-defense-costs-trade-deficit/13031258"
+            },
+            {
+              "title": "US News (Reuters): Trump Presses South Korea on Trade Gap, Troop Costs at Summit",
+              "url": "https://www.usnews.com/news/top-news/articles/2026-12-18/trump-threatens-to-pull-troops-from-south-korea-unless-seoul-pays-more"
+            }
+          ]
+        },
+        {
+          "title": "羅馬尼亞外海三艘商船遭無人機攻擊，羅國總統稱無人機自克里米亞起飛",
+          "category": "國際政治與地緣",
+          "summary": "三艘商船 12/18 在羅馬尼亞蘇利納運河附近遭無人機擊中，巴拿馬籍油輪 Oris Sofi 起火、土耳其籍船長失蹤，賽普勒斯籍貨櫃船 Queen B II 的 13 名船員則平安。三艘船都從土耳其港口出發，前往多瑙河港口，其中兩艘目的地在烏克蘭、一艘在羅馬尼亞。羅馬尼亞總統丹表示，無人機是從俄國占領的克里米亞起飛，航跡就是證據；俄國否認涉入。報導指出，自 10 月以來已有至少 18 艘船在羅馬尼亞與保加利亞外海遭攻擊，羅國也派出戰機監控侵入領空的無人機。事件發生在 12/18，本報此前未報導，故補入。",
+          "why": "攻擊發生在北約成員國外海，且自 10 月以來已累積多起，黑海航運與區域安全風險持續升高。",
+          "glossary": [
+            {
+              "term": "北約",
+              "def": "北大西洋公約組織，成員國之間有集體防衛義務，羅馬尼亞與保加利亞皆為成員。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "ABC News (Australia): Romania blames Russia for drone strikes on ships in the Black Sea",
+              "url": "https://www.abc.net.au/news/2026-12-20/romania-blames-russia-for-black-sea-drone-strikes-on-ships/107520838"
+            },
+            {
+              "title": "Marine Insight: 3 Merchant Ships Hit By Drones In Black Sea Near Romania",
+              "url": "https://www.marineinsight.com/black-sea-drones-three-ships-romania-sulina/"
+            },
+            {
+              "title": "Arab News: Three Black Sea ships struck by drones, Romania says",
+              "url": "https://www.arabnews.com/world/three-black-sea-ships-struck-by-drones-romania-says-3017012"
+            }
+          ]
+        },
+        {
+          "title": "以色列特拉維夫反艾森柯特政府示威再度失控，尼坦雅胡號召推翻新政府",
+          "category": "國際政治與地緣",
+          "summary": "以色列特拉維夫 12/19 有數千人示威反對總理艾森柯特的新政府，示威者向警方投擲石塊、施放煙火並在主要公路上縱火，警方動用水砲驅散。前總理尼坦雅胡透過視訊呼籲支持者持續示威，直到推翻艾森柯特政府，稱其為「謊言、欺騙與背信的政府」。國家安全部長戈蘭譴責暴力。這是繼上週六之後，再一次轉為暴力的示威。（註：警方受傷人數各家說法不一，從 6 人到超過 10 人都有。）",
+          "why": "以色列政權交接後朝野對立持續升溫，街頭衝突可能影響新政府的施政與社會穩定。",
+          "glossary": [
+            {
+              "term": "水砲",
+              "def": "以高壓水柱驅散群眾的鎮暴裝備。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Irish Times: Netanyahu calls for toppling of Eisenkot's government as Tel Aviv protests again turn violent",
+              "url": "https://www.irishtimes.com/world/middle-east/2026/12/19/netanyahu-calls-for-toppling-of-eisenkots-government-as-tel-aviv-protests-again-turn-violent/"
+            },
+            {
+              "title": "Times of Israel: liveblog December 19, 2026",
+              "url": "https://www.timesofisrael.com/liveblog-december-19-2026/"
+            },
+            {
+              "title": "LBC: Protesters clash with riot police in Tel Aviv as thousands demonstrate against Israel's new government",
+              "url": "https://www.lbc.co.uk/article/israel-protest-netanyahu-eisenkot-5HjdphQ_2/"
+            }
+          ]
+        },
+        {
+          "title": "突尼西亞數千人上街抗議經濟惡化與打壓異議，總統賽義德壓力升高",
+          "category": "國際政治與地緣",
+          "summary": "突尼西亞首都突尼斯 12/17 有數千人遊行，抗議經濟惡化與政府打壓批評者，由勢力龐大的工會 UGTT 等公民團體帶領，記者、醫師、律師與不同立場的政黨也參與。此前數日，多個城市已有民眾就就業與生活成本抗議。示威者高喊「人民要政權倒台」，並要求釋放政治犯。財政部長警告，若無新的稅收，政府 2027 年可能無力支付退休金。賽義德否認集權，稱法律適用所有人；人權團體則指他自 2021 年起以命令治國，並撤換數十名法官。事件發生在 12/17，本報此前未報導，故補入。",
+          "why": "經濟困境與政治打壓同時發生，突尼西亞反對賽義德的聲浪正在擴大。",
+          "glossary": [
+            {
+              "term": "UGTT",
+              "def": "突尼西亞總工會，是具有重要政治影響力的全國性工會。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "US News (Reuters): Thousands Protest in Tunisia as Pressure Builds on Saied",
+              "url": "https://www.usnews.com/news/world/articles/2026-12-17/thousands-protest-in-tunisia-as-pressure-builds-on-saied"
+            },
+            {
+              "title": "Al-Monitor: Thousands protest in Tunisia as pressure builds on Saied",
+              "url": "https://www.al-monitor.com/originals/2026/12/thousands-protest-tunisia-pressure-builds-saied"
+            },
+            {
+              "title": "Asharq Al-Awsat: Thousands Protest in Tunisia Against Worsening Economic Conditions",
+              "url": "https://english.aawsat.com/arab-world/5354042-thousands-protest-tunisia-against-worsening-economic-conditions"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "股市觀察（美股・台股）",
+      "items": [
+        {
+          "title": "本週看點（美股）：聖誕假期縮短週，週三 PCE 物價與第三季 GDP 是焦點",
+          "category": "美股",
+          "summary": "今天週日，台美股休市，以下為本週看點。本週美股因聖誕節縮短交易：12/21（週一）沒有經濟數據；12/22 公布經濟諮商會消費者信心指數；12/23 集中公布第三季 GDP 第三次估值、耐久財訂單、11 月個人所得與支出、PCE 物價指數與新屋銷售；12/24 公布每週初領失業金人數，美股於美東時間下午 1 點提前收盤；12/25 聖誕節休市。市場預估 11 月整體 PCE 持平、核心 PCE 上升 0.2%。",
+          "why": "PCE 是聯準會最重視的通膨指標，假期前成交清淡，數據若偏離預期，市場反應可能被放大。",
+          "glossary": [
+            {
+              "term": "PCE 物價指數",
+              "def": "個人消費支出物價指數，聯準會用來衡量通膨的主要指標。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Schaeffer's: The Week Ahead: Inflation, GDP Data Close Out Christmas Week",
+              "url": "https://www.schaeffersresearch.com/content/news/2026/12/17/the-week-ahead-inflation-gdp-data-close-out-christmas-week"
+            },
+            {
+              "title": "Trading Economics: Week Ahead - Dec 21st",
+              "url": "https://tradingeconomics.com/articles/12182026183700.htm"
+            },
+            {
+              "title": "Global-View: Christmas Week PCE Leads a Short Holiday Week",
+              "url": "https://global-view.com/gv-radar-christmas-week-pce/"
+            }
+          ]
+        },
+        {
+          "title": "本週看點（台股）：投顧看指數區間震盪，聖誕節後作帳行情受關注",
+          "category": "台股",
+          "summary": "上週五台股收 38,437.38 點。工商時報報導，內資主導盤勢，台股本週有機會挑戰 4 萬點；永豐投顧指出，以目前股價與尚未修正的 EPS 估計，台股本益比已降到 14 倍以下，預期指數區間在 37,000 至 40,000 點。也有分析師認為，盤勢可以聖誕節為分水嶺，節後作帳買盤可能加溫。12/24、12/25 歐美市場休市，流動性也受考驗。",
+          "why": "年底作帳與外資動向是台股年底前的主要變數，歐美休市期間的流動性也受到關注。",
+          "glossary": [
+            {
+              "term": "作帳行情",
+              "def": "年底或季底時，基金與法人為美化帳面績效而拉抬持股所形成的行情。"
+            },
+            {
+              "term": "本益比",
+              "def": "股價除以每股盈餘，用來衡量股價相對獲利的高低。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "工商時報：內資當家 台股下周戰40K",
+              "url": "https://www.ctee.com.tw/news/20261219700054-439901"
+            },
+            {
+              "title": "TVBS：台股下週有望戰4萬點 分析師點名「14檔」值得追蹤",
+              "url": "https://news.tvbs.com.tw/money/4067598"
+            }
+          ]
+        },
+        {
+          "title": "本週看點（個股）：Anthropic 週一正式納入那斯達克 100 指數",
+          "category": "產業與個股",
+          "summary": "Anthropic 將在 12/21（週一）開盤前正式納入那斯達克 100 指數。上週五追蹤指數的基金在收盤集合競價時進場，Anthropic 收漲約 12.8%，報導指收盤價 155.07 美元；摩根大通估計被動買盤可能超過 180 億美元。分析也指出，被動買盤不代表基本面改變，未來的股票解禁可能增加賣壓。（註：Anthropic 是開發本系統的公司。）",
+          "why": "納入指數後，被動買盤告一段落，股價將回到由基本面與市場情緒決定。",
+          "glossary": [
+            {
+              "term": "那斯達克 100 指數",
+              "def": "由那斯達克上市的 100 家最大非金融公司組成的指數，QQQ 等 ETF 追蹤此指數。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "StockAnalysis: Anthropic closes above $2T market cap for first time after 12.8% jump",
+              "url": "https://stockanalysis.com/news/anthropic-closes-above-2-trillion-market-cap/"
+            },
+            {
+              "title": "Motley Fool: Why Anthropic Stock Is Up Again",
+              "url": "https://www.fool.com/investing/2026/12/18/why-anthropic-stock-is-up-again/"
+            }
+          ]
+        }
+      ],
+      "mood": "週日休市；本週為聖誕縮短週，市場焦點在週三 PCE 與台股年底作帳。",
+      "outlook": "本週美股因聖誕節縮短交易，12/24 提前收盤、12/25 休市，週三公布的 PCE 物價指數與第三季 GDP 是最重要的數據，若通膨高於預期，假期前清淡的成交可能放大市場反應。台股方面，投顧看法偏向區間震盪，聖誕節後的年底作帳買盤被視為支撐因素，但外資動向仍是變數。Anthropic 週一正式納入那斯達克 100，被動買盤已在上週五完成。以上僅整理市場資訊與各方觀點，不構成投資建議。"
+    },
+    {
+      "id": "ai",
+      "name": "AI 科技發展",
+      "items": [
+        {
+          "title": "Google DeepMind 可解釋性團隊負責人南達辭職，警告 AI 安全進度落後",
+          "category": "研究與安全",
+          "summary": "Google DeepMind 機制可解釋性團隊負責人尼爾・南達宣布辭職，他在 X 上發文表示，這個領域目前無法及時解決 AI 安全與可解釋性問題，呼籲世界放慢 AI 開發、加快安全研究。他估計，透過讀取模型思考過程（思維鏈）來確保安全的做法，可能只剩 3 到 12 個月的有效期。他也表示曾試圖引導 Google 的研究轉向對齊與安全。報導指出，他是本月第二位因 AI 安全疑慮離職的 Google 工程師。（註：各家報導的辭職日期為 12/18 或 12/19。）",
+          "why": "頂尖安全研究者公開示警，反映 AI 能力發展速度與安全研究之間的落差，正受到業界內部關注。",
+          "glossary": [
+            {
+              "term": "機制可解釋性",
+              "def": "研究 AI 模型內部如何運算、做出決策的領域，目標是理解並檢查模型行為。"
+            },
+            {
+              "term": "思維鏈",
+              "def": "模型在給出答案前寫出的推理步驟，可用來監控模型的意圖。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "The Decoder: Google Deepmind safety researcher steps down, warns we could lose control of AI",
+              "url": "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/"
+            },
+            {
+              "title": "Deccan Herald: Neel Nanda resigns from Google over pace",
+              "url": "https://www.deccanherald.com/technology/artificial-intelligence/indian-origin-researcher-resigns-from-google-warns-ai-safety-falling-behind-rapid-development-4260433"
+            },
+            {
+              "title": "ANI: Google DeepMind researcher Neel Nanda resigns amid AI safety concerns",
+              "url": "https://www.aninews.in/news/business/8220were-not-ready8221-google-deepmind-researcher-neel-nanda-resigns-amid-ai-safety-concerns20261219110854/"
+            }
+          ]
+        },
+        {
+          "title": "《紐約時報》報導美國聯邦航空總署考慮讓 AI 接手部分航管工作，FAA 否認要取代航管員",
+          "category": "政策與監管",
+          "summary": "據《紐約時報》報導，美國聯邦航空總署（FAA）航管副主管告訴員工，FAA 希望由 AI 指揮高空飛行的航機，人類航管員只在緊急狀況介入（「例外管理」），計畫仍在早期階段、沒有時間表。FAA 回應稱，任何指其要取代航管員的說法「完全錯誤」，但也表示「維持現狀不是選項」。報導指出，先前的 AI 計畫曾導致兩名高層官員離職並引發吹哨者投訴；FAA 目前正擴大提供航路建議的 SMART 系統，並向國會爭取逾 500 億美元的現代化經費。",
+          "why": "航管攸關飛航安全，若 AI 承擔更多決策，責任歸屬與安全驗證將成為監管重點。",
+          "glossary": [
+            {
+              "term": "例外管理",
+              "def": "系統自動運作，只有在出現異常或緊急狀況時才由人類介入的管理方式。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "The Hill: The FAA seeks to modernize air traffic control system with AI: Report",
+              "url": "https://thehill.com/policy/transportation/6292601-faa-ai-controllers-report/"
+            },
+            {
+              "title": "Simple Flying: FAA Quietly Pushes For More AI In Air Traffic Control",
+              "url": "https://simpleflying.com/faa-pushes-more-ai-air-traffic-control-whistleblower-crash-risk/"
+            },
+            {
+              "title": "Yahoo News: FAA Is Reportedly Pushing for Bigger AI Role in Air Traffic Control",
+              "url": "https://www.yahoo.com/news/us/articles/faa-reportedly-pushing-bigger-ai-041746065.html"
+            }
+          ]
+        },
+        {
+          "title": "Perplexity 推出可隨時切換模型的程式代理「Perplexity for Engineering」",
+          "category": "模型與產品",
+          "summary": "Perplexity 推出程式開發代理「Perplexity for Engineering」，核心功能「Code Mode」讓工程師在任務中途切換不同廠商的前沿模型，或同時搭配兩個模型分工撰寫與審查程式，對話紀錄與專案脈絡獨立於單一模型保存。產品已在 Mac app 與 macOS、Linux 的命令列工具上線，開放給付費方案用戶，並可匯入既有的 SSH 設定與 MCP 伺服器。Perplexity 稱其在 Artificial Analysis 程式代理指數拿下第一，但此為公司自述。報導指其競爭對手包括 Anthropic 的 Claude Code、OpenAI 的 Codex、Cursor 與 Google 的 Antigravity。事件發生在 12/17，本報此前未報導，故補入。（註：Anthropic 是開發本系統的公司。）",
+          "why": "程式代理市場競爭白熱化，「不綁定單一模型」的設計讓開發者可依任務挑選模型，也讓模型商之間的競爭更直接。",
+          "glossary": [
+            {
+              "term": "MCP",
+              "def": "模型上下文協定（Model Context Protocol），讓 AI 代理連接外部工具與資料的標準。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "SiliconANGLE: Perplexity moves into vibe coding with its rival to Claude Code and Cursor",
+              "url": "https://siliconangle.com/2026/12/17/perplexity-moves-into-vibe-coding-with-its-rival-to-claude-code-and-cursor/"
+            },
+            {
+              "title": "The Decoder: Perplexity wades into the AI coding wars with model-agnostic agents",
+              "url": "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/"
+            },
+            {
+              "title": "The New Stack: Perplexity's new coding agent outscores Claude Code and Antigravity on a leading coding benchmark",
+              "url": "https://thenewstack.io/perplexity-engineering-coding-agent/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "observation": "上週後半段，多國國內政治出現緊張：美國國會兩黨以壓倒性票數推翻川普否決，以色列反新政府示威再度失控，突尼西亞民眾上街抗議經濟惡化與打壓。安全方面，羅馬尼亞外海商船遭無人機攻擊，川普也以撤出駐韓美軍向南韓施壓，盟友關係與區域安全的不確定性升高。\n\nAI 領域，Google DeepMind 安全研究負責人辭職示警，FAA 傳出考慮擴大 AI 在航管中的角色，AI 應用越來越深入關鍵領域，安全與監管的討論也同步升溫。\n\n今日可關注：週日台美股休市；本週為聖誕縮短週，週一 Anthropic 納入那斯達克 100，週三公布美國 PCE 物價指數與第三季 GDP。",
+  "sources": [
+    {
+      "title": "NBC News: Congress overrides Trump's veto of the Epstein files enforcement bill",
+      "url": "https://www.nbcnews.com/politics/congress/house-votes-override-trumps-veto-epstein-files-enforcement-bill-rcna615136"
+    },
+    {
+      "title": "CBS News: House and Senate override Trump's veto of bill to release more Epstein files",
+      "url": "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/"
+    },
+    {
+      "title": "Yahoo News: Congress overrode Trump's Epstein bill veto. Here's why the legal fight is not over.",
+      "url": "https://www.yahoo.com/news/politics/article/congress-overrode-trumps-epstein-bill-veto-heres-why-the-legal-fight-is-not-over-191410904.html"
+    },
+    {
+      "title": "CNBC: Trump presses South Korea on trade gap, troop costs at summit",
+      "url": "https://www.cnbc.com/2026/12/19/trump-presses-south-korea-on-trade-gap-troop-costs-at-summit.html"
+    },
+    {
+      "title": "Korea JoongAng Daily: Trump signals possible U.S. troop withdrawal from South Korea over trade deficit",
+      "url": "https://www.koreajoongangdaily.com/korea/trump-floats-us-troop-withdrawal-as-he-presses-lee-on-defense-costs-trade-deficit/13031258"
+    },
+    {
+      "title": "US News (Reuters): Trump Presses South Korea on Trade Gap, Troop Costs at Summit",
+      "url": "https://www.usnews.com/news/top-news/articles/2026-12-18/trump-threatens-to-pull-troops-from-south-korea-unless-seoul-pays-more"
+    },
+    {
+      "title": "ABC News (Australia): Romania blames Russia for drone strikes on ships in the Black Sea",
+      "url": "https://www.abc.net.au/news/2026-12-20/romania-blames-russia-for-black-sea-drone-strikes-on-ships/107520838"
+    },
+    {
+      "title": "Marine Insight: 3 Merchant Ships Hit By Drones In Black Sea Near Romania",
+      "url": "https://www.marineinsight.com/black-sea-drones-three-ships-romania-sulina/"
+    },
+    {
+      "title": "Arab News: Three Black Sea ships struck by drones, Romania says",
+      "url": "https://www.arabnews.com/world/three-black-sea-ships-struck-by-drones-romania-says-3017012"
+    },
+    {
+      "title": "Irish Times: Netanyahu calls for toppling of Eisenkot's government as Tel Aviv protests again turn violent",
+      "url": "https://www.irishtimes.com/world/middle-east/2026/12/19/netanyahu-calls-for-toppling-of-eisenkots-government-as-tel-aviv-protests-again-turn-violent/"
+    },
+    {
+      "title": "Times of Israel: liveblog December 19, 2026",
+      "url": "https://www.timesofisrael.com/liveblog-december-19-2026/"
+    },
+    {
+      "title": "LBC: Protesters clash with riot police in Tel Aviv as thousands demonstrate against Israel's new government",
+      "url": "https://www.lbc.co.uk/article/israel-protest-netanyahu-eisenkot-5HjdphQ_2/"
+    },
+    {
+      "title": "US News (Reuters): Thousands Protest in Tunisia as Pressure Builds on Saied",
+      "url": "https://www.usnews.com/news/world/articles/2026-12-17/thousands-protest-in-tunisia-as-pressure-builds-on-saied"
+    },
+    {
+      "title": "Al-Monitor: Thousands protest in Tunisia as pressure builds on Saied",
+      "url": "https://www.al-monitor.com/originals/2026/12/thousands-protest-tunisia-pressure-builds-saied"
+    },
+    {
+      "title": "Asharq Al-Awsat: Thousands Protest in Tunisia Against Worsening Economic Conditions",
+      "url": "https://english.aawsat.com/arab-world/5354042-thousands-protest-tunisia-against-worsening-economic-conditions"
+    },
+    {
+      "title": "Schaeffer's: The Week Ahead: Inflation, GDP Data Close Out Christmas Week",
+      "url": "https://www.schaeffersresearch.com/content/news/2026/12/17/the-week-ahead-inflation-gdp-data-close-out-christmas-week"
+    },
+    {
+      "title": "Trading Economics: Week Ahead - Dec 21st",
+      "url": "https://tradingeconomics.com/articles/12182026183700.htm"
+    },
+    {
+      "title": "Global-View: Christmas Week PCE Leads a Short Holiday Week",
+      "url": "https://global-view.com/gv-radar-christmas-week-pce/"
+    },
+    {
+      "title": "工商時報：內資當家 台股下周戰40K",
+      "url": "https://www.ctee.com.tw/news/20261219700054-439901"
+    },
+    {
+      "title": "TVBS：台股下週有望戰4萬點 分析師點名「14檔」值得追蹤",
+      "url": "https://news.tvbs.com.tw/money/4067598"
+    },
+    {
+      "title": "StockAnalysis: Anthropic closes above $2T market cap for first time after 12.8% jump",
+      "url": "https://stockanalysis.com/news/anthropic-closes-above-2-trillion-market-cap/"
+    },
+    {
+      "title": "Motley Fool: Why Anthropic Stock Is Up Again",
+      "url": "https://www.fool.com/investing/2026/12/18/why-anthropic-stock-is-up-again/"
+    },
+    {
+      "title": "The Decoder: Google Deepmind safety researcher steps down, warns we could lose control of AI",
+      "url": "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/"
+    },
+    {
+      "title": "Deccan Herald: Neel Nanda resigns from Google over pace",
+      "url": "https://www.deccanherald.com/technology/artificial-intelligence/indian-origin-researcher-resigns-from-google-warns-ai-safety-falling-behind-rapid-development-4260433"
+    },
+    {
+      "title": "ANI: Google DeepMind researcher Neel Nanda resigns amid AI safety concerns",
+      "url": "https://www.aninews.in/news/business/8220were-not-ready8221-google-deepmind-researcher-neel-nanda-resigns-amid-ai-safety-concerns20261219110854/"
+    },
+    {
+      "title": "The Hill: The FAA seeks to modernize air traffic control system with AI: Report",
+      "url": "https://thehill.com/policy/transportation/6292601-faa-ai-controllers-report/"
+    },
+    {
+      "title": "Simple Flying: FAA Quietly Pushes For More AI In Air Traffic Control",
+      "url": "https://simpleflying.com/faa-pushes-more-ai-air-traffic-control-whistleblower-crash-risk/"
+    },
+    {
+      "title": "Yahoo News: FAA Is Reportedly Pushing for Bigger AI Role in Air Traffic Control",
+      "url": "https://www.yahoo.com/news/us/articles/faa-reportedly-pushing-bigger-ai-041746065.html"
+    },
+    {
+      "title": "SiliconANGLE: Perplexity moves into vibe coding with its rival to Claude Code and Cursor",
+      "url": "https://siliconangle.com/2026/12/17/perplexity-moves-into-vibe-coding-with-its-rival-to-claude-code-and-cursor/"
+    },
+    {
+      "title": "The Decoder: Perplexity wades into the AI coding wars with model-agnostic agents",
+      "url": "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/"
+    },
+    {
+      "title": "The New Stack: Perplexity's new coding agent outscores Claude Code and Antigravity on a leading coding benchmark",
+      "url": "https://thenewstack.io/perplexity-engineering-coding-agent/"
+    }
+  ]
+}
