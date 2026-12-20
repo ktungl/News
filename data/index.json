@@ -22,6 +22,84 @@
  },
  "days": [
   {
+   "date": "2026-12-21",
+   "title": "🌏 每日早報｜2026/12/21",
+   "items": [
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "美國參議院未能推進國防授權法案，終結國會連續 65 年通過紀錄",
+     "anchor": "world-1"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "法國出動 7 萬警力因應全國生活成本抗議，市中心禁止示威、數百人被捕",
+     "anchor": "world-2"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "阿爾巴尼亞反政府抗議升級，示威者以汽油彈攻擊執政黨總部",
+     "anchor": "world-3"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "印巴邊境射殺事件引發外交衝突，兩國互相召見外交官",
+     "anchor": "world-4"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "《紐約時報》：美國情報研判俄國軍情局涉塞爾維亞炸藥工廠爆炸",
+     "anchor": "world-5"
+    },
+    {
+     "section": "world",
+     "category": "台灣與亞太",
+     "title": "台積電宣布斥資約 226 億美元在美國德州興建 2 奈米晶圓廠",
+     "anchor": "world-6"
+    },
+    {
+     "section": "markets",
+     "category": "台股",
+     "title": "今日看點（台股）：台指期夜盤上漲 842 點，觀察能否挑戰 4 萬點",
+     "anchor": "markets-1"
+    },
+    {
+     "section": "markets",
+     "category": "美股",
+     "title": "本週看點（美股）：聖誕縮短週，週三 PCE 與 GDP、週四提前收盤",
+     "anchor": "markets-2"
+    },
+    {
+     "section": "markets",
+     "category": "產業與個股",
+     "title": "今日看點（個股）：Anthropic 今日開盤前正式納入那斯達克 100",
+     "anchor": "markets-3"
+    },
+    {
+     "section": "ai",
+     "category": "研究與安全",
+     "title": "Anthropic 宣布下一代 Opus 將拒絕協助 LLM 預訓練研究，外界批評涉反競爭",
+     "anchor": "ai-1"
+    },
+    {
+     "section": "ai",
+     "category": "政策與監管",
+     "title": "美國 FTC 與司法部：AI「反向收購人才」交易可能須依併購法申報審查",
+     "anchor": "ai-2"
+    },
+    {
+     "section": "ai",
+     "category": "政策與監管",
+     "title": "美國消費者團體測試發現 AI 聊天玩具談性與教孩子找刀具，亞馬遜、沃爾瑪等下架",
+     "anchor": "ai-3"
+    }
+   ]
+  },
+  {
    "date": "2026-12-20",
    "title": "🌏 每日早報｜2026/12/20",
    "items": [
