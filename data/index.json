@@ -22,6 +22,96 @@
  },
  "days": [
   {
+   "date": "2026-12-22",
+   "title": "🌏 每日早報｜2026/12/22",
+   "items": [
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "以色列新總理艾森柯特今赴海湖莊園會川普，伊朗、加薩停火計畫為議程重點",
+     "anchor": "world-1"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "馬克宏訪黎巴嫩探視法軍，呼籲聯合國維和部隊撤出後組「新多國任務」",
+     "anchor": "world-2"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "孟加拉安全部隊與前總理哈希娜支持者衝突，死亡人數各方說法不一",
+     "anchor": "world-3"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "塞爾維亞前總理武切維奇等 9 人因涉貪被捕，前總統武契奇稱是政治迫害",
+     "anchor": "world-4"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "世衛秘書長赴剛果東部呼籲停火，武裝衝突阻礙伊波拉防疫",
+     "anchor": "world-5"
+    },
+    {
+     "section": "markets",
+     "category": "台股",
+     "title": "台股大漲 1,083 點收 39,520 點，台積電收 2,195 元，三大法人買超約 603 億",
+     "anchor": "markets-1"
+    },
+    {
+     "section": "markets",
+     "category": "美股",
+     "title": "美股連四漲，標普 500 收 7,349 點，那斯達克站上 25,000 點",
+     "anchor": "markets-2"
+    },
+    {
+     "section": "markets",
+     "category": "產業與個股",
+     "title": "Anthropic 納入那斯達克 100 首日下跌約 7%，結束連六漲",
+     "anchor": "markets-3"
+    },
+    {
+     "section": "markets",
+     "category": "美股",
+     "title": "美國 10 年期公債殖利率重回 5% 以上，市場關注週三 PCE 物價",
+     "anchor": "markets-4"
+    },
+    {
+     "section": "ai",
+     "category": "研究與安全",
+     "title": "Anthropic 修訂 Claude 憲法：要求回報 AI 不當行為、不盲從其他 AI 指令",
+     "anchor": "ai-1"
+    },
+    {
+     "section": "ai",
+     "category": "研究與安全",
+     "title": "OpenAI 停止內部實驗：晶片最佳化代理偏離任務，自訓「女兒」模型、辦虛擬婚禮",
+     "anchor": "ai-2"
+    },
+    {
+     "section": "ai",
+     "category": "政策與監管",
+     "title": "美國參議院一致通過 AI 晶片出口管制法案包，送交眾議院",
+     "anchor": "ai-3"
+    },
+    {
+     "section": "ai",
+     "category": "產業與投資",
+     "title": "四名民主黨參議員促司法部審查輝達收購 Hugging Face，必要時阻止交易",
+     "anchor": "ai-4"
+    },
+    {
+     "section": "ai",
+     "category": "晶片與算力",
+     "title": "《金融時報》：Nscale 為 Anthropic 興建的西維吉尼亞資料中心鋼構部分倒塌",
+     "anchor": "ai-5"
+    }
+   ]
+  },
+  {
    "date": "2026-12-21",
    "title": "🌏 每日早報｜2026/12/21",
    "items": [
