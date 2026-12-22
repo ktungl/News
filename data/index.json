@@ -22,6 +22,84 @@
  },
  "days": [
   {
+   "date": "2026-12-23",
+   "title": "🌏 每日早報｜2026/12/23",
+   "items": [
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "川普在海湖莊園與以色列總理艾森柯特首度會面，雙方未公布具體成果",
+     "anchor": "world-1"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "歐盟撥付烏克蘭約 98 億歐元，其中逾 80 億歐元用於國防",
+     "anchor": "world-2"
+    },
+    {
+     "section": "world",
+     "category": "全球經濟與市場",
+     "title": "美國 12 月消費者信心指數從 102.4 跌至 92.2，遠低於預期",
+     "anchor": "world-3"
+    },
+    {
+     "section": "world",
+     "category": "台灣與亞太",
+     "title": "馬來西亞首相安華改組內閣，交出財長職位自兼內政部長",
+     "anchor": "world-4"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "巴西聯邦警察執行搜索，路透稱目標涉及參議員弗拉維奧・波索納洛洗錢案",
+     "anchor": "world-5"
+    },
+    {
+     "section": "markets",
+     "category": "台股",
+     "title": "台股跌 853 點收 38,667 點，台積電跌 50 元收 2,145 元，外資賣超 158 億",
+     "anchor": "markets-1"
+    },
+    {
+     "section": "markets",
+     "category": "美股",
+     "title": "美股晶片股重挫，那斯達克跌 1.08%，標普 500 結束連四漲",
+     "anchor": "markets-2"
+    },
+    {
+     "section": "markets",
+     "category": "產業與個股",
+     "title": "標普調降輝達信評至 AA-、展望負向，輝達股價收跌 4.6%",
+     "anchor": "markets-3"
+    },
+    {
+     "section": "markets",
+     "category": "產業與個股",
+     "title": "Anthropic 連兩日下跌，收跌約 7% 至 137.85 美元",
+     "anchor": "markets-4"
+    },
+    {
+     "section": "ai",
+     "category": "政策與監管",
+     "title": "美國眾議院 331 比 0 通過 AI 晶片出口管制法案，送交川普；中國揚言反制",
+     "anchor": "ai-1"
+    },
+    {
+     "section": "ai",
+     "category": "研究與安全",
+     "title": "微軟執行長納德拉警告：AI 模型「到處都在找到漏洞」，資安天平偏向攻擊方",
+     "anchor": "ai-2"
+    },
+    {
+     "section": "ai",
+     "category": "模型與產品",
+     "title": "Meta 推出 Muse Network，讓使用者的 AI 代理彼此協調行程",
+     "anchor": "ai-3"
+    }
+   ]
+  },
+  {
    "date": "2026-12-22",
    "title": "🌏 每日早報｜2026/12/22",
    "items": [

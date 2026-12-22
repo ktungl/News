@@ -1,0 +1,466 @@
+{
+  "date": "2026-12-23",
+  "title": "🌏 每日早報｜2026/12/23",
+  "generated_at": "2026-12-23T07:30:00+08:00",
+  "sections": [
+    {
+      "id": "world",
+      "name": "國際新聞",
+      "items": [
+        {
+          "title": "川普在海湖莊園與以色列總理艾森柯特首度會面，雙方未公布具體成果",
+          "category": "國際政治與地緣",
+          "summary": "以色列總理艾森柯特 12/22 抵達佛州，與川普在海湖莊園會面，先私下會談，後由雙方高層幕僚加入。會前報導指議程包括伊朗、加薩與區域安全，但截至發稿，美以雙方都未公布會談的具體結論。",
+          "why": "會談結果攸關美方 20 點加薩停火計畫能否重啟，以及美以在伊朗戰事上的協調；後續雙方說法值得留意。",
+          "glossary": [
+            {
+              "term": "20 點加薩停火計畫",
+              "def": "美方提出的加薩停火與戰後安排方案，報導指在尼坦雅胡任內停滯。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Times of Israel: Trump welcomes Eisenkot to his Mar-a-Lago resort for their first meeting",
+              "url": "https://www.timesofisrael.com/liveblog-december-22-2026/"
+            },
+            {
+              "title": "ANI: \"We will do it and succeed\": Eisenkot lands in Florida ahead of first meeting with Trump at Mar-a-Lago",
+              "url": "https://www.aninews.in/news/world/us/we-will-do-it-and-succeed-eisenkot-lands-in-florida-ahead-of-first-meeting-with-trump-at-mar-a-lago20261222202742/"
+            },
+            {
+              "title": "Semafor: Eisenkot heads to high-stakes Trump meeting",
+              "url": "https://www.semafor.com/article/12/22/2026/eisenkot-heads-to-high-stakes-trump-meeting"
+            }
+          ]
+        },
+        {
+          "title": "歐盟撥付烏克蘭約 98 億歐元，其中逾 80 億歐元用於國防",
+          "category": "國際政治與地緣",
+          "summary": "歐盟執委會 12/22 表示，已依 900 億歐元的「烏克蘭支持貸款」撥付約 98.2 億歐元，其中 83.7 億歐元用於烏克蘭國防需求、14.5 億歐元為總體財政援助，使 2026 年預計撥付的 450 億歐元幾乎全數到位。執委會主席范德賴恩表示後續還會有資金；2027 年再提供 450 億歐元貸款的決定，則延到 1 月歐盟峰會。",
+          "why": "這筆撥款大多用於國防，2027 年 450 億歐元貸款能否在 1 月峰會敲定，是烏克蘭明年資金的下一個關卡。",
+          "glossary": [
+            {
+              "term": "總體財政援助（macro-financial assistance）",
+              "def": "歐盟提供給夥伴國家、用來支撐預算與國際收支的貸款或贈款。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "US News (Reuters): EU Transfers Nearly €10 Billion to Ukraine",
+              "url": "https://www.usnews.com/news/world/articles/2026-12-22/eu-transfers-nearly-10-billion-to-ukraine"
+            },
+            {
+              "title": "European Pravda: EU disburses nearly €10bn to Ukraine, with over €8bn for weapons and Patriot missiles",
+              "url": "https://www.eurointegration.com.ua/eng/news/2026/12/22/7252665"
+            },
+            {
+              "title": "Cyprus Mail: EU transfers nearly €10 billion to Ukraine",
+              "url": "https://cyprus-mail.com/2026/12/22/eu-transfers-nearly-e10-billion-to-ukraine"
+            }
+          ]
+        },
+        {
+          "title": "美國 12 月消費者信心指數從 102.4 跌至 92.2，遠低於預期",
+          "category": "全球經濟與市場",
+          "summary": "世界大型企業研究會（Conference Board）12/22 公布，12 月消費者信心指數降至 92.2，11 月修正值為 102.4，也低於路透調查經濟學家預估的 102.0。現況指數降至 119.9、預期指數降至 73.8。該會經濟學家指出，股市下跌、聯準會釋出的升息訊號、通膨黏著與就業成長轉弱都是原因。（註：此為初值，問卷截至 12/16。）",
+          "why": "信心急降若反映到實際支出，可能影響年底消費表現。",
+          "glossary": [
+            {
+              "term": "預期指數",
+              "def": "消費者信心指數的分項，反映對未來收入、就業與景氣的看法。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Axios: Consumer confidence tumbles in December, reversing post-election surge",
+              "url": "https://www.axios.com/2026/12/22/consumer-confidence-index-independents"
+            },
+            {
+              "title": "Quartz: Conference Board consumer confidence falls to 92.2 in December",
+              "url": "https://qz.com/us-consumer-confidence-drops-december-conference-board-122226"
+            },
+            {
+              "title": "Toledo Blade (AP): U.S. consumer confidence slumps after post-election bump",
+              "url": "https://www.toledoblade.com/business/retail/2026/12/22/us-consumer-confidence-slumps-after-post-election-bump-with-anxiety-over-jobs-inflation-persistent/stories/20261222079"
+            }
+          ]
+        },
+        {
+          "title": "馬來西亞首相安華改組內閣，交出財長職位自兼內政部長",
+          "category": "台灣與亞太",
+          "summary": "馬來西亞首相安華 12/21 宣布改組內閣，交出兼任的財政部長，由財政部秘書長約翰・默里坎接任，安華自己改任內政部長；雪蘭莪州務大臣阿米魯丁出任首相署部長。這次改組發生在國陣（BN）撤回對團結政府的支持之後。報導指出，巫統副主席卡立未出席副首相就職儀式，安華表示部分內閣決定暫緩，但有些國陣部長與副部長願意留任。",
+          "why": "國陣撤回支持後，團結政府能否維持穩定執政仍待觀察。",
+          "glossary": [
+            {
+              "term": "國陣（Barisan Nasional）",
+              "def": "以巫統為首的馬來西亞政黨聯盟，原為安華團結政府的成員。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "BusinessToday: PM Anwar Reshuffles Cabinet, Takes On Home Minister Role And Appoints New Finance Minister",
+              "url": "https://www.businesstoday.com.my/2026/12/21/pm-anwar-reshuffles-cabinet-takes-on-home-minister-role-and-appoints-new-finance-minister/"
+            },
+            {
+              "title": "New Straits Times: Anwar takes over Home Ministry, Johan Merican named Finance Minister",
+              "url": "https://www.nst.com.my/news/nation/2026/12/1603574/anwar-takes-over-home-ministry-johan-merican-named-finance-minister"
+            },
+            {
+              "title": "Malay Mail: Anwar: Cabinet decisions put on hold, some BN ministers and deputies willing to stay",
+              "url": "https://www.malaymail.com/news/malaysia/2026/12/22/anwar-cabinet-decisions-put-on-hold-some-bn-ministers-and-deputies-willing-to-stay/248107"
+            }
+          ]
+        },
+        {
+          "title": "巴西聯邦警察執行搜索，路透稱目標涉及參議員弗拉維奧・波索納洛洗錢案",
+          "category": "國際政治與地緣",
+          "summary": "巴西聯邦警察 12/22 執行 21 份法院命令，其中 16 份為搜索扣押令，偵辦透過公司、支付業者、人頭帳戶與運動博彩平台洗錢的嫌疑，由最高法院大法官莫拉斯核准。警方聲明未點名嫌疑人，路透引述兩名消息人士稱目標是前總統波索納洛之子、參議員弗拉維奧；UPI 報導搜索地點包括與他相關的辦公室。弗拉維奧未回應置評請求。（註：涉案對象為消息人士說法，警方未證實。）",
+          "why": "警方尚未點名涉案人，後續是否正式將弗拉維奧列為調查對象值得關注。",
+          "glossary": [
+            {
+              "term": "搜索扣押令",
+              "def": "法院授權警方進入特定地點搜查並扣押證物的命令。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "US News (Reuters): Brazil Police Conduct Raids in Probe Involving Flavio Bolsonaro, Sources Say",
+              "url": "https://www.usnews.com/news/world/articles/2026-12-22/brazil-police-conduct-raids-in-probe-involving-flavio-bolsonaro-sources-say"
+            },
+            {
+              "title": "UPI: Brazil raids Flávio Bolsonaro's offices in money laundering probe",
+              "url": "https://www.upi.com/Top_News/World-News/2026/12/22/latam-brazil-bolsonaro-money-laundering/1381797954105"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "股市觀察（美股・台股）",
+      "items": [
+        {
+          "title": "台股跌 853 點收 38,667 點，台積電跌 50 元收 2,145 元，外資賣超 158 億",
+          "category": "台股",
+          "summary": "加權指數 12/22 收 38,667.49 點，下跌 853.20 點、跌幅 2.16%；盤中一度翻紅到 39,538.62 點，之後一路走低，最低 38,549.58 點，前一日剛站上的月線失守。台積電收 2,145 元、跌 50 元。外資賣超 158.11 億元、投信賣超 33.28 億元、自營商小幅買超約 0.12 億元；報導指出，美國眾議院通過 AI 晶片出口管制法案後，電子權值股走弱。（註：三大法人合計數字各來源不一。）",
+          "why": "台股前一天才大漲逾千點，隔日即下跌 853 點，晶片出口管制消息讓電子權值股承壓。",
+          "glossary": [
+            {
+              "term": "外資賣超",
+              "def": "外國機構投資人當日賣出金額大於買進金額。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "方格子：12/22台股跌853點月線一日遊，外資賣158億卻減空2,322口",
+              "url": "https://vocus.cc/article/6b2a2cdffd897800015296b7"
+            },
+            {
+              "title": "方格子：12/22 台股盤後觀察｜Henry 省錢研究室",
+              "url": "https://vocus.cc/article/6b2a2263fd89780001697bea"
+            },
+            {
+              "title": "Yahoo 股市：《台北股市》三大法人22日賣超股：群創、南亞、大成鋼",
+              "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E5%8C%97%E8%82%A1%E5%B8%82-%E4%B8%89%E5%A4%A7%E6%B3%95%E4%BA%BA22%E6%97%A5%E8%B3%A3%E8%B6%85%E8%82%A1-%E7%BE%A4%E5%89%B5-%E5%8D%97%E4%BA%9E-%E5%A4%A7%E6%88%90%E9%8B%BC-233811691.html"
+            }
+          ]
+        },
+        {
+          "title": "美股晶片股重挫，那斯達克跌 1.08%，標普 500 結束連四漲",
+          "category": "美股",
+          "summary": "12/22 道瓊工業指數小跌 17.65 點收 49,782.18 點；標普 500 跌 34.45 點、0.47% 收 7,314.64 點，結束連續四日上漲；那斯達克綜合指數跌 271.30 點、1.08% 收 24,745.98 點。國會通過晶片出口管制法案、輝達遭調降信評，加上消費者信心大跌，晶片股領跌；不過報導指出，標普 500 成分股中上漲家數約為下跌的兩倍。（註：各來源收盤數字略有出入，例如標普 500 跌幅另有 0.42% 的說法。）",
+          "why": "跌勢集中在晶片與 AI 權值股，多數個股其實上漲，指數受大型科技股拖累。",
+          "glossary": [
+            {
+              "term": "市場廣度",
+              "def": "上漲與下跌股票家數的比較，用來判斷漲跌是否普遍。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "investingLive: US stocks fall as AI and chip stocks take another hit",
+              "url": "https://investinglive.com/stocks/us-stocks-fall-as-ai-and-chip-stocks-take-another-hit"
+            },
+            {
+              "title": "NewsTimes (AP): How major US stock indexes fared Tuesday 12/22/2026",
+              "url": "https://www.newstimes.com/business/article/how-major-us-stock-indexes-fared-tuesday-22594040.php"
+            },
+            {
+              "title": "Motley Fool: Stock Market Today, Dec. 22: Anthropic Falls Amid Tighter AI Chip Export Limits",
+              "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-anthropic-falls-amid-tighter-ai-chip-export-limits/"
+            }
+          ]
+        },
+        {
+          "title": "標普調降輝達信評至 AA-、展望負向，輝達股價收跌 4.6%",
+          "category": "產業與個股",
+          "summary": "標普全球評級 12/22 將輝達長期發行人信用評等從 AA 調降一級至 AA-，展望負向，短期評等維持 A-1+。標普指出，輝達財務基本面仍強，但可能的出口管制違規與進行中的調查構成下行風險，並點名高層監督與內控不足，包括內部疑慮未能送達適當主管。輝達股價當日收跌 4.6%。路透報導，聯邦與州政府調查目前都尚未認定違規。",
+          "why": "信評機構把公司治理與出口管制風險納入評等，代表輝達的法規風險已影響到債信層面。",
+          "glossary": [
+            {
+              "term": "展望負向",
+              "def": "信評機構示意未來若調整，較可能是再調降。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "CNBC: Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
+              "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html"
+            },
+            {
+              "title": "US News (Reuters): S&P Downgrades Nvidia by One Notch Amid Governance Concerns, Export Scrutiny",
+              "url": "https://money.usnews.com/investing/news/articles/2026-12-22/s-p-downgrades-nvidia-by-one-notch-amid-governance-concerns-export-scrutiny"
+            },
+            {
+              "title": "Yahoo Finance: Nvidia stock sinks 4% as S&P cuts chip giant's credit rating",
+              "url": "https://finance.yahoo.com/markets/article/nvidia-stock-extends-losses-as-sp-cuts-chip-giants-credit-rating-175130150.html"
+            }
+          ]
+        },
+        {
+          "title": "Anthropic 連兩日下跌，收跌約 7% 至 137.85 美元",
+          "category": "產業與個股",
+          "summary": "Anthropic 股價 12/22 收跌 7.17%、收 137.85 美元，盤中一度跌約 8.6%。報導指出，Anthropic 本身不賣晶片，但向外購買與租用算力訓練及執行 Claude 模型，投資人對晶片出口管制與 AI 基礎設施風險的疑慮連帶拖累股價；此外還有納入那斯達克 100 後的獲利了結，以及 2027 年 1 月股票閉鎖期到期的疑慮。（註：Anthropic 是開發本系統的公司。）",
+          "why": "晶片管制雖不直接限制 Anthropic 的產品，但市場已把算力取得成本與供應風險反映在 AI 模型公司股價上。",
+          "glossary": [
+            {
+              "term": "閉鎖期（lock-up）",
+              "def": "上市後一段期間內，原有股東不得出售持股的限制；到期後可能增加賣壓。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Motley Fool: Why Anthropic Stock Just Dropped Again",
+              "url": "https://www.fool.com/investing/2026/12/22/why-anthropic-stock-just-dropped-again/"
+            },
+            {
+              "title": "Benzinga: Anthropic Doesn't Sell Chips. Why Is the Stock Falling With Nvidia, Broadcom?",
+              "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64377253/anthropic-doesnt-sell-chips-why-is-the-stock-falling-with-nvidia-broadcom"
+            },
+            {
+              "title": "Motley Fool: Stock Market Today, Dec. 22: Anthropic Falls Amid Tighter AI Chip Export Limits",
+              "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-anthropic-falls-amid-tighter-ai-chip-export-limits/"
+            }
+          ]
+        }
+      ],
+      "mood": "偏空：晶片出口管制法案送交總統、輝達信評遭降，台股與美國科技股同步走弱；今晚 PCE 與 GDP 是下一個變數。",
+      "outlook": "台股昨日回吐前一日大部分漲幅，月線得而復失，外資轉為賣超；今日觀察台積電等權值股能否止穩，以及電子股對晶片出口管制消息的反應。美股方面，晶片出口管制法案已送交川普，白宮尚未表態是否簽署，中國揚言反制。美東時間週三將公布 11 月 PCE 物價與第三季 GDP，週四提前收盤、週五聖誕節休市，假期前成交量可能偏低。以上僅整理市場資訊與各方觀點，不構成投資建議。"
+    },
+    {
+      "id": "ai",
+      "name": "AI 科技發展",
+      "items": [
+        {
+          "title": "美國眾議院 331 比 0 通過 AI 晶片出口管制法案，送交川普；中國揚言反制",
+          "category": "政策與監管",
+          "summary": "美國眾議院 12/21 以 331 比 0 通過參議院已通過的晶片出口管制法案包，送交川普簽署。法案要求出口晶片具備位置驗證等防護、提高違規罰則，並禁止部分先進 AI 晶片出口至中國等國家；報導指法案將晶片分為「受限」（包括輝達 Blackwell）與「受管」（包括較舊的 H200）兩級。白宮未回應川普是否簽署。中國商務部表示若美方一意孤行將採取「堅決反制措施」，並批評美方擴大國安概念。",
+          "why": "若川普簽署，輝達等業者對中國銷售將受更嚴格限制，也可能衝擊 1/10 到期的美中貿易休戰。",
+          "glossary": [
+            {
+              "term": "Blackwell",
+              "def": "輝達的資料中心 GPU 架構，是其高階 AI 晶片產品線。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "CNBC: House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+              "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
+            },
+            {
+              "title": "ABC News: House unanimously passes chip export control package after Nvidia chip-smuggling hearings",
+              "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
+            },
+            {
+              "title": "The Star: China threatens countermeasures over US chip Bill, but analysts say Beijing may bide its time",
+              "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/22/china-threatens-countermeasures-over-us-chip-bill-but-analysts-say-beijing-may-bide-its-time"
+            },
+            {
+              "title": "Yahoo Finance: China Slams US 'Frenzy' of Chip Curbs, Vows Countermeasures",
+              "url": "https://finance.yahoo.com/technology/articles/china-slams-us-frenzy-chip-074112644.html"
+            }
+          ]
+        },
+        {
+          "title": "微軟執行長納德拉警告：AI 模型「到處都在找到漏洞」，資安天平偏向攻擊方",
+          "category": "研究與安全",
+          "summary": "微軟執行長納德拉 12/20 在社群貼文中表示，「AI 模型到處都在找到漏洞」，系統壞掉的速度比修復還快。報導指出，他認為 AI 讓資安情勢偏向攻擊者，個人也可能具備過去國家級的網路攻擊能力，並呼籲讓防守方提早取得模型。（註：各來源對貼文發布在 LinkedIn 或 X 說法不一。）",
+          "why": "大型科技公司執行長公開承認 AI 找漏洞的速度超過修補速度，企業的修補流程與資安預算可能需要跟著調整。",
+          "glossary": [
+            {
+              "term": "漏洞（vulnerability）",
+              "def": "軟體設計或實作上的缺陷，可能被攻擊者利用。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "ABC News: Microsoft CEO warns AI is 'finding vulnerabilities everywhere'",
+              "url": "https://abcnews.com/Business/microsoft-ceo-warns-ai-finding-vulnerabilities/story?id=139089388"
+            },
+            {
+              "title": "Anadolu: Microsoft CEO warns AI gives individuals nation-state cyberattack capabilities",
+              "url": "https://aa.com.tr/en/americas/microsoft-ceo-warns-ai-gives-individuals-nation-state-cyberattack-capabilities/4165440"
+            }
+          ]
+        },
+        {
+          "title": "Meta 推出 Muse Network，讓使用者的 AI 代理彼此協調行程",
+          "category": "模型與產品",
+          "summary": "Meta 推出 Muse Network，讓使用者的 Muse AI 代理可以和信任對象的代理直接溝通，比對行事曆、轉達資訊並處理後續事項。報導指出，每個代理只查看自己主人的行事曆，再與對方交換答案；使用者可以選擇和誰連結、各自分享哪些內容。Meta 同時推出 Shared Spaces，並表示 Muse Network 將支援 WhatsApp。（註：隱私與安全設計為 Meta 自身說法，尚無獨立稽核；各來源對推出日期寫 12/21 或 12/22。）",
+          "why": "這是消費端產品讓不同使用者的 AI 代理直接互動的例子，代理之間如何交換資訊與防範提示注入，會是後續檢驗重點。",
+          "glossary": [
+            {
+              "term": "提示注入（prompt injection）",
+              "def": "把惡意指令藏在輸入內容中，誘使 AI 違背原本設定的攻擊手法。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Android Authority: Your Meta Muse AI agent can now make plans with your friends' AI agents",
+              "url": "https://www.androidauthority.com/meta-muse-network-3748978/"
+            },
+            {
+              "title": "TestingCatalog: Meta launches Muse Network and shared spaces",
+              "url": "https://www.testingcatalog.com/meta-launches-muse-network-and-shared-spaces/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "observation": "昨天市場被華府的晶片政策牽動。眾議院 331 比 0 通過晶片出口管制法案，標普同日調降輝達信評，台股回吐前一天大部分漲幅，美股晶片股與 Anthropic 同步走弱；中國揚言反制，讓 1/10 到期的美中休戰多了變數。\n\n經濟面同樣轉弱：美國 12 月消費者信心從 102.4 跌到 92.2，原因包括股市下跌、升息訊號與就業轉弱。\n\n今日可關注：川普是否簽署晶片法案、美東時間週三公布的 PCE 物價與第三季 GDP、台股能否守住 38,500 點附近，以及美以會談後雙方的說法。",
+  "sources": [
+    {
+      "title": "Times of Israel: Trump welcomes Eisenkot to his Mar-a-Lago resort for their first meeting",
+      "url": "https://www.timesofisrael.com/liveblog-december-22-2026/"
+    },
+    {
+      "title": "ANI: \"We will do it and succeed\": Eisenkot lands in Florida ahead of first meeting with Trump at Mar-a-Lago",
+      "url": "https://www.aninews.in/news/world/us/we-will-do-it-and-succeed-eisenkot-lands-in-florida-ahead-of-first-meeting-with-trump-at-mar-a-lago20261222202742/"
+    },
+    {
+      "title": "Semafor: Eisenkot heads to high-stakes Trump meeting",
+      "url": "https://www.semafor.com/article/12/22/2026/eisenkot-heads-to-high-stakes-trump-meeting"
+    },
+    {
+      "title": "US News (Reuters): EU Transfers Nearly €10 Billion to Ukraine",
+      "url": "https://www.usnews.com/news/world/articles/2026-12-22/eu-transfers-nearly-10-billion-to-ukraine"
+    },
+    {
+      "title": "European Pravda: EU disburses nearly €10bn to Ukraine, with over €8bn for weapons and Patriot missiles",
+      "url": "https://www.eurointegration.com.ua/eng/news/2026/12/22/7252665"
+    },
+    {
+      "title": "Cyprus Mail: EU transfers nearly €10 billion to Ukraine",
+      "url": "https://cyprus-mail.com/2026/12/22/eu-transfers-nearly-e10-billion-to-ukraine"
+    },
+    {
+      "title": "Axios: Consumer confidence tumbles in December, reversing post-election surge",
+      "url": "https://www.axios.com/2026/12/22/consumer-confidence-index-independents"
+    },
+    {
+      "title": "Quartz: Conference Board consumer confidence falls to 92.2 in December",
+      "url": "https://qz.com/us-consumer-confidence-drops-december-conference-board-122226"
+    },
+    {
+      "title": "Toledo Blade (AP): U.S. consumer confidence slumps after post-election bump",
+      "url": "https://www.toledoblade.com/business/retail/2026/12/22/us-consumer-confidence-slumps-after-post-election-bump-with-anxiety-over-jobs-inflation-persistent/stories/20261222079"
+    },
+    {
+      "title": "BusinessToday: PM Anwar Reshuffles Cabinet, Takes On Home Minister Role And Appoints New Finance Minister",
+      "url": "https://www.businesstoday.com.my/2026/12/21/pm-anwar-reshuffles-cabinet-takes-on-home-minister-role-and-appoints-new-finance-minister/"
+    },
+    {
+      "title": "New Straits Times: Anwar takes over Home Ministry, Johan Merican named Finance Minister",
+      "url": "https://www.nst.com.my/news/nation/2026/12/1603574/anwar-takes-over-home-ministry-johan-merican-named-finance-minister"
+    },
+    {
+      "title": "Malay Mail: Anwar: Cabinet decisions put on hold, some BN ministers and deputies willing to stay",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/22/anwar-cabinet-decisions-put-on-hold-some-bn-ministers-and-deputies-willing-to-stay/248107"
+    },
+    {
+      "title": "US News (Reuters): Brazil Police Conduct Raids in Probe Involving Flavio Bolsonaro, Sources Say",
+      "url": "https://www.usnews.com/news/world/articles/2026-12-22/brazil-police-conduct-raids-in-probe-involving-flavio-bolsonaro-sources-say"
+    },
+    {
+      "title": "UPI: Brazil raids Flávio Bolsonaro's offices in money laundering probe",
+      "url": "https://www.upi.com/Top_News/World-News/2026/12/22/latam-brazil-bolsonaro-money-laundering/1381797954105"
+    },
+    {
+      "title": "方格子：12/22台股跌853點月線一日遊，外資賣158億卻減空2,322口",
+      "url": "https://vocus.cc/article/6b2a2cdffd897800015296b7"
+    },
+    {
+      "title": "方格子：12/22 台股盤後觀察｜Henry 省錢研究室",
+      "url": "https://vocus.cc/article/6b2a2263fd89780001697bea"
+    },
+    {
+      "title": "Yahoo 股市：《台北股市》三大法人22日賣超股：群創、南亞、大成鋼",
+      "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E5%8C%97%E8%82%A1%E5%B8%82-%E4%B8%89%E5%A4%A7%E6%B3%95%E4%BA%BA22%E6%97%A5%E8%B3%A3%E8%B6%85%E8%82%A1-%E7%BE%A4%E5%89%B5-%E5%8D%97%E4%BA%9E-%E5%A4%A7%E6%88%90%E9%8B%BC-233811691.html"
+    },
+    {
+      "title": "investingLive: US stocks fall as AI and chip stocks take another hit",
+      "url": "https://investinglive.com/stocks/us-stocks-fall-as-ai-and-chip-stocks-take-another-hit"
+    },
+    {
+      "title": "NewsTimes (AP): How major US stock indexes fared Tuesday 12/22/2026",
+      "url": "https://www.newstimes.com/business/article/how-major-us-stock-indexes-fared-tuesday-22594040.php"
+    },
+    {
+      "title": "Motley Fool: Stock Market Today, Dec. 22: Anthropic Falls Amid Tighter AI Chip Export Limits",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-anthropic-falls-amid-tighter-ai-chip-export-limits/"
+    },
+    {
+      "title": "CNBC: Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
+      "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html"
+    },
+    {
+      "title": "US News (Reuters): S&P Downgrades Nvidia by One Notch Amid Governance Concerns, Export Scrutiny",
+      "url": "https://money.usnews.com/investing/news/articles/2026-12-22/s-p-downgrades-nvidia-by-one-notch-amid-governance-concerns-export-scrutiny"
+    },
+    {
+      "title": "Yahoo Finance: Nvidia stock sinks 4% as S&P cuts chip giant's credit rating",
+      "url": "https://finance.yahoo.com/markets/article/nvidia-stock-extends-losses-as-sp-cuts-chip-giants-credit-rating-175130150.html"
+    },
+    {
+      "title": "Motley Fool: Why Anthropic Stock Just Dropped Again",
+      "url": "https://www.fool.com/investing/2026/12/22/why-anthropic-stock-just-dropped-again/"
+    },
+    {
+      "title": "Benzinga: Anthropic Doesn't Sell Chips. Why Is the Stock Falling With Nvidia, Broadcom?",
+      "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64377253/anthropic-doesnt-sell-chips-why-is-the-stock-falling-with-nvidia-broadcom"
+    },
+    {
+      "title": "CNBC: House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+      "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
+    },
+    {
+      "title": "ABC News: House unanimously passes chip export control package after Nvidia chip-smuggling hearings",
+      "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
+    },
+    {
+      "title": "The Star: China threatens countermeasures over US chip Bill, but analysts say Beijing may bide its time",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/22/china-threatens-countermeasures-over-us-chip-bill-but-analysts-say-beijing-may-bide-its-time"
+    },
+    {
+      "title": "Yahoo Finance: China Slams US 'Frenzy' of Chip Curbs, Vows Countermeasures",
+      "url": "https://finance.yahoo.com/technology/articles/china-slams-us-frenzy-chip-074112644.html"
+    },
+    {
+      "title": "ABC News: Microsoft CEO warns AI is 'finding vulnerabilities everywhere'",
+      "url": "https://abcnews.com/Business/microsoft-ceo-warns-ai-finding-vulnerabilities/story?id=139089388"
+    },
+    {
+      "title": "Anadolu: Microsoft CEO warns AI gives individuals nation-state cyberattack capabilities",
+      "url": "https://aa.com.tr/en/americas/microsoft-ceo-warns-ai-gives-individuals-nation-state-cyberattack-capabilities/4165440"
+    },
+    {
+      "title": "Android Authority: Your Meta Muse AI agent can now make plans with your friends' AI agents",
+      "url": "https://www.androidauthority.com/meta-muse-network-3748978/"
+    },
+    {
+      "title": "TestingCatalog: Meta launches Muse Network and shared spaces",
+      "url": "https://www.testingcatalog.com/meta-launches-muse-network-and-shared-spaces/"
+    }
+  ]
+}
