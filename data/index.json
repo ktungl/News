@@ -22,6 +22,90 @@
  },
  "days": [
   {
+   "date": "2026-12-24",
+   "title": "🌏 每日早報｜2026/12/24",
+   "items": [
+    {
+     "section": "world",
+     "category": "貿易、關稅與供應鏈",
+     "title": "美中宣布貿易休戰延長六個月至 2027 年 7 月 10 日",
+     "anchor": "world-1"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "俄國在聖誕停火前夕大規模空襲烏克蘭，至少 17 人死亡",
+     "anchor": "world-2"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "川普會晤艾森柯特後稱對伊朗「沒有立即計畫」，隔日又說仍在考慮",
+     "anchor": "world-3"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "真主黨支持者封鎖貝魯特道路、市中心聖誕樹遭焚，黎巴嫩總理譴責",
+     "anchor": "world-4"
+    },
+    {
+     "section": "world",
+     "category": "台灣與亞太",
+     "title": "南韓政府公布機關遷移計畫，韓國銀行總部將遷往世宗市，央行強烈反對",
+     "anchor": "world-5"
+    },
+    {
+     "section": "world",
+     "category": "ESG／氣候與歐盟法規",
+     "title": "秘魯南部豪雨引發土石流，至少 23 人死亡",
+     "anchor": "world-6"
+    },
+    {
+     "section": "markets",
+     "category": "台股",
+     "title": "台股重挫 1,396 點收 37,271 點，兩天跌逾 2,200 點，台積電跌 80 元",
+     "anchor": "markets-1"
+    },
+    {
+     "section": "markets",
+     "category": "美股",
+     "title": "美股反彈，輝達漲逾 4%，美中延長休戰助攻尾盤",
+     "anchor": "markets-2"
+    },
+    {
+     "section": "markets",
+     "category": "美股",
+     "title": "美國 11 月核心 PCE 年增 3.4%，第三季 GDP 年化成長 4.3%",
+     "anchor": "markets-3"
+    },
+    {
+     "section": "markets",
+     "category": "產業與個股",
+     "title": "Anthropic 股價反彈約 11% 收 152.91 美元，分析師維持看多",
+     "anchor": "markets-4"
+    },
+    {
+     "section": "ai",
+     "category": "研究與安全",
+     "title": "METR 獨立評估：Anthropic 內部 AI 代理若有動機，可能破壞監督而不被發現",
+     "anchor": "ai-1"
+    },
+    {
+     "section": "ai",
+     "category": "模型與產品",
+     "title": "Anthropic 推出 Claude Opus 5.6 與 Sonnet 5.6，OpenAI 同週推出資安模型",
+     "anchor": "ai-2"
+    },
+    {
+     "section": "ai",
+     "category": "政策與監管",
+     "title": "川普對簽署晶片出口管制法案態度保留：「走著瞧」，稱可能引發貿易戰",
+     "anchor": "ai-3"
+    }
+   ]
+  },
+  {
    "date": "2026-12-23",
    "title": "🌏 每日早報｜2026/12/23",
    "items": [
