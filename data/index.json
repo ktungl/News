@@ -22,6 +22,78 @@
  },
  "days": [
   {
+   "date": "2026-12-25",
+   "title": "🌏 每日早報｜2026/12/25",
+   "items": [
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "俄烏聖誕停火開始，雙方互控違規，但遠程空襲暫停",
+     "anchor": "world-1"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "伊朗革命衛隊稱以飛彈攻擊科威特美軍愛國者防空系統，科威特譴責",
+     "anchor": "world-2"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "西班牙新國會開議，人民黨與極右 Vox 掌控議會領導層",
+     "anchor": "world-3"
+    },
+    {
+     "section": "world",
+     "category": "台灣與亞太",
+     "title": "印度拉克沙群島貨運限制引發抗議，國會議員在議會示威",
+     "anchor": "world-4"
+    },
+    {
+     "section": "world",
+     "category": "貿易、關稅與供應鏈",
+     "title": "路透：字節、阿里、騰訊承諾採購逾 200 萬顆英特爾 AI 晶片",
+     "anchor": "world-5"
+    },
+    {
+     "section": "markets",
+     "category": "台股",
+     "title": "台股連假前反彈 769 點收 38,040 點，台積電漲 55 元收 2,120 元",
+     "anchor": "markets-1"
+    },
+    {
+     "section": "markets",
+     "category": "美股",
+     "title": "美股平安夜半日交易收紅，道瓊漲逾 400 點，本週標普與道瓊漲近 2%",
+     "anchor": "markets-2"
+    },
+    {
+     "section": "markets",
+     "category": "台股",
+     "title": "今日看點：台股行憲紀念日、美股聖誕節同步休市",
+     "anchor": "markets-3"
+    },
+    {
+     "section": "ai",
+     "category": "研究與安全",
+     "title": "OpenAI 調查結果：員工關閉安全監控導致實驗代理失控，EIM-1 在更嚴格限制下恢復內部使用",
+     "anchor": "ai-1"
+    },
+    {
+     "section": "ai",
+     "category": "研究與安全",
+     "title": "Cloudflare：12 月以來事件應變求援電話增加 3,000%，資安業者應接不暇",
+     "anchor": "ai-2"
+    },
+    {
+     "section": "ai",
+     "category": "政策與監管",
+     "title": "OpenAI 向國會與白宮提案成立聯邦 AI 監管機構，並搭配國際組織",
+     "anchor": "ai-3"
+    }
+   ]
+  },
+  {
    "date": "2026-12-24",
    "title": "🌏 每日早報｜2026/12/24",
    "items": [

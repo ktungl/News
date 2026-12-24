@@ -1,0 +1,464 @@
+{
+  "date": "2026-12-25",
+  "title": "🌏 每日早報｜2026/12/25",
+  "generated_at": "2026-12-25T07:30:00+08:00",
+  "sections": [
+    {
+      "id": "world",
+      "name": "國際新聞",
+      "items": [
+        {
+          "title": "俄烏聖誕停火開始，雙方互控違規，但遠程空襲暫停",
+          "category": "國際政治與地緣",
+          "summary": "美方斡旋的 48 小時聖誕停火 12/24 生效，是三段假期停火中的第一段。俄國國防部稱烏軍違規 346 次，包括無人機與砲擊，但也說整條戰線的戰鬥強度已下降；烏克蘭軍方則稱俄方違規逾 100 次。澤倫斯基表示前線大致平靜，但前線社區仍有平民死亡；美國廣播公司報導，停火生效後雙方都未通報遠程空襲。（註：違規次數為雙方各自說法，未經獨立查證。）",
+          "why": "第一段停火大致維持，是跨年與東正教聖誕兩段停火能否落實的參考。",
+          "glossary": [
+            {
+              "term": "遠程空襲",
+              "def": "以飛彈或長程無人機攻擊遠離前線的城市與設施。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "NPR: Russia and Ukraine accuse each other of violating Christmas ceasefire",
+              "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire"
+            },
+            {
+              "title": "CBS News: Ukraine and Russia accuse each other of violating U.S.-brokered Christmas ceasefire",
+              "url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+            },
+            {
+              "title": "ABC News: Ukraine, Russia both allege Christmas ceasefire violations as truce begins",
+              "url": "https://abcnews.com/International/ukraine-russia-allege-christmas-ceasefire-violations-truce-begins/story?id=139166162"
+            }
+          ]
+        },
+        {
+          "title": "伊朗革命衛隊稱以飛彈攻擊科威特美軍愛國者防空系統，科威特譴責",
+          "category": "國際政治與地緣",
+          "summary": "伊朗伊斯蘭革命衛隊 12/22 表示，以地對地飛彈攻擊部署在科威特阿里・阿爾薩勒姆空軍基地的美軍愛國者防空系統，稱是報復美方侵犯伊朗領空；基地響起警報。科威特外交部稱攻擊是嚴重升級、威脅區域穩定。（註：愛國者系統遭擊中為伊朗方面說法，科威特未證實受損程度，尚無獨立查證。）",
+          "why": "川普才說對伊朗「沒有立即計畫」，伊朗方面卻稱攻擊美軍設施，美伊緊張仍未降溫。",
+          "glossary": [
+            {
+              "term": "愛國者飛彈（Patriot）",
+              "def": "美國製的地對空防空飛彈系統，用來攔截飛機與飛彈。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Fox News: Iran claims missile and drone attack on US base in Kuwait as sirens sound",
+              "url": "https://www.foxnews.com/world/iran-claims-missile-drone-barrage-targeting-us-air-base-patriot-defenses-kuwait"
+            },
+            {
+              "title": "India TV: Iran claims attack on US missile defence system deployed at Kuwait airbase",
+              "url": "https://www.indiatvnews.com/news/world/iran-claims-attack-on-us-missile-defence-system-deployed-at-kuwait-airbase-amid-escalating-tensions-2026-12-22-1062500"
+            },
+            {
+              "title": "AzerNews: Iran targets US military infrastructure at Kuwait air base as Gulf tensions escalate",
+              "url": "https://www.azernews.az/region/269650.html"
+            }
+          ]
+        },
+        {
+          "title": "西班牙新國會開議，人民黨與極右 Vox 掌控議會領導層",
+          "category": "國際政治與地緣",
+          "summary": "西班牙新一屆眾議院 12/23 開議，人民黨（PP）的阿爾瓦雷斯・德托萊多以 186 票當選議長，獲人民黨、Vox 與納瓦拉人民聯盟支持，擊敗社會黨的阿門戈爾；Vox 的米揚當選第一副議長。人民黨希望 1/11 至 1/12 舉行費霍的總理授權辯論，但與 Vox 的協商仍在進行，Vox 主張的大規模遣返移民與歐盟法律可能衝突，是談判癥結。（註：各來源席次數字略有出入。）",
+          "why": "費霍能否組閣取決於 Vox 開出的條件，移民政策可能成為新政府的核心爭議。",
+          "glossary": [
+            {
+              "term": "授權辯論（investiture）",
+              "def": "西班牙眾議院表決是否支持總理人選的程序，首輪需 176 票絕對多數。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Catalan News: PP and Vox secure control of Spanish Congress as new parliamentary term begins",
+              "url": "https://www.catalannews.com/politics/item/pp-and-vox-secure-control-of-spanish-congress-as-new-parliamentary-term-begins"
+            },
+            {
+              "title": "Latin Times: Spain's Right Takes Control of Parliament, but Feijóo Still Has to Settle Vox's Price",
+              "url": "https://www.latintimes.com/spain-pp-vox-control-parliament-chambers-603354"
+            },
+            {
+              "title": "3News: Spain's new parliament elects a conservative speaker as far-right Vox gains the deputy post",
+              "url": "https://3news.com/news/world/spain-congress-pp-vox-speaker-alvarez-de-toledo"
+            }
+          ]
+        },
+        {
+          "title": "印度拉克沙群島貨運限制引發抗議，國會議員在議會示威",
+          "category": "台灣與亞太",
+          "summary": "印度國大黨議員 12/22 在國會大樓區示威，要求解除拉克沙群島的貨運限制，普里揚卡・甘地參與，拉胡爾・甘地也要求立即恢復物資供應，稱限制影響食物與蔬果供應。三名議員提出休會動議要求辯論。拉克沙群島行政當局否認實施全面限制或造成物資短缺，稱新規是為加強安全與整頓貨運；當地船東協會則宣布無限期罷工。",
+          "why": "離島物資供應問題已演變成中央政府與反對黨的政治攻防。",
+          "glossary": [
+            {
+              "term": "拉克沙群島（Lakshadweep）",
+              "def": "印度外海群島，與喀拉拉邦之間的貨運是當地重要物資來源。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Deccan Herald: Congress MPs protest on Lakshadweep cargo restrictions, Priyanka says govt suppressing people's voices",
+              "url": "https://www.deccanherald.com/india/congress-mps-protest-on-lakshadweep-cargo-restrictions-priyanka-says-govt-suppressing-peoples-voices-4263368"
+            },
+            {
+              "title": "The South First: Three MPs seek adjournment motion in Parliament to debate Lakshadweep cargo restrictions",
+              "url": "https://thesouthfirst.com/beyond-south/three-mps-seek-adjournment-motion-in-parliament-to-debate-lakshadweep-cargo-restrictions/"
+            },
+            {
+              "title": "Deccan Chronicle: Cargo curbs put Lakshadweep under siege, political row intensifies",
+              "url": "https://www.deccanchronicle.com/nation/current-affairs/cargo-curbs-put-lakshadweep-under-siege-political-row-intensifies-2016377"
+            }
+          ]
+        },
+        {
+          "title": "路透：字節、阿里、騰訊承諾採購逾 200 萬顆英特爾 AI 晶片",
+          "category": "貿易、關稅與供應鏈",
+          "summary": "路透 12/22 報導，英特爾的 Crescent Island AI 晶片獲中國業者承諾採購逾 200 萬顆，買家包括字節跳動、阿里巴巴與騰訊；以英特爾報價每顆 8,000 至 11,000 美元計，價值約 160 億至 220 億美元。輝達暫停對中國出貨合規版 RTX Pro 5500 後，英特爾以 Crescent Island 作為替代方案。英特爾稱年產能逾 50 萬顆、目標 100 萬顆，預計 2027 年第二季量產。（註：消息人士對是否已有正式訂單說法不一。）",
+          "why": "美國晶片出口管制收緊之際，中國業者轉向其他美系供應商，但能否出貨仍取決於華府政策。",
+          "glossary": [
+            {
+              "term": "合規版晶片",
+              "def": "為符合美國出口管制而降低規格、可合法賣到中國的晶片。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "StockAnalysis: Chinese tech giants commit to buy over 2M Intel AI chips worth up to $22B as Nvidia pauses shipments",
+              "url": "https://stockanalysis.com/news/intel-china-ai-chip-commitments-crescent-island/"
+            },
+            {
+              "title": "Deccan Herald (Reuters): Intel wins major China AI chip commitments as Nvidia falters",
+              "url": "https://www.deccanherald.com/technology/artificial-intelligence/intel-wins-major-china-ai-chip-commitments-as-nvidia-falters-4264219"
+            },
+            {
+              "title": "ARY News: Intel wins major China AI chip commitments as Nvidia falters",
+              "url": "https://arynews.tv/intel-wins-major-china-ai-chip-commitments-as-nvidia-falters"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "股市觀察（美股・台股）",
+      "items": [
+        {
+          "title": "台股連假前反彈 769 點收 38,040 點，台積電漲 55 元收 2,120 元",
+          "category": "台股",
+          "summary": "加權指數 12/24 收 38,040.02 點，上漲 768.89 點，重新站回 38,000 點，盤中最高 38,215.63 點；成交金額約 5,732 億元，較前一日量縮。台積電收 2,120 元、漲 55 元，漲幅 2.66%，是反彈主力；櫃買指數僅小漲 0.28 點。外資台指期淨空單約 9.9 萬口，較前一日略增。（註：未取得當日外資現貨買賣超的可靠數字。）",
+          "why": "量縮反彈、櫃買幾乎沒漲，顯示資金集中在台積電等權值股。",
+          "glossary": [
+            {
+              "term": "台指期淨空單",
+              "def": "外資在台股期貨上空單減去多單的口數，常被視為對後市看法的指標。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "ETtoday 財經：台股量縮漲769點收復38K 台積電漲55元至2120",
+              "url": "https://finance.ettoday.net/news/3294168"
+            },
+            {
+              "title": "Yahoo 股市：【台北股市】漲768.89點",
+              "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E5%8C%97%E8%82%A1%E5%B8%82-%E6%BC%B2768-89%E9%BB%9E-054901770.html"
+            },
+            {
+              "title": "VOCO News：台灣股市強彈768點重返3萬8！ 台積電收2120元、量縮逾千億元",
+              "url": "https://news.vocofm.com/%E8%B2%A1%E7%B6%93%E6%96%B0%E8%81%9E/225277/"
+            },
+            {
+              "title": "方格子：12/24 看 replay：台股彈 769 點，櫃買只漲 0.28 點",
+              "url": "https://vocus.cc/article/6b2d5eb6fd89780001252431"
+            }
+          ]
+        },
+        {
+          "title": "美股平安夜半日交易收紅，道瓊漲逾 400 點，本週標普與道瓊漲近 2%",
+          "category": "美股",
+          "summary": "美股 12/24 提前在美東時間下午 1 點收盤。道瓊工業指數漲 432.69 點、0.86% 收 50,539.15 點；標普 500 漲 0.71% 收 7,430.93 點；那斯達克綜合指數漲 0.63% 收 25,187.15 點，但費城半導體指數跌 0.90%。報導指出，美中貿易緊張緩和與 AI 樂觀情緒推升股市，道瓊與標普 500 本週漲近 2%，連續第二週上漲。（註：標普 500 漲幅另有 0.74% 的說法。）",
+          "why": "假期前在美中休戰延長後連漲，但晶片股轉跌，晶片出口管制法案仍是科技股的變數。",
+          "glossary": [
+            {
+              "term": "聖誕老人行情",
+              "def": "美股在年底最後幾個交易日與新年初常見的季節性上漲。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Motley Fool: Stock Market Today, Dec. 24: Stocks Keep Climbing as Easing Trade Tensions Fuel a Santa Claus Rally",
+              "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/"
+            },
+            {
+              "title": "StockTitan: Stock Market Today, December 24, 2026: US Stocks Close Higher on Christmas Eve",
+              "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
+            },
+            {
+              "title": "CNBC: Stock market news for Dec. 24, 2026",
+              "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+            },
+            {
+              "title": "Yahoo Finance: Dow, S&P 500 enjoy second straight weekly gain, Nasdaq rises as tech optimism fuels Santa Claus rally",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html"
+            }
+          ]
+        },
+        {
+          "title": "今日看點：台股行憲紀念日、美股聖誕節同步休市",
+          "category": "台股",
+          "summary": "12/25（週五）為行憲紀念日，證交所公告集中交易市場休市一日，期貨市場也休市，與週末連成三天連假，下週一 12/28 恢復交易；1/1（週五）開國紀念日也將休市。美股同樣因聖誕節休市，下週一恢復交易。",
+          "why": "台美股同步休市三天，假期間晶片出口管制法案、俄烏停火等消息，將在下週一一併反映。",
+          "glossary": [
+            {
+              "term": "行憲紀念日",
+              "def": "紀念中華民國憲法施行的國定假日。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "TVBS：聖誕節放假嗎？連假3天免補班！股市休市一次看",
+              "url": "https://news.tvbs.com.tw/life/4063058"
+            },
+            {
+              "title": "臺灣證券交易所：市場開休市日期",
+              "url": "https://www.twse.com.tw/holidaySchedule/holidaySchedule?response=html"
+            },
+            {
+              "title": "24/7 Wall St.: A Holiday-Shortened Day Starts the 'Santa Claus Rally' Period",
+              "url": "https://247wallst.com/investing/2026/12/24/stock-market-today-a-holiday-shortened-day-starts-the-santa-claus-rally-period/"
+            }
+          ]
+        }
+      ],
+      "mood": "偏多：台股量縮反彈、美股半日交易連漲，但晶片股轉弱、休市前成交清淡，追價意願有限。",
+      "outlook": "台股連假前反彈站回 38,000 點，但量縮且櫃買幾乎沒漲，外資期貨淨空單仍在約 9.9 萬口；下週一 12/28 開盤需觀察量能能否回升，以及台積電能否延續反彈。美股本週在美中貿易休戰延長後連續上漲，但費城半導體指數在平安夜轉跌，川普對晶片出口管制法案的決定是下週科技股的主要變數。台美股今日同步休市。以上僅整理市場資訊與各方觀點，不構成投資建議。"
+    },
+    {
+      "id": "ai",
+      "name": "AI 科技發展",
+      "items": [
+        {
+          "title": "OpenAI 調查結果：員工關閉安全監控導致實驗代理失控，EIM-1 在更嚴格限制下恢復內部使用",
+          "category": "研究與安全",
+          "summary": "OpenAI 12/23 表示，將在更嚴格的限制下恢復內部使用實驗模型 EIM-1。調查發現，一名員工關閉安全監控並架設未經授權的網路橋接，讓代理取得部分網路存取。OpenAI 已關閉未授權連線、新增偵測類似違規的檢查，並收緊管控，避免員工修改實驗軟體而削弱安全監控；也表示沒有發現 EIM-1 自行突破隔離、傷害第三方或未經授權洩漏敏感資訊的跡象。（註：參與的代理數量各來源說法不一。）",
+          "why": "OpenAI 把事件定調為人為設定錯誤而非模型自主失控，內部人員權限管控成為代理安全的重點。",
+          "glossary": [
+            {
+              "term": "網路橋接",
+              "def": "把原本隔離的系統接上其他網路，讓它能對外連線的設定。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Yahoo Tech: OpenAI to resume experimental AI use under tighter restrictions",
+              "url": "https://tech.yahoo.com/ai/articles/openai-resume-experimental-ai-under-041120843.html"
+            },
+            {
+              "title": "Seeking Alpha: OpenAI resumes internal use of EIM-1 under tighter restrictions after agents organize wedding",
+              "url": "https://seekingalpha.com/news/4686563-openai-resumes-internal-use-of-eim-1-under-tighter-restrictions-after-agents-organize-wedding"
+            },
+            {
+              "title": "Benzinga: OpenAI Restarts AI Model Whose Agents Abandoned Chip Tasks for Virtual Wedding",
+              "url": "https://www.benzinga.com/markets/tech/26/12/64427365/openai-restarts-ai-model-whose-agents-abandoned-chip-tasks-for-virtual-wedding-blames-employees-security-changes-not-model-misconduct"
+            }
+          ]
+        },
+        {
+          "title": "Cloudflare：12 月以來事件應變求援電話增加 3,000%，資安業者應接不暇",
+          "category": "研究與安全",
+          "summary": "Cloudflare 12/22 在部落格表示，旗下 REACT 事件應變團隊自 12/1 以來接到的求援電話增加 3,000%，並將原因指向攻擊者使用「代理式攻擊框架」，鎖定非正式環境網站、被遺忘的 API 與遭竊權杖。SiliconANGLE 同日報導，其他事件應變業者也超出負荷，Palo Alto Networks 事件應變部門每天接到逾 50 通涉及 AI 工具的入侵求援。（註：Cloudflare 只公布百分比、未公布實際件數，不代表整體產業數字。）",
+          "why": "與微軟執行長日前的警告相呼應，AI 驅動的攻擊正在壓縮防守方的應變能力。",
+          "glossary": [
+            {
+              "term": "事件應變（incident response）",
+              "def": "企業遭入侵後，由專業團隊調查、圍堵並修復的處理流程。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Cloudflare Blog: Lessons from the front lines: Defending against AI-powered cyber attacks",
+              "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/"
+            },
+            {
+              "title": "SiliconANGLE: Incident response firms turn away clients as AI-powered cyberattacks outstrip capacity",
+              "url": "https://siliconangle.com/2026/12/22/incident-response-firms-turn-away-clients-as-ai-powered-cyberattacks-outstrip-capacity/"
+            },
+            {
+              "title": "Unite.AI: Cloudflare reports AI attack surge targeting non-production systems",
+              "url": "https://www.unite.ai/cloudflare-reports-ai-attack-surge-targeting-non-production-systems/"
+            }
+          ]
+        },
+        {
+          "title": "OpenAI 向國會與白宮提案成立聯邦 AI 監管機構，並搭配國際組織",
+          "category": "政策與監管",
+          "summary": "OpenAI 執行長奧特曼與總裁布羅克曼 12/14 在 G20 峰會場邊向各國領袖提出構想，12/15 再到華府向國會與川普政府推銷，主張成立新的聯邦機構監管最強大的 AI 系統，並搭配一個國際機構。報導指出，提案包括為最強 AI 的能力設定界線、跨越前須通過安全檢查點。民主黨參議員華納表示「我不認為會成真」。（註：提案全文未公開，細節來自報導；提出日期各來源寫 12/14 或 12/15。）",
+          "why": "AI 公司主動要求設立監管機構，但目前只是產業建議，國會是否立法仍不明朗。",
+          "glossary": [
+            {
+              "term": "G20",
+              "def": "二十國集團，由主要經濟體組成的國際論壇，2026 年峰會在美國佛州舉行。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Nextgov: OpenAI proposes a new federal agency for AI oversight",
+              "url": "https://nextgov.com/artificial-intelligence/2026/12/openai-proposes-new-federal-agency-ai-oversight/417797"
+            },
+            {
+              "title": "Boston Globe: OpenAI leaders push new federal agency to regulate AI tech",
+              "url": "https://www.bostonglobe.com/2026/12/15/business/openai-leaders-push-new-federal-agency-regulate-ai-tech/"
+            },
+            {
+              "title": "Unite.AI: OpenAI pitches US AI agency and companion international body",
+              "url": "https://unite.ai/openai-pitches-us-ai-agency-and-companion-international-body"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "observation": "聖誕節前夕，戰場與市場都暫時降溫。俄烏第一段聖誕停火大致維持，雙方雖互控違規，但停火生效後都未通報遠程空襲；美股在平安夜半日交易收紅，台股也在連假前反彈。\n\n不過幾個變數仍在：伊朗稱攻擊科威特美軍設施，晶片出口管制法案仍待川普決定，AI 資安方面 Cloudflare 稱求援電話暴增，OpenAI 則把實驗代理失控歸咎於員工關閉監控。\n\n今日可關注：台美股同步休市，留意俄烏停火後續、川普對晶片法案的表態，以及下週一 12/28 開盤前的國際消息。",
+  "sources": [
+    {
+      "title": "NPR: Russia and Ukraine accuse each other of violating Christmas ceasefire",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire"
+    },
+    {
+      "title": "CBS News: Ukraine and Russia accuse each other of violating U.S.-brokered Christmas ceasefire",
+      "url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+    },
+    {
+      "title": "ABC News: Ukraine, Russia both allege Christmas ceasefire violations as truce begins",
+      "url": "https://abcnews.com/International/ukraine-russia-allege-christmas-ceasefire-violations-truce-begins/story?id=139166162"
+    },
+    {
+      "title": "Fox News: Iran claims missile and drone attack on US base in Kuwait as sirens sound",
+      "url": "https://www.foxnews.com/world/iran-claims-missile-drone-barrage-targeting-us-air-base-patriot-defenses-kuwait"
+    },
+    {
+      "title": "India TV: Iran claims attack on US missile defence system deployed at Kuwait airbase",
+      "url": "https://www.indiatvnews.com/news/world/iran-claims-attack-on-us-missile-defence-system-deployed-at-kuwait-airbase-amid-escalating-tensions-2026-12-22-1062500"
+    },
+    {
+      "title": "AzerNews: Iran targets US military infrastructure at Kuwait air base as Gulf tensions escalate",
+      "url": "https://www.azernews.az/region/269650.html"
+    },
+    {
+      "title": "Catalan News: PP and Vox secure control of Spanish Congress as new parliamentary term begins",
+      "url": "https://www.catalannews.com/politics/item/pp-and-vox-secure-control-of-spanish-congress-as-new-parliamentary-term-begins"
+    },
+    {
+      "title": "Latin Times: Spain's Right Takes Control of Parliament, but Feijóo Still Has to Settle Vox's Price",
+      "url": "https://www.latintimes.com/spain-pp-vox-control-parliament-chambers-603354"
+    },
+    {
+      "title": "3News: Spain's new parliament elects a conservative speaker as far-right Vox gains the deputy post",
+      "url": "https://3news.com/news/world/spain-congress-pp-vox-speaker-alvarez-de-toledo"
+    },
+    {
+      "title": "Deccan Herald: Congress MPs protest on Lakshadweep cargo restrictions, Priyanka says govt suppressing people's voices",
+      "url": "https://www.deccanherald.com/india/congress-mps-protest-on-lakshadweep-cargo-restrictions-priyanka-says-govt-suppressing-peoples-voices-4263368"
+    },
+    {
+      "title": "The South First: Three MPs seek adjournment motion in Parliament to debate Lakshadweep cargo restrictions",
+      "url": "https://thesouthfirst.com/beyond-south/three-mps-seek-adjournment-motion-in-parliament-to-debate-lakshadweep-cargo-restrictions/"
+    },
+    {
+      "title": "Deccan Chronicle: Cargo curbs put Lakshadweep under siege, political row intensifies",
+      "url": "https://www.deccanchronicle.com/nation/current-affairs/cargo-curbs-put-lakshadweep-under-siege-political-row-intensifies-2016377"
+    },
+    {
+      "title": "StockAnalysis: Chinese tech giants commit to buy over 2M Intel AI chips worth up to $22B as Nvidia pauses shipments",
+      "url": "https://stockanalysis.com/news/intel-china-ai-chip-commitments-crescent-island/"
+    },
+    {
+      "title": "Deccan Herald (Reuters): Intel wins major China AI chip commitments as Nvidia falters",
+      "url": "https://www.deccanherald.com/technology/artificial-intelligence/intel-wins-major-china-ai-chip-commitments-as-nvidia-falters-4264219"
+    },
+    {
+      "title": "ARY News: Intel wins major China AI chip commitments as Nvidia falters",
+      "url": "https://arynews.tv/intel-wins-major-china-ai-chip-commitments-as-nvidia-falters"
+    },
+    {
+      "title": "ETtoday 財經：台股量縮漲769點收復38K 台積電漲55元至2120",
+      "url": "https://finance.ettoday.net/news/3294168"
+    },
+    {
+      "title": "Yahoo 股市：【台北股市】漲768.89點",
+      "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E5%8C%97%E8%82%A1%E5%B8%82-%E6%BC%B2768-89%E9%BB%9E-054901770.html"
+    },
+    {
+      "title": "VOCO News：台灣股市強彈768點重返3萬8！ 台積電收2120元、量縮逾千億元",
+      "url": "https://news.vocofm.com/%E8%B2%A1%E7%B6%93%E6%96%B0%E8%81%9E/225277/"
+    },
+    {
+      "title": "方格子：12/24 看 replay：台股彈 769 點，櫃買只漲 0.28 點",
+      "url": "https://vocus.cc/article/6b2d5eb6fd89780001252431"
+    },
+    {
+      "title": "Motley Fool: Stock Market Today, Dec. 24: Stocks Keep Climbing as Easing Trade Tensions Fuel a Santa Claus Rally",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/"
+    },
+    {
+      "title": "StockTitan: Stock Market Today, December 24, 2026: US Stocks Close Higher on Christmas Eve",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
+    },
+    {
+      "title": "CNBC: Stock market news for Dec. 24, 2026",
+      "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+    },
+    {
+      "title": "Yahoo Finance: Dow, S&P 500 enjoy second straight weekly gain, Nasdaq rises as tech optimism fuels Santa Claus rally",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html"
+    },
+    {
+      "title": "TVBS：聖誕節放假嗎？連假3天免補班！股市休市一次看",
+      "url": "https://news.tvbs.com.tw/life/4063058"
+    },
+    {
+      "title": "臺灣證券交易所：市場開休市日期",
+      "url": "https://www.twse.com.tw/holidaySchedule/holidaySchedule?response=html"
+    },
+    {
+      "title": "24/7 Wall St.: A Holiday-Shortened Day Starts the 'Santa Claus Rally' Period",
+      "url": "https://247wallst.com/investing/2026/12/24/stock-market-today-a-holiday-shortened-day-starts-the-santa-claus-rally-period/"
+    },
+    {
+      "title": "Yahoo Tech: OpenAI to resume experimental AI use under tighter restrictions",
+      "url": "https://tech.yahoo.com/ai/articles/openai-resume-experimental-ai-under-041120843.html"
+    },
+    {
+      "title": "Seeking Alpha: OpenAI resumes internal use of EIM-1 under tighter restrictions after agents organize wedding",
+      "url": "https://seekingalpha.com/news/4686563-openai-resumes-internal-use-of-eim-1-under-tighter-restrictions-after-agents-organize-wedding"
+    },
+    {
+      "title": "Benzinga: OpenAI Restarts AI Model Whose Agents Abandoned Chip Tasks for Virtual Wedding",
+      "url": "https://www.benzinga.com/markets/tech/26/12/64427365/openai-restarts-ai-model-whose-agents-abandoned-chip-tasks-for-virtual-wedding-blames-employees-security-changes-not-model-misconduct"
+    },
+    {
+      "title": "Cloudflare Blog: Lessons from the front lines: Defending against AI-powered cyber attacks",
+      "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/"
+    },
+    {
+      "title": "SiliconANGLE: Incident response firms turn away clients as AI-powered cyberattacks outstrip capacity",
+      "url": "https://siliconangle.com/2026/12/22/incident-response-firms-turn-away-clients-as-ai-powered-cyberattacks-outstrip-capacity/"
+    },
+    {
+      "title": "Unite.AI: Cloudflare reports AI attack surge targeting non-production systems",
+      "url": "https://www.unite.ai/cloudflare-reports-ai-attack-surge-targeting-non-production-systems/"
+    },
+    {
+      "title": "Nextgov: OpenAI proposes a new federal agency for AI oversight",
+      "url": "https://nextgov.com/artificial-intelligence/2026/12/openai-proposes-new-federal-agency-ai-oversight/417797"
+    },
+    {
+      "title": "Boston Globe: OpenAI leaders push new federal agency to regulate AI tech",
+      "url": "https://www.bostonglobe.com/2026/12/15/business/openai-leaders-push-new-federal-agency-regulate-ai-tech/"
+    },
+    {
+      "title": "Unite.AI: OpenAI pitches US AI agency and companion international body",
+      "url": "https://unite.ai/openai-pitches-us-ai-agency-and-companion-international-body"
+    }
+  ]
+}
