@@ -22,6 +22,78 @@
  },
  "days": [
   {
+   "date": "2026-12-26",
+   "title": "🌏 每日早報｜2026/12/26",
+   "items": [
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "俄烏聖誕停火大致維持但互控違規，烏方與歐洲要求延長，克宮稱未討論",
+     "anchor": "world-1"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "教宗良十四世聖誕文告：籲世界「醒來」，關注加薩、蘇丹、烏克蘭與 AI 挑戰",
+     "anchor": "world-2"
+    },
+    {
+     "section": "world",
+     "category": "台灣與亞太",
+     "title": "日本內閣通過 151.7 兆日圓 2027 年度預算案，創新高，新發國債壓在 39.5 兆",
+     "anchor": "world-3"
+    },
+    {
+     "section": "world",
+     "category": "台灣與亞太",
+     "title": "南韓數千名大學生遊行至國會，反對彈劾大法院院長",
+     "anchor": "world-4"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "肯亞反對派要求選委會撤換選舉科技標案，揚言 1 月抗議",
+     "anchor": "world-5"
+    },
+    {
+     "section": "markets",
+     "category": "台股",
+     "title": "本週看點：台股 12/28 恢復交易，12/31 為 2026 年最後交易日，1/4 開紅盤",
+     "anchor": "markets-1"
+    },
+    {
+     "section": "markets",
+     "category": "美股",
+     "title": "本週看點：美股 12/30 公布聯準會會議紀要，12/31 年度最後交易日",
+     "anchor": "markets-2"
+    },
+    {
+     "section": "markets",
+     "category": "產業與個股",
+     "title": "川普表態將簽署晶片出口管制法案，下週晶片股留意細節",
+     "anchor": "markets-3"
+    },
+    {
+     "section": "ai",
+     "category": "政策與監管",
+     "title": "川普：「不會否決」晶片出口管制法案，但細節由總統決定",
+     "anchor": "ai-1"
+    },
+    {
+     "section": "ai",
+     "category": "產業與投資",
+     "title": "SK 海力士將出資 100 億美元成立 AI 與半導體基金",
+     "anchor": "ai-2"
+    },
+    {
+     "section": "ai",
+     "category": "模型與產品",
+     "title": "DeepSeek 更新 V4.1-Flash-1214，強化長時程代理任務與電腦操作",
+     "anchor": "ai-3"
+    }
+   ]
+  },
+  {
    "date": "2026-12-25",
    "title": "🌏 每日早報｜2026/12/25",
    "items": [

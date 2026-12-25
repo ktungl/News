@@ -1,0 +1,452 @@
+{
+  "date": "2026-12-26",
+  "title": "🌏 每日早報｜2026/12/26",
+  "generated_at": "2026-12-26T07:30:00+08:00",
+  "sections": [
+    {
+      "id": "world",
+      "name": "國際新聞",
+      "items": [
+        {
+          "title": "俄烏聖誕停火大致維持但互控違規，烏方與歐洲要求延長，克宮稱未討論",
+          "category": "國際政治與地緣",
+          "summary": "美方斡旋的 48 小時聖誕停火預定 12/25（週五）深夜結束。俄國國防部稱烏軍 24 小時內違規 3,210 次，烏克蘭總參謀部則稱 24 小時內發生 101 次交戰並有俄軍無人機活動。克宮發言人佩斯科夫稱停火大致維持，並希望跨年與東正教聖誕兩段停火也能落實；NBC 報導烏克蘭與歐洲國家要求延長，但克宮表示未討論延長本次停火。川普稱停火是「邁向和平的重要一步」。（註：違規次數為雙方各自說法，未經獨立查證。）",
+          "why": "停火是否延長、後兩段停火能否如期上路，將檢驗美方斡旋的和談進程。",
+          "glossary": [
+            {
+              "term": "東正教聖誕節",
+              "def": "俄羅斯、烏克蘭等東正教會依儒略曆慶祝的聖誕節，在 1 月上旬。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "CBC: Russia, Ukraine swap accusations over Christmas ceasefire",
+              "url": "https://www.cbc.ca/news/world/russia-ukraine-ceasefire-christmas-9.7474828"
+            },
+            {
+              "title": "NBC News: Russia-Ukraine Christmas truce ends despite requests for an extension",
+              "url": "https://www.nbcnews.com/world/ukraine/ukraine-russia-christmas-truce-holds-no-sign-extension-rcna616385"
+            },
+            {
+              "title": "Al Jazeera: Russia says ceasefire holding as both sides report thousands of violations",
+              "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations"
+            }
+          ]
+        },
+        {
+          "title": "教宗良十四世聖誕文告：籲世界「醒來」，關注加薩、蘇丹、烏克蘭與 AI 挑戰",
+          "category": "國際政治與地緣",
+          "summary": "教宗良十四世 12/25 中午在聖伯多祿大殿中央陽台發表聖誕「致羅馬城與全世界」文告並降福。他引用聖奧斯定的聖誕講道，稱耶穌誕生是給「迷失方向」世界的警醒，在戰爭與人工智慧帶來的挑戰中，呼籲「良知的覺醒」；並為加薩、蘇丹與烏克蘭衝突中的平民、特別是兒童祈禱。約 2.5 萬名信眾聚集在聖伯多祿廣場，教宗以 10 種語言致聖誕祝福。",
+          "why": "教宗把 AI 與戰爭並列為需要回應的時代挑戰。",
+          "glossary": [
+            {
+              "term": "致羅馬城與全世界（Urbi et Orbi）",
+              "def": "教宗在聖誕節與復活節等場合發表的文告與降福。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Vatican: \"Urbi et Orbi\" Blessing - Christmas 2026",
+              "url": "https://www.vatican.va/content/leo-xiv/en/messages/urbi/documents/20261225-urbi-et-orbi-natale.html"
+            },
+            {
+              "title": "NPR: Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+              "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message"
+            },
+            {
+              "title": "France 24: Pope prays for an end to the 'darkness of humanity' in traditional Urbi et Orbi blessing",
+              "url": "https://www.france24.com/en/europe/20261225-pope-leo-prays-for-peace-as-world-celebrates-christmas"
+            },
+            {
+              "title": "America Magazine: On Christmas Day, Pope Leo says birth of Jesus is a 'wake-up call' amid Artificial Intelligence threats",
+              "url": "https://www.americamagazine.org/news/2026/12/25/christmas-pope-leo-jesus-urbi-et-orbi-artificial-intelligence/"
+            }
+          ]
+        },
+        {
+          "title": "日本內閣通過 151.7 兆日圓 2027 年度預算案，創新高，新發國債壓在 39.5 兆",
+          "category": "台灣與亞太",
+          "summary": "日本內閣 12/25 通過 2027 年度一般會計預算案，總額約 151.7 兆日圓，比 2026 年度當初預算多約 24%，連續第三年創新高。新發國債上限 39.5 兆日圓，接近首相高市早苗承諾的約 40 兆日圓；稅收預估 99.8 兆日圓。國債費用創新高至 34.7 兆日圓，防衛費約 13.4 兆日圓。預算案仍須國會通過。（註：社會保障費用各來源數字略有出入；有分析指出編列方式改變也是規模擴大的原因之一。）",
+          "why": "利率上升使國債利息負擔增加，市場關注日本財政能否在擴大支出下維持紀律。",
+          "glossary": [
+            {
+              "term": "一般會計",
+              "def": "日本政府主要的預算帳戶，涵蓋社會保障、國防、公共事業與國債費用等。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "The Japan Times: Cabinet approves record ¥151.7 trillion budget",
+              "url": "https://www.japantimes.co.jp/business/2026/12/25/economy/fiscal-2027-draft-budget/"
+            },
+            {
+              "title": "Yahoo Finance: Japan's cabinet approves record budget, raising sustainability questions",
+              "url": "https://finance.yahoo.com/economy/policy/articles/japans-cabinet-approves-record-budget-001938899.html"
+            },
+            {
+              "title": "Free Malaysia Today: Japan govt approves record budget request for fiscal 2027",
+              "url": "https://www.freemalaysiatoday.com/category/business/2026/12/25/japan-govt-approves-record-budget-request-for-fiscal-2027"
+            }
+          ]
+        },
+        {
+          "title": "南韓數千名大學生遊行至國會，反對彈劾大法院院長",
+          "category": "台灣與亞太",
+          "summary": "南韓大學生 12/23 從首爾新村一帶遊行至國會，反對執政黨推動彈劾大法院院長曹喜大，主張此舉威脅司法獨立與權力分立，高中生與長者也加入。主辦方稱逾 5,000 人參加，《韓國時報》則報導逾 8,500 人。高麗大學學生會表決反對彈劾的決議案，獲投票的 2,201 名學生中 98.4% 支持；也有學生支持彈劾，校內反彈劾海報遭破壞。國會 12/10 通過彈劾案，曹喜大停職，案件交由憲法法院審理。（註：參加人數各來源不一。）",
+          "why": "反彈劾聲浪從校園擴散到街頭，憲法法院的審理結果將決定曹喜大去留。",
+          "glossary": [
+            {
+              "term": "憲法法院",
+              "def": "南韓審理彈劾案的機關，決定被彈劾官員是否罷免。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "ABC News (AP): South Korean students protest ruling party push to oust Supreme Court chief justice",
+              "url": "https://abcnews.com/International/wireStory/thousands-south-korean-students-protest-ruling-party-push-139143442"
+            },
+            {
+              "title": "Korea Times: Neither leftist nor rightist: 8,500 students march to Assembly over chief justice's impeachment",
+              "url": "https://www.koreatimes.co.kr/southkorea/politics/20261223/neither-leftist-nor-rightist-8500-students-march-to-assembly-over-chief-justices-impeachment"
+            },
+            {
+              "title": "Anadolu Agency: Thousands protest chief justice's impeachment in South Korea",
+              "url": "https://aa.com.tr/en/asia-pacific/thousands-protest-chief-justice-s-impeachment-in-south-korea/4169073"
+            }
+          ]
+        },
+        {
+          "title": "肯亞反對派要求選委會撤換選舉科技標案，揚言 1 月抗議",
+          "category": "國際政治與地緣",
+          "summary": "肯亞前副總統加查瓜向獨立選舉與選區劃分委員會（IEBC）提出三項要求，包括撤回由南韓業者 Miru Systems 承包的 2027 年大選科技標案、稽核選民名冊，並揚言 1 月發動抗議。IEBC 11/30 發出決標意向給 Miru Systems；加查瓜稱規格是為該公司量身打造，但公共採購行政審查委員會認定標案要求未偏袒 Miru Systems，只指出條款不夠清楚。加查瓜表示歡迎與 IEBC 對話，反對派預定 1/5 開會，1/12 與選委會會面。（註：標案遭操縱的指控未經證實。）",
+          "why": "選舉科技爭議若未化解，可能讓 2027 年大選結果的公信力受到質疑。",
+          "glossary": [
+            {
+              "term": "IEBC",
+              "def": "肯亞獨立選舉與選區劃分委員會，負責辦理全國選舉。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Monitor: Gachagua sets three demands for IEBC, warns of January protests",
+              "url": "https://www.monitor.co.ug/kenya/news/politics/gachagua-sets-three-demands-for-iebc-warns-of-january-protests-11255344"
+            },
+            {
+              "title": "Capital FM: Gachagua tasks Babu, Sifuna with mobilising numbers for January IEBC protests",
+              "url": "https://capitalfm.africa/gachagua-tasks-babu-sifuna-with-mobilising-numbers-for-january-iebc-protests/"
+            },
+            {
+              "title": "Citizen Digital: Gachagua welcomes dialogue with IEBC amid protest plans",
+              "url": "https://citizen.digital/article/gachagua-welcomes-dialogue-with-iebc-amid-protest-plans-n396133"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "股市觀察（美股・台股）",
+      "items": [
+        {
+          "title": "本週看點：台股 12/28 恢復交易，12/31 為 2026 年最後交易日，1/4 開紅盤",
+          "category": "台股",
+          "summary": "今天是週六，台股昨天（12/25）因行憲紀念日休市，上週最後交易日 12/24 收 38,040.02 點。12/28（週一）恢復交易，12/31（週四）為 2026 年最後一個交易日；1/1 元旦適逢週五，連同週末休市三天，2027 年 1/4（週一）開紅盤。12/31 只是國曆年度最後交易日，並非農曆年前的封關。",
+          "why": "年底只剩四個交易日，台股能否守住 38,000 點，是 2026 年收官的觀察重點。",
+          "glossary": [
+            {
+              "term": "開紅盤",
+              "def": "新年度第一個交易日，市場習慣以此觀察年初氣氛。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "風傳媒：2026股市封關日》台股何時休市、2027開紅盤時間一次看",
+              "url": "https://www.storm.mg/article/11192852"
+            },
+            {
+              "title": "臺灣證券交易所：市場開休市日期",
+              "url": "https://www.twse.com.tw/holidaySchedule/holidaySchedule?response=html"
+            },
+            {
+              "title": "TVBS：聖誕節放假嗎？連假3天免補班！股市休市一次看",
+              "url": "https://news.tvbs.com.tw/life/4063058"
+            }
+          ]
+        },
+        {
+          "title": "本週看點：美股 12/30 公布聯準會會議紀要，12/31 年度最後交易日",
+          "category": "美股",
+          "summary": "美股昨天（12/25）因聖誕節休市，12/28（週一）恢復交易。聯準會 12/30（週三）美東時間下午 2 點公布 12/8 至 12/9 會議紀要，該次會議決議升息；市場關注紀要中對 2027 年升息次數的分歧。財政部 12/28 標售 690 億美元 2 年期與 700 億美元 5 年期公債、12/29 標售 440 億美元 7 年期公債；12/31（週四）公布初領失業金人數，1/1 元旦休市。報導指出假期週成交量可能偏低。",
+          "why": "紀要對 2027 年升息節奏的討論，是年底前市場關注的主要數據。",
+          "glossary": [
+            {
+              "term": "會議紀要（FOMC minutes）",
+              "def": "聯準會在利率會議約三週後公布的會議討論紀錄。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Schaeffer's: The Week Ahead: Fed Minutes Highlight New Year's Week",
+              "url": "https://www.schaeffersresearch.com/content/news/2026/12/23/the-week-ahead-fed-minutes-highlight-new-years-week"
+            },
+            {
+              "title": "Kitco (Reuters): Wall St Week Ahead - Investors eye Fed minutes to close out volatile US stocks year",
+              "url": "http://www.kitco.com/news/off-the-wire/2026-12-24/wall-st-week-ahead-investors-eye-fed-minutes-close-out-volatile-us"
+            },
+            {
+              "title": "Kalkine: What does the week ahead hold after Christmas with USD 183 billion of Treasury auctions and Fed minutes?",
+              "url": "https://kalkine.com/news/general-news/what-does-the-week-ahead-hold-after-christmas-with-usd-183-billion-of-treasury-auctions-and-fed-minutes"
+            }
+          ]
+        },
+        {
+          "title": "川普表態將簽署晶片出口管制法案，下週晶片股留意細節",
+          "category": "產業與個股",
+          "summary": "川普 12/24 透過電話告訴 NBC，晶片出口管制法案「可能造成很多問題，但我會簽」、「不會否決」，但也說「很多細節由總統決定」，並表示簽署前會先讀過法案。法案在參眾兩院一致通過，將限制先進 AI 晶片出口，並加強國會對商務部許可決定的監督。費城半導體指數在平安夜下跌 0.90%，下週一 12/28 是川普表態後美股首個交易日。（法案內容見 AI 科技發展。）",
+          "why": "法案落實方式攸關晶片業者對中國的銷售，是年底晶片股的主要變數。",
+          "glossary": [
+            {
+              "term": "出口許可",
+              "def": "企業出口受管制產品前須取得的政府核准。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Axios: Trump says he will sign bill cracking down on chip exports",
+              "url": "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia"
+            },
+            {
+              "title": "ABC News: Trump says he'll sign chip export control bill that Congress passed unanimously",
+              "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009"
+            },
+            {
+              "title": "The Hill: Trump says he'll sign chip export bill, but 'details' are up to him",
+              "url": "https://thehill.com/homenews/administration/6301918-trump-chip-export-controls-signature-details/"
+            }
+          ]
+        }
+      ],
+      "mood": "觀望：台美股都已休市，年底假期成交量偏低，市場等待聯準會紀要與晶片法案細節。",
+      "outlook": "台股下週只剩四個交易日，12/24 量縮反彈至 38,040 點後，需觀察 12/28 開盤量能能否回升，以及台積電能否延續漲勢。美股下週焦點是 12/30 的聯準會會議紀要，市場想從中判斷 2027 年升息的節奏；川普表態將簽署晶片出口管制法案，但強調細節由總統決定，晶片股可能隨後續說法波動。以上僅整理市場資訊與各方觀點，不構成投資建議。"
+    },
+    {
+      "id": "ai",
+      "name": "AI 科技發展",
+      "items": [
+        {
+          "title": "川普：「不會否決」晶片出口管制法案，但細節由總統決定",
+          "category": "政策與監管",
+          "summary": "川普 12/24 表示將簽署國會一致通過的晶片出口管制法案，稱「我不會否決」，但也說法案「可能造成很多問題」，並強調「很多細節由總統決定」。法案將對先進 AI 晶片出口設下新限制，並加強國會對商務部出口許可的監督。報導指出，簽署後非頂尖晶片仍可能賣到中國；中國已揚言反制，川普也曾警告法案可能引發全面貿易戰。（註：截至 12/25 尚無簽署的報導。）",
+          "why": "川普從不置可否轉為表態簽署，但保留執行彈性，實際管制力道要看行政部門如何落實。",
+          "glossary": [
+            {
+              "term": "否決權",
+              "def": "美國總統拒絕簽署國會通過之法案的權力。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Axios: Trump says he will sign bill cracking down on chip exports",
+              "url": "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia"
+            },
+            {
+              "title": "ABC News: Trump says he'll sign chip export control bill that Congress passed unanimously",
+              "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009"
+            },
+            {
+              "title": "The Hill: Trump says he'll sign chip export bill, but 'details' are up to him",
+              "url": "https://thehill.com/homenews/administration/6301918-trump-chip-export-controls-signature-details/"
+            },
+            {
+              "title": "UPI: Trump says he will sign AI chip export control bill into law",
+              "url": "https://www.upi.com/Top_News/US/2026/12/24/trump-will-sign-export-control-bill/7491798143013"
+            }
+          ]
+        },
+        {
+          "title": "SK 海力士將出資 100 億美元成立 AI 與半導體基金",
+          "category": "產業與投資",
+          "summary": "韓聯社與《韓國時報》報導，SK 海力士 12/24 依監管申報宣布，將以現金出資 100 億美元設立「AI 與半導體」基金，投資期間為未來一年，透過成立外部基金間接投資。《先驅經濟》以韓元計為 13 兆韓元。這與 SK 海力士 1 月宣布、後來成立為 Hyaico 的美國 AI 投資子公司是不同的投資工具。（註：Newsquawk 稱基金將於 2027 年投資，與一年投資期的說法在時間上不完全一致。）",
+          "why": "記憶體大廠把資金投入 AI 與半導體投資，資金去向值得追蹤。",
+          "glossary": [
+            {
+              "term": "外部基金",
+              "def": "由企業出資、但另設基金來對外投資，而非由公司直接持有標的。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Korea Times: SK hynix to invest $10 bil. in AI semiconductor fund",
+              "url": "https://www.koreatimes.co.kr/business/20261224/sk-hynix-to-invest-10-bil-in-ai-semiconductor-fund"
+            },
+            {
+              "title": "Herald Corp: SK hynix AI and semiconductor fund",
+              "url": "https://mbiz.heraldcorp.com/article/10979184"
+            },
+            {
+              "title": "Newsquawk: SK Hynix is to invest USD 10bln in an AI chip fund",
+              "url": "https://www.newsquawk.com/headlines/sk-hynix-000660-ks-is-to-invest-usd-10bln-in-an-ai-chip-fund-in-2027-with-the-fund-to-be-meant-for-external-investments"
+            }
+          ]
+        },
+        {
+          "title": "DeepSeek 更新 V4.1-Flash-1214，強化長時程代理任務與電腦操作",
+          "category": "模型與產品",
+          "summary": "DeepSeek 12/14 發布 V4.1-Flash 的中期更新版 1214，強化長時間自主操作電腦的能力，並新增平行呼叫工具以減少往返次數；已在網頁、App 與 API 上線，價格與 API 呼叫方式不變。TechNode 報導，這次更新以輝達 GPU 與華為昇騰 950DT 晶片聯合訓練。（註：是否同步釋出開放權重，各來源說法矛盾，尚待確認。）",
+          "why": "中國模型改用國產晶片參與訓練，與美國收緊晶片出口的趨勢相互呼應。",
+          "glossary": [
+            {
+              "term": "平行工具呼叫",
+              "def": "模型一次同時呼叫多個外部工具，而非逐一等待結果。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "TechNode: DeepSeek updates V4.1-Flash, trained jointly on Nvidia and Huawei Ascend chips",
+              "url": "https://technode.com/2026/12/15/deepseek-updates-v4-1-flash-trained-jointly-on-nvidia-and-huawei-ascend-chips"
+            },
+            {
+              "title": "TestingCatalog: DeepSeek releases V4.1-Flash-1214 with better computer use",
+              "url": "https://www.testingcatalog.com/deepseek-releases-v4-1-flash-1214-with-better-computer-use/"
+            },
+            {
+              "title": "Crypto Briefing: DeepSeek updates V4.1-Flash-1214 model for long-horizon agent tasks",
+              "url": "https://cryptobriefing.com/deepseek-v4-1-flash-1214-agent-update/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "observation": "聖誕假期間，外交與市場都進入短暫的停頓。俄烏聖誕停火大致維持，但烏方與歐洲要求延長、克宮稱未討論；教宗在聖誕文告中把戰爭與 AI 並列為需要「良知覺醒」的時代挑戰。\n\n亞洲方面，日本通過創新高的預算案，南韓學生上街反對彈劾大法院院長；AI 與晶片方面，川普表態將簽署晶片出口法案，SK 海力士則宣布 100 億美元基金。\n\n今日可關注：停火結束後前線是否恢復遠程空襲、川普簽署法案的時間，以及下週 12/30 的聯準會會議紀要。",
+  "sources": [
+    {
+      "title": "CBC: Russia, Ukraine swap accusations over Christmas ceasefire",
+      "url": "https://www.cbc.ca/news/world/russia-ukraine-ceasefire-christmas-9.7474828"
+    },
+    {
+      "title": "NBC News: Russia-Ukraine Christmas truce ends despite requests for an extension",
+      "url": "https://www.nbcnews.com/world/ukraine/ukraine-russia-christmas-truce-holds-no-sign-extension-rcna616385"
+    },
+    {
+      "title": "Al Jazeera: Russia says ceasefire holding as both sides report thousands of violations",
+      "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations"
+    },
+    {
+      "title": "Vatican: \"Urbi et Orbi\" Blessing - Christmas 2026",
+      "url": "https://www.vatican.va/content/leo-xiv/en/messages/urbi/documents/20261225-urbi-et-orbi-natale.html"
+    },
+    {
+      "title": "NPR: Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+      "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message"
+    },
+    {
+      "title": "France 24: Pope prays for an end to the 'darkness of humanity' in traditional Urbi et Orbi blessing",
+      "url": "https://www.france24.com/en/europe/20261225-pope-leo-prays-for-peace-as-world-celebrates-christmas"
+    },
+    {
+      "title": "America Magazine: On Christmas Day, Pope Leo says birth of Jesus is a 'wake-up call' amid Artificial Intelligence threats",
+      "url": "https://www.americamagazine.org/news/2026/12/25/christmas-pope-leo-jesus-urbi-et-orbi-artificial-intelligence/"
+    },
+    {
+      "title": "The Japan Times: Cabinet approves record ¥151.7 trillion budget",
+      "url": "https://www.japantimes.co.jp/business/2026/12/25/economy/fiscal-2027-draft-budget/"
+    },
+    {
+      "title": "Yahoo Finance: Japan's cabinet approves record budget, raising sustainability questions",
+      "url": "https://finance.yahoo.com/economy/policy/articles/japans-cabinet-approves-record-budget-001938899.html"
+    },
+    {
+      "title": "Free Malaysia Today: Japan govt approves record budget request for fiscal 2027",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/25/japan-govt-approves-record-budget-request-for-fiscal-2027"
+    },
+    {
+      "title": "ABC News (AP): South Korean students protest ruling party push to oust Supreme Court chief justice",
+      "url": "https://abcnews.com/International/wireStory/thousands-south-korean-students-protest-ruling-party-push-139143442"
+    },
+    {
+      "title": "Korea Times: Neither leftist nor rightist: 8,500 students march to Assembly over chief justice's impeachment",
+      "url": "https://www.koreatimes.co.kr/southkorea/politics/20261223/neither-leftist-nor-rightist-8500-students-march-to-assembly-over-chief-justices-impeachment"
+    },
+    {
+      "title": "Anadolu Agency: Thousands protest chief justice's impeachment in South Korea",
+      "url": "https://aa.com.tr/en/asia-pacific/thousands-protest-chief-justice-s-impeachment-in-south-korea/4169073"
+    },
+    {
+      "title": "Monitor: Gachagua sets three demands for IEBC, warns of January protests",
+      "url": "https://www.monitor.co.ug/kenya/news/politics/gachagua-sets-three-demands-for-iebc-warns-of-january-protests-11255344"
+    },
+    {
+      "title": "Capital FM: Gachagua tasks Babu, Sifuna with mobilising numbers for January IEBC protests",
+      "url": "https://capitalfm.africa/gachagua-tasks-babu-sifuna-with-mobilising-numbers-for-january-iebc-protests/"
+    },
+    {
+      "title": "Citizen Digital: Gachagua welcomes dialogue with IEBC amid protest plans",
+      "url": "https://citizen.digital/article/gachagua-welcomes-dialogue-with-iebc-amid-protest-plans-n396133"
+    },
+    {
+      "title": "風傳媒：2026股市封關日》台股何時休市、2027開紅盤時間一次看",
+      "url": "https://www.storm.mg/article/11192852"
+    },
+    {
+      "title": "臺灣證券交易所：市場開休市日期",
+      "url": "https://www.twse.com.tw/holidaySchedule/holidaySchedule?response=html"
+    },
+    {
+      "title": "TVBS：聖誕節放假嗎？連假3天免補班！股市休市一次看",
+      "url": "https://news.tvbs.com.tw/life/4063058"
+    },
+    {
+      "title": "Schaeffer's: The Week Ahead: Fed Minutes Highlight New Year's Week",
+      "url": "https://www.schaeffersresearch.com/content/news/2026/12/23/the-week-ahead-fed-minutes-highlight-new-years-week"
+    },
+    {
+      "title": "Kitco (Reuters): Wall St Week Ahead - Investors eye Fed minutes to close out volatile US stocks year",
+      "url": "http://www.kitco.com/news/off-the-wire/2026-12-24/wall-st-week-ahead-investors-eye-fed-minutes-close-out-volatile-us"
+    },
+    {
+      "title": "Kalkine: What does the week ahead hold after Christmas with USD 183 billion of Treasury auctions and Fed minutes?",
+      "url": "https://kalkine.com/news/general-news/what-does-the-week-ahead-hold-after-christmas-with-usd-183-billion-of-treasury-auctions-and-fed-minutes"
+    },
+    {
+      "title": "Axios: Trump says he will sign bill cracking down on chip exports",
+      "url": "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia"
+    },
+    {
+      "title": "ABC News: Trump says he'll sign chip export control bill that Congress passed unanimously",
+      "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009"
+    },
+    {
+      "title": "The Hill: Trump says he'll sign chip export bill, but 'details' are up to him",
+      "url": "https://thehill.com/homenews/administration/6301918-trump-chip-export-controls-signature-details/"
+    },
+    {
+      "title": "UPI: Trump says he will sign AI chip export control bill into law",
+      "url": "https://www.upi.com/Top_News/US/2026/12/24/trump-will-sign-export-control-bill/7491798143013"
+    },
+    {
+      "title": "Korea Times: SK hynix to invest $10 bil. in AI semiconductor fund",
+      "url": "https://www.koreatimes.co.kr/business/20261224/sk-hynix-to-invest-10-bil-in-ai-semiconductor-fund"
+    },
+    {
+      "title": "Herald Corp: SK hynix AI and semiconductor fund",
+      "url": "https://mbiz.heraldcorp.com/article/10979184"
+    },
+    {
+      "title": "Newsquawk: SK Hynix is to invest USD 10bln in an AI chip fund",
+      "url": "https://www.newsquawk.com/headlines/sk-hynix-000660-ks-is-to-invest-usd-10bln-in-an-ai-chip-fund-in-2027-with-the-fund-to-be-meant-for-external-investments"
+    },
+    {
+      "title": "TechNode: DeepSeek updates V4.1-Flash, trained jointly on Nvidia and Huawei Ascend chips",
+      "url": "https://technode.com/2026/12/15/deepseek-updates-v4-1-flash-trained-jointly-on-nvidia-and-huawei-ascend-chips"
+    },
+    {
+      "title": "TestingCatalog: DeepSeek releases V4.1-Flash-1214 with better computer use",
+      "url": "https://www.testingcatalog.com/deepseek-releases-v4-1-flash-1214-with-better-computer-use/"
+    },
+    {
+      "title": "Crypto Briefing: DeepSeek updates V4.1-Flash-1214 model for long-horizon agent tasks",
+      "url": "https://cryptobriefing.com/deepseek-v4-1-flash-1214-agent-update/"
+    }
+  ]
+}
