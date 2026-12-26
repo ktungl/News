@@ -22,6 +22,78 @@
  },
  "days": [
   {
+   "date": "2026-12-27",
+   "title": "🌏 每日早報｜2026/12/27",
+   "items": [
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "聖誕停火結束一小時後，俄軍飛彈襲擊基輔，多地傳出死傷",
+     "anchor": "world-1"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "美軍艦艇現身古巴北岸外海，川普稱數週內決定是否對古巴動武",
+     "anchor": "world-2"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "博科聖地襲擊查德軍隊，56 名士兵死亡、145 人受傷",
+     "anchor": "world-3"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "黎巴嫩真主黨支持者封鎖機場道路，貝魯特機場暫停週日上午航班",
+     "anchor": "world-4"
+    },
+    {
+     "section": "world",
+     "category": "台灣與亞太",
+     "title": "孟加拉前總理哈希娜陣營稱她 12/28 將從陸路返國，邊境與機場加強維安",
+     "anchor": "world-5"
+    },
+    {
+     "section": "markets",
+     "category": "台股",
+     "title": "今日看點：台股明天恢復交易，連休三天後先看量能與外資期貨",
+     "anchor": "markets-1"
+    },
+    {
+     "section": "markets",
+     "category": "美股",
+     "title": "本週看點：美股 12/30 公布聯準會紀要，1/1 休市",
+     "anchor": "markets-2"
+    },
+    {
+     "section": "markets",
+     "category": "產業與個股",
+     "title": "晶片出口管制法案仍待川普簽署，中國揚言反制",
+     "anchor": "markets-3"
+    },
+    {
+     "section": "ai",
+     "category": "政策與監管",
+     "title": "荷蘭法院暫時禁止 Meta 在荷蘭銷售相機智慧眼鏡，也不得用錄影訓練 AI",
+     "anchor": "ai-1"
+    },
+    {
+     "section": "ai",
+     "category": "研究與安全",
+     "title": "Google DeepMind 推出安全監督代理，在 AI 代理執行動作前先把關",
+     "anchor": "ai-2"
+    },
+    {
+     "section": "ai",
+     "category": "研究與安全",
+     "title": "Google DeepMind 開源 CellGemma，預測細胞對藥物的反應",
+     "anchor": "ai-3"
+    }
+   ]
+  },
+  {
    "date": "2026-12-26",
    "title": "🌏 每日早報｜2026/12/26",
    "items": [
