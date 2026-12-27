@@ -22,6 +22,78 @@
  },
  "days": [
   {
+   "date": "2026-12-28",
+   "title": "🌏 每日早報｜2026/12/28",
+   "items": [
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "停火結束後俄軍大規模攻擊，烏克蘭指俄方用北韓飛彈打基輔電廠；烏方稱首次只用自製飛彈打俄國工廠",
+     "anchor": "world-1"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "以色列空襲貝魯特南郊，擊殺真主黨參謀長；真主黨暫停機場靜坐",
+     "anchor": "world-2"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "塞爾維亞總統大選：學運支持的化學教授薩伊契奇初步大勝",
+     "anchor": "world-3"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "海地選委會公布 2027 年總統候選人初步名單，前總統馬泰利等 14 人未列入",
+     "anchor": "world-4"
+    },
+    {
+     "section": "world",
+     "category": "ESG／氣候與歐盟法規",
+     "title": "剛果首都金夏沙連日暴雨成災，至少 115 人死亡",
+     "anchor": "world-5"
+    },
+    {
+     "section": "markets",
+     "category": "台股",
+     "title": "今日看點：台股連休三天後今天恢復交易，本週只有四個交易日",
+     "anchor": "markets-1"
+    },
+    {
+     "section": "markets",
+     "category": "美股",
+     "title": "本週看點：美股今晚恢復交易，12/30 公布聯準會紀要",
+     "anchor": "markets-2"
+    },
+    {
+     "section": "markets",
+     "category": "產業與個股",
+     "title": "晶片法案仍待簽署，中國傳考慮稀土反制，晶片與設備股留意",
+     "anchor": "markets-3"
+    },
+    {
+     "section": "ai",
+     "category": "晶片與算力",
+     "title": "路透：中國考慮擴大稀土出口管制，反制美國晶片出口法案",
+     "anchor": "ai-1"
+    },
+    {
+     "section": "ai",
+     "category": "產業與投資",
+     "title": "彭博：軟銀暫緩 SB Energy 上市計畫，牽動 OpenAI 俄亥俄資料中心資金",
+     "anchor": "ai-2"
+    },
+    {
+     "section": "ai",
+     "category": "產業與投資",
+     "title": "英國《金融時報》：亞馬遜與 OpenAI、Meta 洽談讓 AI 購物代理接入商店",
+     "anchor": "ai-3"
+    }
+   ]
+  },
+  {
    "date": "2026-12-27",
    "title": "🌏 每日早報｜2026/12/27",
    "items": [
