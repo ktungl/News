@@ -22,6 +22,78 @@
  },
  "days": [
   {
+   "date": "2026-12-29",
+   "title": "🌏 每日早報｜2026/12/29",
+   "items": [
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "美軍空襲古巴哈瓦那軍事設施，古巴宣布與美國斷交",
+     "anchor": "world-1"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "伊朗稱荷莫茲海峽以東再有三艘油輪觸雷起火，海事中心稱未獲證實",
+     "anchor": "world-2"
+    },
+    {
+     "section": "world",
+     "category": "台灣與亞太",
+     "title": "泰國最高法院以 2024 年選舉舞弊案，暫停 25 名參議員職務",
+     "anchor": "world-3"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "以色列前總理納坦雅胡號召反政府集會爆發暴力，警方逮捕 100 人",
+     "anchor": "world-4"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "芬蘭總統：12/23 擊落的不明物體極可能是俄國武裝巡弋飛彈",
+     "anchor": "world-5"
+    },
+    {
+     "section": "markets",
+     "category": "台股",
+     "title": "台股連假後開低、盤中一度重挫 832 點，終場跌 170 點失守 38,000 點，台積電平盤",
+     "anchor": "markets-1"
+    },
+    {
+     "section": "markets",
+     "category": "美股",
+     "title": "美股小跌：美軍空襲古巴、晶片法案將生效拖累科技股，那斯達克跌 0.4%",
+     "anchor": "markets-2"
+    },
+    {
+     "section": "markets",
+     "category": "美股",
+     "title": "本週看點：12/30 聯準會紀要、12/31 台美股年度最後交易日",
+     "anchor": "markets-3"
+    },
+    {
+     "section": "ai",
+     "category": "政策與監管",
+     "title": "川普改口不簽晶片出口管制法案，但不否決，法案將於 1/1 生效",
+     "anchor": "ai-1"
+    },
+    {
+     "section": "ai",
+     "category": "晶片與算力",
+     "title": "晶片股因出口管制法案將生效走低，美光、英特爾、輝達、AMD 盤前跌逾 2%",
+     "anchor": "ai-2"
+    },
+    {
+     "section": "ai",
+     "category": "模型與產品",
+     "title": "Google 推出 Nano Banana 3 影像模型，可把圖片拆成可編輯圖層",
+     "anchor": "ai-3"
+    }
+   ]
+  },
+  {
    "date": "2026-12-28",
    "title": "🌏 每日早報｜2026/12/28",
    "items": [
