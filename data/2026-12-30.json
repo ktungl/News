@@ -1,0 +1,448 @@
+{
+  "date": "2026-12-30",
+  "title": "🌏 每日早報｜2026/12/30",
+  "generated_at": "2026-12-30T07:30:00+08:00",
+  "sections": [
+    {
+      "id": "world",
+      "name": "國際新聞",
+      "items": [
+        {
+          "title": "聯合國安理會就美軍空襲古巴召開緊急會議，秘書長稱違反國際法，美方辯護",
+          "category": "國際政治與地緣",
+          "summary": "聯合國安理會 12/29 應俄羅斯與中國要求，就美軍 12/28 空襲古巴召開緊急會議，墨西哥也提出請求。秘書長古特瑞斯稱空襲違反國際法，呼籲各方避免進一步軍事行動；常任理事國中的法國、中國與俄羅斯批評空襲，歐盟、英國與澳洲也表態譴責。美國駐聯合國大使華爾茲為空襲辯護，稱川普「盡了他的職責」、打擊目標是古巴的無人機與飛彈計畫。巴西與墨西哥抨擊空襲，哥倫比亞與阿根廷表態歡迎。會議未採取任何正式行動。",
+          "why": "美國在安理會擁有否決權，會議結束時沒有任何正式決議。",
+          "glossary": [
+            {
+              "term": "安理會常任理事國",
+              "def": "美、英、法、中、俄五國，對安理會決議擁有否決權。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "NPR: U.S. defends Cuba strikes during U.N. Security Council emergency meeting",
+              "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack"
+            },
+            {
+              "title": "Washington Post: U.N. chief, U.S. allies and rivals criticize Cuba strikes at emergency meeting",
+              "url": "https://www.washingtonpost.com/national-security/2026/12/29/un-chief-china-russia-condemn-trumps-cuba-strikes-emergency-meeting/"
+            },
+            {
+              "title": "CBS News: U.N. chief, U.S. allies condemn Trump strikes at emergency meeting",
+              "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
+            },
+            {
+              "title": "UPI: U.N. Security Council sets emergency meeting on U.S. strikes on Cuba",
+              "url": "https://www.upi.com/Top_News/World-News/2026/12/29/united-nations-emergency-meeting-military-strikes-cuba/6161798555885"
+            }
+          ]
+        },
+        {
+          "title": "西班牙國王提名人民黨費霍組閣，極右 Vox 承諾支持，信任投票預計 1 月中",
+          "category": "國際政治與地緣",
+          "summary": "西班牙國王費利佩六世 12/29 提名人民黨（PP）黨魁費霍為總理候選人，費霍接受並表示希望 Vox 入閣、這是他的優先事項。Vox 黨魁阿巴斯卡爾會見國王後表示，該黨 52 名議員將支持費霍，並說「無論如何都會完成授權投票」。報導指國會授權辯論預計在 1/12 至 1/13 舉行。PP 與 Vox 尚未就部長職位與共同政綱達成協議；社會黨將投反對票，加那利聯盟尚未決定。（註：各來源對人民黨席次與預估得票數說法不一，本則來源多為轉載或彙整網站。）",
+          "why": "若授權投票通過，極右政黨 Vox 可能進入西班牙中央政府。",
+          "glossary": [
+            {
+              "term": "授權投票（investiture）",
+              "def": "西班牙眾議院對總理候選人進行的信任投票，通過後才能組閣。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Spain in English: Feijóo faces 13 January investiture vote as he seeks coalition with Vox",
+              "url": "https://www.spainenglish.com/2026/12/29/feijoo-faces-13-january-investiture-vote-as-he-seeks-coalition-with-vox/"
+            },
+            {
+              "title": "EU Alive: Spain's King nominates Feijóo to form government as far-right Vox holds key to power",
+              "url": "https://eualive.net/spains-king-nominates-feijoo-to-form-government-as-far-right-vox-holds-key-to-power/"
+            },
+            {
+              "title": "inkl: Spain's king nominates conservative Feijóo as PM, paving way for far-right Vox in government",
+              "url": "https://inkl.com/news/spains-king-nominates-conservative-feijoo-as-pm-paving-way-for-far-right-vox-in-government"
+            }
+          ]
+        },
+        {
+          "title": "馬來西亞國陣撤出內閣後，安華靠東馬盟友維持多數",
+          "category": "台灣與亞太",
+          "summary": "馬來西亞國民陣線（國陣）12/21 表示對總理安華失去信心並撤回部長，安華當天在電視講話中稱政府仍擁有「舒適多數」。半島電視台 12/24 報導，來自沙巴與砂拉越的盟友承諾繼續支持安華，國陣則再次呼籲提前大選。《德干先驅報》估計，國陣退出後安華在 222 席國會中的席次由 143 席降至 113 席，加上小黨在外支持約 126 席。下屆大選須在 2028 年 2 月前舉行。（國陣撤回支持一事見 12/23 本報。）（註：席次數字為單一媒體估算。）",
+          "why": "執政聯盟縮小後，安華政府在國會表決與提前大選壓力下的穩定度受到考驗。",
+          "glossary": [
+            {
+              "term": "國民陣線（Barisan Nasional）",
+              "def": "以巫統為首的馬來西亞政黨聯盟。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Al Jazeera: Malaysia's Anwar survives Barisan Nasional exit, but tough tests lie ahead",
+              "url": "https://www.aljazeera.com/amp/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead"
+            },
+            {
+              "title": "Al Jazeera: Malaysian PM Anwar Ibrahim says government still has 'comfortable majority'",
+              "url": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim"
+            },
+            {
+              "title": "Deccan Herald: Malaysian PM Anwar Ibrahim confident of majority after key partners exit",
+              "url": "https://deccanherald.com/world/asia/malaysian-pm-anwar-ibrahim-confident-of-majority-after-key-partners-exit-new-deputy-skips-oath-taking-4263613"
+            }
+          ]
+        },
+        {
+          "title": "喀麥隆首都法國饒舌歌手演唱會前發生推擠踩踏，至少 21 死",
+          "category": "國際政治與地緣",
+          "summary": "喀麥隆首都雅溫得 Ngoa-Ekelle 軍事體育場 12/26 在法國饒舌歌手 Tiakola 演唱會開始前發生推擠踩踏，總理辦公室 12/27 公布暫定死亡 21 人、受傷 31 人。目擊者告訴路透，數千名歌迷試圖從狹窄的入口擠入場內。Tiakola 未登台演出，團隊宣布取消其餘非洲巡演。法新社報導，他 12/20 在象牙海岸阿必尚的演唱會也因觀眾騷動提前結束，但無人死亡。",
+          "why": "死傷人數仍是暫定數字，現場入口與人流管理問題受到關注。",
+          "glossary": [
+            {
+              "term": "推擠踩踏（crowd crush）",
+              "def": "人群過度密集導致互相擠壓、窒息或踩踏的意外。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Al Jazeera: Crowd crush kills at least 21 before rapper Tiakola's concert in Cameroon",
+              "url": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon"
+            },
+            {
+              "title": "Africanews: At least 21 killed in stampede before French rapper Tiakola's Cameroon show",
+              "url": "https://africanews.com/2026/12/27/at-least-21-killed-in-stampede-before-french-rapper-tiakolas-cameroon-show"
+            },
+            {
+              "title": "CTV News (AP): At least 21 killed in stampede ahead of French rapper Tiakola's concert in Cameroon",
+              "url": "https://www.ctvnews.ca/world/article/at-least-21-killed-in-stampede-ahead-of-french-rapper-tiakolas-concert-in-cameroon-authorities-say/"
+            }
+          ]
+        },
+        {
+          "title": "象牙海岸派 750 名士兵赴海地，加入聯合國支持的打擊幫派部隊",
+          "category": "國際政治與地緣",
+          "summary": "象牙海岸官方通訊社 AIP 報導，象牙海岸將派遣 750 名軍人加入聯合國支持的海地「打擊幫派部隊」（GSF），稱是象牙海岸軍隊的歷史性一步；當地媒體報導首批人員預定 12/29 出發，並稱這是象牙海岸軍隊首次在非洲以外部署。GSF 由聯合國安理會授權，具有逮捕幫派成員的權力，目標兵力 5,500 人。（註：未查到首批人員已如期出發的獨立報導。）",
+          "why": "海地 2027 年總統大選前，外國部隊兵力是否到位攸關選舉期間的治安。",
+          "glossary": [
+            {
+              "term": "打擊幫派部隊（GSF）",
+              "def": "聯合國安理會授權、取代先前多國安全支援任務的海地維安部隊。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "AIP: La Côte d'Ivoire déploie un contingent de 750 militaires pour la sécurité en Haïti",
+              "url": "https://www.aip.ci/aip-la-cote-divoire-deploie-un-contingent-de-750-militaires-pour-la-securite-en-haiti/"
+            },
+            {
+              "title": "Koaci: Côte d'Ivoire, 750 soldats en partance pour Haïti, premier départ le 29 décembre",
+              "url": "https://www.koaci.com/article/2026/12/26/cote-divoire/politique/cote-divoire-750-soldats-en-partance-pour-haiti-premier-depart-le-29-decembre_204113.html"
+            },
+            {
+              "title": "Le360 Afrique: 750 soldats, 9 mois de préparation: premier déploiement hors du continent africain de l'armée ivoirienne",
+              "url": "https://afrique.le360.ma/politique/750-soldats-9-mois-de-preparation-et-un-mandat-sous-tension-en-haiti-premier-deploiement-hors-du_GZD5JWFLWFG7TNEBMGR75GE4GE/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "股市觀察（美股・台股）",
+      "items": [
+        {
+          "title": "台股大漲 904 點收 38,774 點站回月線，櫃買指數漲 4.11%，ABF 載板三雄漲停",
+          "category": "台股",
+          "summary": "加權指數 12/29 收 38,774.44 點，上漲 904.10 點、漲幅 2.39%，盤中最高 38,928.34 點，成交 5,271.72 億元，呈量縮價漲。台積電漲 20 元收 2,140 元、漲幅 0.94%，成交值約 387 億元居冠。櫃買指數漲 11.88 點、漲幅 4.11%，收 300.75 點；ABF 載板三雄收漲停。（註：另有報導成交金額為 5,415.77 億元，口徑可能不同，請以證交所為準；外資買賣超未取得可靠來源數字。）",
+          "why": "前一日盤中急殺後隔日強彈，櫃買指數漲幅大於加權指數，中小型股表現較強。",
+          "glossary": [
+            {
+              "term": "月線",
+              "def": "過去約 20 個交易日的平均收盤價，常被視為短期趨勢參考。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "口袋學堂：【12/29 台股收盤】大盤漲 904 點站回月線，ABF 載板三雄收漲停",
+              "url": "https://www.pocket.tw/school/articles/article-my8emr66/"
+            },
+            {
+              "title": "ETtoday 財經：台股量縮收漲904點 台積電漲20元至2140",
+              "url": "https://finance.ettoday.net/news/3296485"
+            },
+            {
+              "title": "NewsDaily：台股大漲904點！終場收38,774.44點 強勢站回3萬8千點大關",
+              "url": "https://newsdaily.tw/news/rl9xyfgki6q"
+            }
+          ]
+        },
+        {
+          "title": "美股連兩日收低：大型科技股回檔，那斯達克跌 0.6%，美光領跌晶片股",
+          "category": "美股",
+          "summary": "美股 12/29 收低。標普 500 跌 25.57 點、約 0.3%，收 7,393.40 點；道瓊工業指數跌 25.98 點、約 0.1%，收 50,455.94 點；那斯達克綜合指數跌 154.30 點、約 0.6%，收 24,936.33 點。美聯社報導，估值偏高的大型科技股是主要拖累，標普 500 約 58% 成分股收黑；雅虎財經指出美光領跌晶片股，美債殖利率走升。本週至今標普 500 跌 0.5%、那斯達克跌 1%；今年以來標普 500 漲約 8%。",
+          "why": "晶片管制法案 1/1 生效前，科技股連續兩天承壓。",
+          "glossary": [
+            {
+              "term": "美債殖利率",
+              "def": "美國公債的收益率，上升時通常不利高估值成長股。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Seattle Times (AP): How major US stock indexes fared Tuesday 12/29/2026",
+              "url": "https://www.seattletimes.com/business/how-major-us-stock-indexes-fared-tuesday-12-29-2026/"
+            },
+            {
+              "title": "Toledo Blade (AP): Stocks close lower on Wall Street as another pullback in big tech shares weighs on market",
+              "url": "https://www.toledoblade.com/business/stock-market/2026/12/29/stocks-close-lower-wall-street-another-pullback-big-tech-shares-weighs-market/stories/20261229101"
+            },
+            {
+              "title": "Yahoo Finance: Dow, S&P 500, Nasdaq decline as Micron leads chip stocks lower, Treasury yields rise",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+            },
+            {
+              "title": "CNBC: Stock market news for Dec. 29, 2026",
+              "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html"
+            }
+          ]
+        },
+        {
+          "title": "今日看點：聯準會公布會議紀要，12/31 台美股今年最後一個交易日",
+          "category": "美股",
+          "summary": "聯準會 12/30（台灣時間 12/31 凌晨）公布 12/8 至 12/9 會議紀要，該次會議決議升息，市場關注對 2027 年升息次數的分歧。12/31 為台股與美股今年最後一個交易日，1/1 元旦兩地休市，台股 1/4 開紅盤。",
+          "why": "紀要是年底前影響利率預期的最後一個重要事件。",
+          "glossary": [
+            {
+              "term": "封關",
+              "def": "一年中最後一個交易日收盤。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Schaeffer's: The Week Ahead: Fed Minutes Highlight New Year's Week",
+              "url": "https://www.schaeffersresearch.com/content/news/2026/12/23/the-week-ahead-fed-minutes-highlight-new-years-week"
+            },
+            {
+              "title": "風傳媒：2026股市封關日》台股何時休市、2027開紅盤時間一次看",
+              "url": "https://www.storm.mg/article/11192852"
+            }
+          ]
+        }
+      ],
+      "mood": "分歧：台股隔日強彈 904 點，美股大型科技股連兩日回檔。",
+      "outlook": "台股在前一日盤中急殺後強勁反彈 904 點站回月線，櫃買指數漲逾 4%，但成交量縮，反彈力道仍待量能確認。美股則因大型科技股回檔、美光領跌晶片股與美債殖利率走升而連兩日收低，那斯達克本週已跌約 1%。接下來要留意今晚公布的聯準會紀要對 2027 年升息路徑的訊號、1/1 晶片管制生效前科技股的走勢，以及古巴局勢後續發展。以上僅整理市場資訊與各方觀點，不構成投資建議。"
+    },
+    {
+      "id": "ai",
+      "name": "AI 科技發展",
+      "items": [
+        {
+          "title": "Anthropic 移除 Claude 桌面版的隱藏裝置指紋測試並道歉，稱涉及不到 10% 帳號",
+          "category": "研究與安全",
+          "summary": "Anthropic 已停用並移除 Claude 桌面版中一項未公開的裝置指紋檢測，並表示道歉。公司說這項防詐測試在 12/15 至 12/27 進行，涵蓋不到 10% 使用桌面版的 Free、Pro、Max 與 Ultra 帳號，Team 與 Enterprise 用戶未納入，蒐集的資料正在刪除；程式碼已在桌面版 20.3155.2 版移除。有用戶貼文顯示該功能蒐集超過 130 項資料，包括地區與語言設定、裝置識別碼與硬體規格。Claude Code 團隊的 Addy Osmani 表示，公司「應該更透明」，且程式碼範圍「超出必要」。公司稱目的是抓出帳號農場與轉售者。（註：Anthropic 是開發本系統的公司。）",
+          "why": "AI 業者以防詐為由在用戶裝置蒐集資料，透明度與隱私界線受到檢視。",
+          "glossary": [
+            {
+              "term": "裝置指紋",
+              "def": "蒐集裝置的硬體與設定資訊，組合成可辨識特定裝置的特徵。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Engadget: Anthropic removes device fingerprinting code from Claude apps following public backlash",
+              "url": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/"
+            },
+            {
+              "title": "CyberScoop: Following outcry, Anthropic removes encrypted 'fingerprinting' feature for user devices",
+              "url": "https://cyberscoop.com/anthropic-removes-system-fingerprinting-check-claude-apps-apology/"
+            },
+            {
+              "title": "BleepingComputer: Hidden Claude Code data collector used on less than 10% of users",
+              "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/"
+            }
+          ]
+        },
+        {
+          "title": "Mistral 通知 Vibe 用戶：11 月有人入侵部分沙盒，建議更換金鑰",
+          "category": "研究與安全",
+          "summary": "法國 AI 公司 Mistral 12/24 通知 Vibe 用戶，有不明人士存取了 11/3 至 11/4 建立、且在入侵期間仍在運作的部分 Vibe 沙盒。可能外洩的資料包括 GitHub 儲存庫程式碼、上傳檔案、對話紀錄，以及留在沙盒中的密碼、API 金鑰與權杖。Mistral 稱在數小時內控制入侵、關閉受影響環境並撤銷遭竊的系統憑證，但無法確定個別沙盒的內容或哪些資料被複製。公司建議用戶更換可能外洩的憑證、檢查 GitHub 權限，並避免在沙盒中放入正式環境的機密。（註：受影響人數與入侵手法未公布，也未說明何時發現入侵。）",
+          "why": "AI 程式開發代理需存取程式碼與金鑰，沙盒安全成為企業採用的考量。",
+          "glossary": [
+            {
+              "term": "沙盒",
+              "def": "與主系統隔離的執行環境，用來安全地執行程式碼。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "ActuIA: Mistral AI warns some Vibe users of an intrusion in early November",
+              "url": "https://www.actuia.com/en/news/mistral-ai-warns-some-vibe-users-of-an-intrusion-in-early-november/"
+            },
+            {
+              "title": "La Libre (AFP): « Incident de sécurité » en novembre chez Mistral, qui a depuis renforcé sa plateforme",
+              "url": "https://www.lalibre.be/dernieres-depeches/2026/12/27/incident-de-securite-en-novembre-chez-mistral-qui-a-depuis-renforce-sa-plateforme-RZYPTXRLSBCMHHQGRK4VVK7GBQ/"
+            },
+            {
+              "title": "EconoTimes: Mistral Says Vibe Workspace Intrusion May Have Exposed User Data",
+              "url": "https://econotimes.com/Mistral-Says-Vibe-Workspace-Intrusion-May-Have-Exposed-User-Data-1790015"
+            }
+          ]
+        },
+        {
+          "title": "美國多州 AI 法規 1/1 起生效，科羅拉多改版法與加州聊天機器人規範上路",
+          "category": "政策與監管",
+          "summary": "多項州級 AI 法規將於 2027 年 1/1 生效。科羅拉多州以 SB 26-189 取代 2024 年的 AI 法，改以自動化決策技術為重點，適用 1/1 以後做出的決策；HB 26-1263 對聊天機器人設定年齡估測與對未成年人揭露等義務。加州則有客服聊天機器人法 AB 1609，以及《AI 透明法》修正案 AB 853 生效，部分條文 2028 年才上路。（註：各追蹤單位對 1/1 生效的州數與法條數統計不一。）（晶片出口管制法案同日生效，見 12/29 本報。）",
+          "why": "聯邦尚無統一 AI 法律，企業須逐州因應不同規範。",
+          "glossary": [
+            {
+              "term": "自動化決策技術",
+              "def": "以演算法做出或協助做出影響個人的決定，例如徵才或貸款審核。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Morrison Foerster: U.S. AI Laws – 2027 Regulatory Calendar",
+              "url": "https://www.mofo.com/resources/insights/261202-us-ai-laws-2027-regulatory-calendar"
+            },
+            {
+              "title": "CIO Dive: 5 state AI laws to watch in 2027",
+              "url": "https://www.ciodive.com/news/5-state-ai-laws-to-watch-in-2027/886623/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "observation": "美軍空襲古巴後，國際反應集中在安理會：秘書長與多數理事國批評，美國為空襲辯護，會議未採取任何行動。歐洲方面，西班牙國王提名費霍組閣，極右 Vox 可能入閣；喀麥隆演唱會踩踏與象牙海岸派兵海地則是非洲焦點。\n\n市場上，台股在前一日急殺後強彈 904 點，美股大型科技股則連兩日回檔。AI 領域本期以資安與隱私為主：Anthropic 撤下桌面版裝置指紋測試，Mistral 通報 Vibe 沙盒遭入侵，多州 AI 法規 1/1 上路。\n\n今日可關注：聯準會會議紀要、古巴後續反應，以及 12/31 台美股封關表現。",
+  "sources": [
+    {
+      "title": "NPR: U.S. defends Cuba strikes during U.N. Security Council emergency meeting",
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack"
+    },
+    {
+      "title": "Washington Post: U.N. chief, U.S. allies and rivals criticize Cuba strikes at emergency meeting",
+      "url": "https://www.washingtonpost.com/national-security/2026/12/29/un-chief-china-russia-condemn-trumps-cuba-strikes-emergency-meeting/"
+    },
+    {
+      "title": "CBS News: U.N. chief, U.S. allies condemn Trump strikes at emergency meeting",
+      "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
+    },
+    {
+      "title": "UPI: U.N. Security Council sets emergency meeting on U.S. strikes on Cuba",
+      "url": "https://www.upi.com/Top_News/World-News/2026/12/29/united-nations-emergency-meeting-military-strikes-cuba/6161798555885"
+    },
+    {
+      "title": "Spain in English: Feijóo faces 13 January investiture vote as he seeks coalition with Vox",
+      "url": "https://www.spainenglish.com/2026/12/29/feijoo-faces-13-january-investiture-vote-as-he-seeks-coalition-with-vox/"
+    },
+    {
+      "title": "EU Alive: Spain's King nominates Feijóo to form government as far-right Vox holds key to power",
+      "url": "https://eualive.net/spains-king-nominates-feijoo-to-form-government-as-far-right-vox-holds-key-to-power/"
+    },
+    {
+      "title": "inkl: Spain's king nominates conservative Feijóo as PM, paving way for far-right Vox in government",
+      "url": "https://inkl.com/news/spains-king-nominates-conservative-feijoo-as-pm-paving-way-for-far-right-vox-in-government"
+    },
+    {
+      "title": "Al Jazeera: Malaysia's Anwar survives Barisan Nasional exit, but tough tests lie ahead",
+      "url": "https://www.aljazeera.com/amp/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead"
+    },
+    {
+      "title": "Al Jazeera: Malaysian PM Anwar Ibrahim says government still has 'comfortable majority'",
+      "url": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim"
+    },
+    {
+      "title": "Deccan Herald: Malaysian PM Anwar Ibrahim confident of majority after key partners exit",
+      "url": "https://deccanherald.com/world/asia/malaysian-pm-anwar-ibrahim-confident-of-majority-after-key-partners-exit-new-deputy-skips-oath-taking-4263613"
+    },
+    {
+      "title": "Al Jazeera: Crowd crush kills at least 21 before rapper Tiakola's concert in Cameroon",
+      "url": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon"
+    },
+    {
+      "title": "Africanews: At least 21 killed in stampede before French rapper Tiakola's Cameroon show",
+      "url": "https://africanews.com/2026/12/27/at-least-21-killed-in-stampede-before-french-rapper-tiakolas-cameroon-show"
+    },
+    {
+      "title": "CTV News (AP): At least 21 killed in stampede ahead of French rapper Tiakola's concert in Cameroon",
+      "url": "https://www.ctvnews.ca/world/article/at-least-21-killed-in-stampede-ahead-of-french-rapper-tiakolas-concert-in-cameroon-authorities-say/"
+    },
+    {
+      "title": "AIP: La Côte d'Ivoire déploie un contingent de 750 militaires pour la sécurité en Haïti",
+      "url": "https://www.aip.ci/aip-la-cote-divoire-deploie-un-contingent-de-750-militaires-pour-la-securite-en-haiti/"
+    },
+    {
+      "title": "Koaci: Côte d'Ivoire, 750 soldats en partance pour Haïti, premier départ le 29 décembre",
+      "url": "https://www.koaci.com/article/2026/12/26/cote-divoire/politique/cote-divoire-750-soldats-en-partance-pour-haiti-premier-depart-le-29-decembre_204113.html"
+    },
+    {
+      "title": "Le360 Afrique: 750 soldats, 9 mois de préparation: premier déploiement hors du continent africain de l'armée ivoirienne",
+      "url": "https://afrique.le360.ma/politique/750-soldats-9-mois-de-preparation-et-un-mandat-sous-tension-en-haiti-premier-deploiement-hors-du_GZD5JWFLWFG7TNEBMGR75GE4GE/"
+    },
+    {
+      "title": "口袋學堂：【12/29 台股收盤】大盤漲 904 點站回月線，ABF 載板三雄收漲停",
+      "url": "https://www.pocket.tw/school/articles/article-my8emr66/"
+    },
+    {
+      "title": "ETtoday 財經：台股量縮收漲904點 台積電漲20元至2140",
+      "url": "https://finance.ettoday.net/news/3296485"
+    },
+    {
+      "title": "NewsDaily：台股大漲904點！終場收38,774.44點 強勢站回3萬8千點大關",
+      "url": "https://newsdaily.tw/news/rl9xyfgki6q"
+    },
+    {
+      "title": "Seattle Times (AP): How major US stock indexes fared Tuesday 12/29/2026",
+      "url": "https://www.seattletimes.com/business/how-major-us-stock-indexes-fared-tuesday-12-29-2026/"
+    },
+    {
+      "title": "Toledo Blade (AP): Stocks close lower on Wall Street as another pullback in big tech shares weighs on market",
+      "url": "https://www.toledoblade.com/business/stock-market/2026/12/29/stocks-close-lower-wall-street-another-pullback-big-tech-shares-weighs-market/stories/20261229101"
+    },
+    {
+      "title": "Yahoo Finance: Dow, S&P 500, Nasdaq decline as Micron leads chip stocks lower, Treasury yields rise",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+    },
+    {
+      "title": "CNBC: Stock market news for Dec. 29, 2026",
+      "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html"
+    },
+    {
+      "title": "Schaeffer's: The Week Ahead: Fed Minutes Highlight New Year's Week",
+      "url": "https://www.schaeffersresearch.com/content/news/2026/12/23/the-week-ahead-fed-minutes-highlight-new-years-week"
+    },
+    {
+      "title": "風傳媒：2026股市封關日》台股何時休市、2027開紅盤時間一次看",
+      "url": "https://www.storm.mg/article/11192852"
+    },
+    {
+      "title": "Engadget: Anthropic removes device fingerprinting code from Claude apps following public backlash",
+      "url": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/"
+    },
+    {
+      "title": "CyberScoop: Following outcry, Anthropic removes encrypted 'fingerprinting' feature for user devices",
+      "url": "https://cyberscoop.com/anthropic-removes-system-fingerprinting-check-claude-apps-apology/"
+    },
+    {
+      "title": "BleepingComputer: Hidden Claude Code data collector used on less than 10% of users",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/"
+    },
+    {
+      "title": "ActuIA: Mistral AI warns some Vibe users of an intrusion in early November",
+      "url": "https://www.actuia.com/en/news/mistral-ai-warns-some-vibe-users-of-an-intrusion-in-early-november/"
+    },
+    {
+      "title": "La Libre (AFP): « Incident de sécurité » en novembre chez Mistral, qui a depuis renforcé sa plateforme",
+      "url": "https://www.lalibre.be/dernieres-depeches/2026/12/27/incident-de-securite-en-novembre-chez-mistral-qui-a-depuis-renforce-sa-plateforme-RZYPTXRLSBCMHHQGRK4VVK7GBQ/"
+    },
+    {
+      "title": "EconoTimes: Mistral Says Vibe Workspace Intrusion May Have Exposed User Data",
+      "url": "https://econotimes.com/Mistral-Says-Vibe-Workspace-Intrusion-May-Have-Exposed-User-Data-1790015"
+    },
+    {
+      "title": "Morrison Foerster: U.S. AI Laws – 2027 Regulatory Calendar",
+      "url": "https://www.mofo.com/resources/insights/261202-us-ai-laws-2027-regulatory-calendar"
+    },
+    {
+      "title": "CIO Dive: 5 state AI laws to watch in 2027",
+      "url": "https://www.ciodive.com/news/5-state-ai-laws-to-watch-in-2027/886623/"
+    }
+  ]
+}

@@ -22,6 +22,78 @@
  },
  "days": [
   {
+   "date": "2026-12-30",
+   "title": "🌏 每日早報｜2026/12/30",
+   "items": [
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "聯合國安理會就美軍空襲古巴召開緊急會議，秘書長稱違反國際法，美方辯護",
+     "anchor": "world-1"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "西班牙國王提名人民黨費霍組閣，極右 Vox 承諾支持，信任投票預計 1 月中",
+     "anchor": "world-2"
+    },
+    {
+     "section": "world",
+     "category": "台灣與亞太",
+     "title": "馬來西亞國陣撤出內閣後，安華靠東馬盟友維持多數",
+     "anchor": "world-3"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "喀麥隆首都法國饒舌歌手演唱會前發生推擠踩踏，至少 21 死",
+     "anchor": "world-4"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "象牙海岸派 750 名士兵赴海地，加入聯合國支持的打擊幫派部隊",
+     "anchor": "world-5"
+    },
+    {
+     "section": "markets",
+     "category": "台股",
+     "title": "台股大漲 904 點收 38,774 點站回月線，櫃買指數漲 4.11%，ABF 載板三雄漲停",
+     "anchor": "markets-1"
+    },
+    {
+     "section": "markets",
+     "category": "美股",
+     "title": "美股連兩日收低：大型科技股回檔，那斯達克跌 0.6%，美光領跌晶片股",
+     "anchor": "markets-2"
+    },
+    {
+     "section": "markets",
+     "category": "美股",
+     "title": "今日看點：聯準會公布會議紀要，12/31 台美股今年最後一個交易日",
+     "anchor": "markets-3"
+    },
+    {
+     "section": "ai",
+     "category": "研究與安全",
+     "title": "Anthropic 移除 Claude 桌面版的隱藏裝置指紋測試並道歉，稱涉及不到 10% 帳號",
+     "anchor": "ai-1"
+    },
+    {
+     "section": "ai",
+     "category": "研究與安全",
+     "title": "Mistral 通知 Vibe 用戶：11 月有人入侵部分沙盒，建議更換金鑰",
+     "anchor": "ai-2"
+    },
+    {
+     "section": "ai",
+     "category": "政策與監管",
+     "title": "美國多州 AI 法規 1/1 起生效，科羅拉多改版法與加州聊天機器人規範上路",
+     "anchor": "ai-3"
+    }
+   ]
+  },
+  {
    "date": "2026-12-29",
    "title": "🌏 每日早報｜2026/12/29",
    "items": [
