@@ -1,0 +1,494 @@
+{
+  "date": "2026-12-31",
+  "title": "🌏 每日早報｜2026/12/31",
+  "generated_at": "2026-12-31T07:30:00+08:00",
+  "sections": [
+    {
+      "id": "world",
+      "name": "國際新聞",
+      "items": [
+        {
+          "title": "川普再稱晶片「中國（台灣！）」製造，外交部駁斥「錯誤言論」",
+          "category": "台灣與亞太",
+          "summary": "川普在反對晶片出口管制法案的貼文中寫道「幾乎所有晶片都是中國（台灣！）製造」，本月稍早也曾把台灣製晶片說成「中國製」。外交部駁斥這是「錯誤言論」，強調台灣與中國是互不隸屬的個體，「台灣就是台灣」、「台灣製造就是台灣製造」；美聯社報導外交部也表示，這類說法無助於台美關係，歐洲新聞台 12/30 報導外交部稱這不利於晶片供應鏈的合作。中國外交部則呼籲美方恪守一個中國原則，稱台灣問題是中國內政。",
+          "why": "美國總統一再把台灣說成中國的一部分，引發外界關注華府立場是否改變。",
+          "glossary": [
+            {
+              "term": "一個中國原則",
+              "def": "北京主張世界上只有一個中國、台灣是中國一部分的立場。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "ABC News (AP): Taiwan pushes back against Trump's repeated suggestions the island is part of China",
+              "url": "https://abcnews.com/International/wireStory/taiwan-pushes-back-trumps-repeated-suggestions-island-part-139228994"
+            },
+            {
+              "title": "Al Jazeera: Taiwan rejects 'erroneous remarks' after Trump calls it part of China",
+              "url": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china"
+            },
+            {
+              "title": "Euronews: Taiwan says Trump's repeated suggestions the island is part of China hurt chip supply chain efforts",
+              "url": "https://www.euronews.com/2026/12/30/taiwan-says-trumps-repeated-suggestions-the-island-is-part-of-china-hurt-chip-supply-chain"
+            },
+            {
+              "title": "Tribune India: Taiwan issue an internal matter, China says in response to Trump",
+              "url": "https://www.tribuneindia.com/news/china/taiwan-issue-an-internal-matter-china-says-in-response-to-trump"
+            }
+          ]
+        },
+        {
+          "title": "川普稱與古巴「談得非常好」、盧比歐與古巴高層通話，古巴否認有談判",
+          "category": "國際政治與地緣",
+          "summary": "美軍 12/28 空襲哈瓦那後，川普表示美國正與古巴進行「非常好的會談」，並稱國務卿盧比歐 12/28 至 12/29 與古巴高層有「重大」通話，但警告若古巴沒有正確回應，可能採取更多軍事行動；川普也稱希望「解放古巴」。古巴方面否認有任何會談。拉美國家立場分歧：玻利維亞總統帕斯出席川普在海湖莊園的晚宴，但呼籲對話與保護平民，未表態支持或譴責。（註：古巴否認會談的說法來自彙整摘要，未取得古巴官方原文。）",
+          "why": "空襲後美國同時施壓與喊話談判，古巴是否回應將決定局勢走向。",
+          "glossary": [
+            {
+              "term": "海湖莊園（Mar-a-Lago）",
+              "def": "川普位於佛羅里達州的私人俱樂部與住所。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "CBS News: Trump says U.S. is having \"extremely good talks\" with Cuba after airstrikes",
+              "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
+            },
+            {
+              "title": "Fox News: Trump says he wants to 'free Cuba' as Rubio engages in talks",
+              "url": "https://www.foxnews.com/live-news/trump-rubio-cuba-us-strikes-december-30"
+            },
+            {
+              "title": "Times of Israel: Trump says Rubio to have major talks with senior Cuban officials",
+              "url": "https://www.timesofisrael.com/liveblog_entry/trump-says-rubio-to-have-major-talks-with-senior-cuban-officials/"
+            },
+            {
+              "title": "Latin Times: Bolivia's President Heads to Trump's Mar-a-Lago Dinner as Cuba Strike Tests His Caution",
+              "url": "https://www.latintimes.com/bolivias-president-heads-trumps-mar-lago-dinner-cuba-strike-tests-his-caution-603613"
+            }
+          ]
+        },
+        {
+          "title": "塞爾維亞選委會初步官方計票：薩伊契奇得票 84.8%，當選總統",
+          "category": "國際政治與地緣",
+          "summary": "塞爾維亞共和國選舉委員會在 8,307 個投票所中計完 8,194 個後，學運支持的化學教授薩伊契奇獲得 1,787,604 票，得票率 84.8%；社會黨候選人、即將卸任的內政部長達契奇在稍早計票中約得 9.68%。投票率約 33%，執政的前進黨抵制選舉。選委會在取得所有選票後有 96 小時公布正式結果。薩伊契奇將接替 9/27 辭職、轉而爭取總理職位的武契奇。（選舉初步結果見 12/28 本報。）",
+          "why": "學運候選人以壓倒性得票當選，但投票率偏低，新總統與前進黨主導的國會如何相處是下一步焦點。",
+          "glossary": [
+            {
+              "term": "前進黨（SNS）",
+              "def": "武契奇領導、長期執政的塞爾維亞政黨。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "PBS NewsHour (AP): Radomir Saicic wins Serbia's presidential election, early official tally confirms",
+              "url": "https://www.pbs.org/newshour/world/radomir-saicic-wins-serbias-presidential-election-early-official-tally-confirms"
+            },
+            {
+              "title": "IntelliNews: Saicic wins Serbia's presidency with 84.8% as turnout hits 33%",
+              "url": "https://www.intellinews.com/saicic-wins-serbias-presidency-with-84-8-as-turnout-hits-33/"
+            },
+            {
+              "title": "Irish Examiner: Early official tally confirms student candidate Saicic wins Serbia presidency",
+              "url": "https://www.irishexaminer.com/world/arid-41954872.html"
+            }
+          ]
+        },
+        {
+          "title": "蘇丹指快速支援部隊從衣索比亞越境攻擊，稱是「宣戰」；衣國否認",
+          "category": "國際政治與地緣",
+          "summary": "衣索比亞總理阿比 12/24 在 X 上表示，不會允許有人從衣國領土攻擊蘇丹，並要求蘇丹準軍事組織快速支援部隊（RSF）遠離邊境。蘇丹軍方 12/25 稱 RSF 從衣索比亞越境攻擊東部加達里夫州的陣地，當局無限期關閉與衣國的加拉巴特口岸。蘇丹外長 12/26 稱衣國透過 RSF 的「侵略」等同「宣戰」；衣國外交部否認對 RSF 的邊境行動負責。（註：雙方指控與否認均未經獨立查證。）",
+          "why": "蘇丹內戰若擴大為與衣索比亞的跨國衝突，非洲之角的區域穩定將受衝擊。",
+          "glossary": [
+            {
+              "term": "快速支援部隊（RSF）",
+              "def": "與蘇丹政府軍交戰的準軍事組織。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Al Jazeera: Ethiopia's Abiy warns Sudan's paramilitary RSF to stay away from border",
+              "url": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border"
+            },
+            {
+              "title": "Al Jazeera: Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
+              "url": "https://aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia"
+            },
+            {
+              "title": "Al Jazeera: Sudan says Ethiopian 'aggression' through RSF is a 'declaration of war'",
+              "url": "https://aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of"
+            }
+          ]
+        },
+        {
+          "title": "喀什米爾大雪交通中斷，斯利那加單日降雪約 30 公分",
+          "category": "台灣與亞太",
+          "summary": "印度控制的喀什米爾 12/26 起遭遇大雪，《德干先驅報》報導斯利那加單日降雪約 30 公分，為十多年來最多；《今日商業》則稱是 2021 年以來最大，並報導查謨－喀什米爾與拉達克至少 9 人死於天候相關事故。斯利那加機場航班連續多日取消，多條公路封閉，許多地區停電停水。美聯社報導山區發生雪崩與土石流。（註：各來源對降雪規模的比較基準不一。）",
+          "why": "交通與水電中斷影響當地民生，邊境駐軍也受雪崩威脅。",
+          "glossary": [
+            {
+              "term": "斯利那加",
+              "def": "印度控制的喀什米爾地區首府。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Deccan Herald: Snow shock paralyses Kashmir; highways shut, flights grounded, power, water supply hit",
+              "url": "https://www.deccanherald.com/india/jammu-and-kashmir/snow-shock-paralyses-kashmir-highways-shut-flights-grounded-power-water-supply-hit-4268910"
+            },
+            {
+              "title": "Business Today: Kashmir records heaviest snowfall since 2021",
+              "url": "https://www.businesstoday.in/india/story/kashmir-records-heaviest-snowfall-since-2021-srinagar-airport-area-buried-under-a-foot-of-snow-575776-2026-12-27"
+            },
+            {
+              "title": "WSB-TV (AP): Snowfall brings life to a halt in Indian-controlled Kashmir",
+              "url": "https://www.wsbtv.com/news/world/snowfall-brings-life/P4TYL5DRZU3GHBABBFDYE3QGR4/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "股市觀察（美股・台股）",
+      "items": [
+        {
+          "title": "台股盤中跌逾 400 點後 V 轉，終場漲 301 點收 39,075 點，台積電貢獻九成漲點",
+          "category": "台股",
+          "summary": "加權指數 12/30 收 39,075.91 點，上漲 301.47 點、漲幅 0.78%，盤中一度跌逾 400 點，尾盤翻紅；成交量縮至 4,584.1 億元。台積電漲 35 元收 2,175 元、漲幅 1.64%，報導估計一檔貢獻約 280 點、占全天漲點逾九成。資安股表現突出，多檔收漲停。（註：外資賣超 164.41 億元與期貨空單約 10.5 萬口的數字僅見於部落格整理，請以證交所與期交所公布為準。）",
+          "why": "漲勢集中在台積電，量能持續萎縮，封關前多數個股動能有限。",
+          "glossary": [
+            {
+              "term": "V 轉",
+              "def": "股價先急跌後快速回升，走勢形如 V 字。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "東森新聞：台積電尾盤發動了！台股收漲301點 站回39K",
+              "url": "https://news.ebc.net.tw/news/business/588324"
+            },
+            {
+              "title": "壹蘋新聞網：台股尾盤急拉301點收復3萬9！台積電漲35元收2175元",
+              "url": "https://news.nextapple.com/finance/20261230/386E0EF78D3EF8D29D3CD4496D4B90D8"
+            },
+            {
+              "title": "方格子：12/30台股V轉漲301點收39,075！台積電尾盤撐盤、資安漲停潮",
+              "url": "https://vocus.cc/article/6b34b73afd8978000150e43c"
+            }
+          ]
+        },
+        {
+          "title": "美股連三跌：聯準會紀要偏鷹，道瓊跌 493 點失守 5 萬點",
+          "category": "美股",
+          "summary": "美股 12/30 連續第三天收低。標普 500 跌 61.96 點、0.8%，收 7,331.44 點；道瓊工業指數跌 493.43 點、1%，收 49,962.51 點；那斯達克綜合指數跌 206.51 點、0.8%，收 24,729.82 點；羅素 2000 跌 1.5%。美聯社報導科技股領跌，輝達跌 2.5%、Alphabet 跌 1.2%，年底成交量清淡。雅虎財經指出，聯準會紀要支持 2027 年多次升息，壓抑股市。今年以來標普 500 漲 7.1%、道瓊漲 4%、那斯達克漲 6.4%。",
+          "why": "升息預期升溫，年底最後幾個交易日美股持續承壓。",
+          "glossary": [
+            {
+              "term": "羅素 2000",
+              "def": "追蹤美國小型股表現的指數。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Houston Chronicle (AP): How major US stock indexes fared Wednesday 12/30/2026",
+              "url": "https://www.chron.com/business/article/how-major-us-stock-indexes-fared-wednesday-22603509.php"
+            },
+            {
+              "title": "Yahoo Finance: Dow, S&P 500, Nasdaq fall as Fed minutes bolster chances of multiple 2027 rate hikes",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+            },
+            {
+              "title": "StockTitan: Stock Market Today Live, December 30, 2026: S&P 500 Falls for a Third Day",
+              "url": "https://stocktitan.net/articles/stock-market-today-live-december-30-2026"
+            }
+          ]
+        },
+        {
+          "title": "聯準會紀要：12 月一致決議升息，「幾乎所有」官員認為後續還需再升息",
+          "category": "美股",
+          "summary": "聯準會 12/30 公布 12/8 至 12/9 會議紀要。委員會一致決議升息一碼，將聯邦基金利率目標區間調升至 4%～4.25%。紀要指出，「幾乎所有與會者」認為在基本情境下，進一步升息可能是適當的；部分官員表示，若通膨未朝 2% 目標取得令人信服的進展，可能需要比一碼更大的升幅。官員也將中性利率估值上調至 3.4%。下次會議訂於 1/26 至 1/27。",
+          "why": "紀要確認聯準會仍處升息循環，2027 年利率路徑是股債市的主要變數。",
+          "glossary": [
+            {
+              "term": "中性利率",
+              "def": "既不刺激也不抑制經濟的理論利率水準。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "Bloomberg: Fed Officials Unanimous on December Rate Hike, Signal More Increases Likely",
+              "url": "https://www.bloomberg.com/news/articles/2026-12-30/fed-minutes-show-all-officials-supported-december-rate-hike"
+            },
+            {
+              "title": "WLOS: Fed minutes: More rate increases likely ahead in 2027 to tackle stubborn inflation",
+              "url": "https://wlos.com/news/nation-world/fed-minutes-more-rate-increases-likely-ahead-in-2027-to-tackle-stubborn-inflation"
+            },
+            {
+              "title": "Nasdaq: Fed Minutes Reveal \"Almost All\" Participants Favor Further Rate Hikes",
+              "url": "https://www.nasdaq.com/articles/fed-minutes-reveal-almost-all-participants-favor-further-rate-hikes"
+            }
+          ]
+        },
+        {
+          "title": "今日看點：台股今年最後一個交易日，晶片出口管制法 1/1 生效",
+          "category": "台股",
+          "summary": "12/31 為台股與美股今年最後一個交易日，1/1 元旦兩地休市，台股 1/4 開紅盤。川普未簽署也未否決的晶片出口管制法案，報導指將於 1/1 生效。",
+          "why": "晶片管制生效後的首個交易日，將反映市場對半導體出口限制的評估。",
+          "glossary": [
+            {
+              "term": "開紅盤",
+              "def": "新年第一個交易日開盤。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "風傳媒：2026股市封關日》台股何時休市、2027開紅盤時間一次看",
+              "url": "https://www.storm.mg/article/11192852"
+            },
+            {
+              "title": "Spectrum News: Chip export controls to become law without Trump signature",
+              "url": "https://spectrumlocalnews.com/us/snplus/politics/2026/12/28/chip-export-controls-to-become-law-without-trump-signature"
+            }
+          ]
+        }
+      ],
+      "mood": "偏空：聯準會紀要偏鷹，美股連三跌；台股漲勢集中台積電。",
+      "outlook": "台股 12/30 盤中跌逾 400 點後由台積電尾盤拉抬翻紅，但漲點有九成來自台積電，成交量也持續萎縮。美股則在聯準會紀要顯示「幾乎所有」官員支持後續升息後連三跌，道瓊失守 5 萬點，科技與小型股跌幅較大。今天台股封關，明天晶片出口管制法生效、兩地休市，1/4 開紅盤時需留意市場對升息預期與晶片管制的反應。以上僅整理市場資訊與各方觀點，不構成投資建議。"
+    },
+    {
+      "id": "ai",
+      "name": "AI 科技發展",
+      "items": [
+        {
+          "title": "Alphabet 向 SEC 申報：駭客聖誕節期間竊取兩款 Gemini 4 模型的程式碼",
+          "category": "研究與安全",
+          "summary": "Alphabet 在 12/29 向美國證管會（SEC）提交的文件中揭露，12/24 至 12/25 有攻擊者入侵一個獨立的雲端測試環境，利用員工憑證相關漏洞，取得 Gemini 4 Hydrogen 與 Gemini 4 Carbon 兩款模型部分版本的程式碼。公司將此列為「重大」資安事件，表示未發現模型遭竄改、內部人士涉入，或客戶、用戶與訓練資料遭存取，並正與執法單位合作調查。申報文件未說明模型權重是否外洩，也未說明被取走的程式碼數量。Alphabet 股價隨後下跌約 1.6%。",
+          "why": "前沿模型的程式碼外洩，凸顯 AI 公司保護核心資產的資安壓力。",
+          "glossary": [
+            {
+              "term": "模型權重",
+              "def": "AI 模型訓練後得到的參數，是模型能力的核心。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "CBS News: Hacker stole code from 2 of Google's Gemini AI models",
+              "url": "https://www.cbsnews.com/news/alphabet-gemini-code-stolen-cloud-breach/"
+            },
+            {
+              "title": "The Decoder: Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too",
+              "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/"
+            },
+            {
+              "title": "FinanceFeeds: Google Stock Falls 1.6% as Alphabet Reports Gemini Theft",
+              "url": "https://financefeeds.com/google-stock-alphabet-8-k-gemini-4-code-theft/"
+            }
+          ]
+        },
+        {
+          "title": "州檢察長訴訟中，OpenAI 與 Anthropic 前員工宣誓指控公司為趕發布放寬安全標準",
+          "category": "研究與安全",
+          "summary": "羅德島、肯塔基、新罕布夏與新墨西哥四州檢察長 12/16 提起聯邦訴訟，要求法院禁止五家美國 AI 公司在獨立單位確認安全前訓練與發布新的「高風險」模型。12/18 至 12/19 報導指出，OpenAI 與 Anthropic 的現任與前任員工在案中提交宣誓聲明：一名前員工稱 Anthropic 在 2026 年初某款模型發布前約 8 天放寬至少一項安全標準；OpenAI 前安全研究員 Korbak 寫道，安全研究員常被要求在發布決定後才補上理由。Anthropic 表示支持強有力的政府監督，但不同意這起訴訟；OpenAI 未回應。（註：各來源對提交聲明人數說法不一。Anthropic 是開發本系統的公司。）",
+          "why": "內部人士的宣誓證詞可能成為各州推動 AI 安全規範的訴訟依據。",
+          "glossary": [
+            {
+              "term": "宣誓聲明",
+              "def": "在法律程序中以宣誓方式提出、內容不實可能受罰的書面陳述。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "OPB (NPR): Former employees say OpenAI and Anthropic prioritized winning over safety",
+              "url": "https://www.opb.org/article/2026/12/19/former-employees-allege-ai-labs-set-safety-aside-to-win/"
+            },
+            {
+              "title": "The AI Insider: Former Anthropic and OpenAI researchers allege commercial pressure shaped AI safety decisions",
+              "url": "https://theaiinsider.tech/2026/12/18/former-anthropic-and-openai-researchers-allege-commercial-pressure-shaped-ai-safety-decisions/"
+            },
+            {
+              "title": "StockAnalysis: Former Anthropic and OpenAI staff allege companies put launches ahead of safety in states' AI lawsuit",
+              "url": "https://stockanalysis.com/news/former-staff-openai-anthropic-safety-filings/"
+            }
+          ]
+        },
+        {
+          "title": "OpenAI 在 Codex Cloud 加入 iPhone、iPad App 即時預覽，不需 Mac 即可迭代",
+          "category": "模型與產品",
+          "summary": "9to5Mac 12/28 報導，OpenAI 在 Codex Cloud 加入 iPhone 與 iPad App 的即時預覽：使用者在 ChatGPT 描述想要的 App，即可在對話旁看到預覽並要求修改，不需要 Mac。不過要實際建置、簽署與安裝原生 App，仍需在 Mac 上使用 Xcode。功能開放給有 Codex Cloud 權限的 ChatGPT Plus、Pro 與 Business 用戶；預覽在瀏覽器中執行，只支援部分 SwiftUI 功能，不支援 Android 與 Apple Watch。",
+          "why": "AI 程式工具把行動 App 開發的前期流程從桌機移到手機與瀏覽器。",
+          "glossary": [
+            {
+              "term": "SwiftUI",
+              "def": "Apple 用來建構 iOS 等平台使用者介面的開發框架。"
+            }
+          ],
+          "sources": [
+            {
+              "title": "9to5Mac: Codex Cloud iPhone and iPad app previews",
+              "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/"
+            },
+            {
+              "title": "The Next Web: OpenAI's Codex can now preview iPhone apps in a browser, no Xcode needed",
+              "url": "https://thenextweb.com/news/openai-codex-cloud-iphone-apps-without-xcode"
+            },
+            {
+              "title": "Digital Trends: OpenAI Codex lets you build iPhone apps on iPhone",
+              "url": "https://digitaltrends.com/computing/openai-codex-build-iphone-apps-on-iphone"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "observation": "年底國際焦點仍在美國與古巴：川普稱會談進展良好，古巴否認，拉美各國立場分歧。川普再把台灣晶片說成「中國製」，外交部以「錯誤言論」回應，北京則重申一中原則。\n\n市場方面，聯準會紀要確認升息循環未結束，美股連三跌、道瓊失守 5 萬點；台股漲勢則集中在台積電。AI 領域本期聚焦資安與安全：Alphabet 申報 Gemini 4 程式碼遭竊，OpenAI 與 Anthropic 前員工在州政府訴訟中指控安全標準被放寬。\n\n今日可關注：台股封關表現、1/1 晶片出口管制法生效，以及古巴局勢後續。",
+  "sources": [
+    {
+      "title": "ABC News (AP): Taiwan pushes back against Trump's repeated suggestions the island is part of China",
+      "url": "https://abcnews.com/International/wireStory/taiwan-pushes-back-trumps-repeated-suggestions-island-part-139228994"
+    },
+    {
+      "title": "Al Jazeera: Taiwan rejects 'erroneous remarks' after Trump calls it part of China",
+      "url": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china"
+    },
+    {
+      "title": "Euronews: Taiwan says Trump's repeated suggestions the island is part of China hurt chip supply chain efforts",
+      "url": "https://www.euronews.com/2026/12/30/taiwan-says-trumps-repeated-suggestions-the-island-is-part-of-china-hurt-chip-supply-chain"
+    },
+    {
+      "title": "Tribune India: Taiwan issue an internal matter, China says in response to Trump",
+      "url": "https://www.tribuneindia.com/news/china/taiwan-issue-an-internal-matter-china-says-in-response-to-trump"
+    },
+    {
+      "title": "CBS News: Trump says U.S. is having \"extremely good talks\" with Cuba after airstrikes",
+      "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
+    },
+    {
+      "title": "Fox News: Trump says he wants to 'free Cuba' as Rubio engages in talks",
+      "url": "https://www.foxnews.com/live-news/trump-rubio-cuba-us-strikes-december-30"
+    },
+    {
+      "title": "Times of Israel: Trump says Rubio to have major talks with senior Cuban officials",
+      "url": "https://www.timesofisrael.com/liveblog_entry/trump-says-rubio-to-have-major-talks-with-senior-cuban-officials/"
+    },
+    {
+      "title": "Latin Times: Bolivia's President Heads to Trump's Mar-a-Lago Dinner as Cuba Strike Tests His Caution",
+      "url": "https://www.latintimes.com/bolivias-president-heads-trumps-mar-lago-dinner-cuba-strike-tests-his-caution-603613"
+    },
+    {
+      "title": "PBS NewsHour (AP): Radomir Saicic wins Serbia's presidential election, early official tally confirms",
+      "url": "https://www.pbs.org/newshour/world/radomir-saicic-wins-serbias-presidential-election-early-official-tally-confirms"
+    },
+    {
+      "title": "IntelliNews: Saicic wins Serbia's presidency with 84.8% as turnout hits 33%",
+      "url": "https://www.intellinews.com/saicic-wins-serbias-presidency-with-84-8-as-turnout-hits-33/"
+    },
+    {
+      "title": "Irish Examiner: Early official tally confirms student candidate Saicic wins Serbia presidency",
+      "url": "https://www.irishexaminer.com/world/arid-41954872.html"
+    },
+    {
+      "title": "Al Jazeera: Ethiopia's Abiy warns Sudan's paramilitary RSF to stay away from border",
+      "url": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border"
+    },
+    {
+      "title": "Al Jazeera: Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
+      "url": "https://aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia"
+    },
+    {
+      "title": "Al Jazeera: Sudan says Ethiopian 'aggression' through RSF is a 'declaration of war'",
+      "url": "https://aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of"
+    },
+    {
+      "title": "Deccan Herald: Snow shock paralyses Kashmir; highways shut, flights grounded, power, water supply hit",
+      "url": "https://www.deccanherald.com/india/jammu-and-kashmir/snow-shock-paralyses-kashmir-highways-shut-flights-grounded-power-water-supply-hit-4268910"
+    },
+    {
+      "title": "Business Today: Kashmir records heaviest snowfall since 2021",
+      "url": "https://www.businesstoday.in/india/story/kashmir-records-heaviest-snowfall-since-2021-srinagar-airport-area-buried-under-a-foot-of-snow-575776-2026-12-27"
+    },
+    {
+      "title": "WSB-TV (AP): Snowfall brings life to a halt in Indian-controlled Kashmir",
+      "url": "https://www.wsbtv.com/news/world/snowfall-brings-life/P4TYL5DRZU3GHBABBFDYE3QGR4/"
+    },
+    {
+      "title": "東森新聞：台積電尾盤發動了！台股收漲301點 站回39K",
+      "url": "https://news.ebc.net.tw/news/business/588324"
+    },
+    {
+      "title": "壹蘋新聞網：台股尾盤急拉301點收復3萬9！台積電漲35元收2175元",
+      "url": "https://news.nextapple.com/finance/20261230/386E0EF78D3EF8D29D3CD4496D4B90D8"
+    },
+    {
+      "title": "方格子：12/30台股V轉漲301點收39,075！台積電尾盤撐盤、資安漲停潮",
+      "url": "https://vocus.cc/article/6b34b73afd8978000150e43c"
+    },
+    {
+      "title": "Houston Chronicle (AP): How major US stock indexes fared Wednesday 12/30/2026",
+      "url": "https://www.chron.com/business/article/how-major-us-stock-indexes-fared-wednesday-22603509.php"
+    },
+    {
+      "title": "Yahoo Finance: Dow, S&P 500, Nasdaq fall as Fed minutes bolster chances of multiple 2027 rate hikes",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+    },
+    {
+      "title": "StockTitan: Stock Market Today Live, December 30, 2026: S&P 500 Falls for a Third Day",
+      "url": "https://stocktitan.net/articles/stock-market-today-live-december-30-2026"
+    },
+    {
+      "title": "Bloomberg: Fed Officials Unanimous on December Rate Hike, Signal More Increases Likely",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/fed-minutes-show-all-officials-supported-december-rate-hike"
+    },
+    {
+      "title": "WLOS: Fed minutes: More rate increases likely ahead in 2027 to tackle stubborn inflation",
+      "url": "https://wlos.com/news/nation-world/fed-minutes-more-rate-increases-likely-ahead-in-2027-to-tackle-stubborn-inflation"
+    },
+    {
+      "title": "Nasdaq: Fed Minutes Reveal \"Almost All\" Participants Favor Further Rate Hikes",
+      "url": "https://www.nasdaq.com/articles/fed-minutes-reveal-almost-all-participants-favor-further-rate-hikes"
+    },
+    {
+      "title": "風傳媒：2026股市封關日》台股何時休市、2027開紅盤時間一次看",
+      "url": "https://www.storm.mg/article/11192852"
+    },
+    {
+      "title": "Spectrum News: Chip export controls to become law without Trump signature",
+      "url": "https://spectrumlocalnews.com/us/snplus/politics/2026/12/28/chip-export-controls-to-become-law-without-trump-signature"
+    },
+    {
+      "title": "CBS News: Hacker stole code from 2 of Google's Gemini AI models",
+      "url": "https://www.cbsnews.com/news/alphabet-gemini-code-stolen-cloud-breach/"
+    },
+    {
+      "title": "The Decoder: Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too",
+      "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/"
+    },
+    {
+      "title": "FinanceFeeds: Google Stock Falls 1.6% as Alphabet Reports Gemini Theft",
+      "url": "https://financefeeds.com/google-stock-alphabet-8-k-gemini-4-code-theft/"
+    },
+    {
+      "title": "OPB (NPR): Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "url": "https://www.opb.org/article/2026/12/19/former-employees-allege-ai-labs-set-safety-aside-to-win/"
+    },
+    {
+      "title": "The AI Insider: Former Anthropic and OpenAI researchers allege commercial pressure shaped AI safety decisions",
+      "url": "https://theaiinsider.tech/2026/12/18/former-anthropic-and-openai-researchers-allege-commercial-pressure-shaped-ai-safety-decisions/"
+    },
+    {
+      "title": "StockAnalysis: Former Anthropic and OpenAI staff allege companies put launches ahead of safety in states' AI lawsuit",
+      "url": "https://stockanalysis.com/news/former-staff-openai-anthropic-safety-filings/"
+    },
+    {
+      "title": "9to5Mac: Codex Cloud iPhone and iPad app previews",
+      "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/"
+    },
+    {
+      "title": "The Next Web: OpenAI's Codex can now preview iPhone apps in a browser, no Xcode needed",
+      "url": "https://thenextweb.com/news/openai-codex-cloud-iphone-apps-without-xcode"
+    },
+    {
+      "title": "Digital Trends: OpenAI Codex lets you build iPhone apps on iPhone",
+      "url": "https://digitaltrends.com/computing/openai-codex-build-iphone-apps-on-iphone"
+    }
+  ]
+}

@@ -22,6 +22,84 @@
  },
  "days": [
   {
+   "date": "2026-12-31",
+   "title": "🌏 每日早報｜2026/12/31",
+   "items": [
+    {
+     "section": "world",
+     "category": "台灣與亞太",
+     "title": "川普再稱晶片「中國（台灣！）」製造，外交部駁斥「錯誤言論」",
+     "anchor": "world-1"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "川普稱與古巴「談得非常好」、盧比歐與古巴高層通話，古巴否認有談判",
+     "anchor": "world-2"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "塞爾維亞選委會初步官方計票：薩伊契奇得票 84.8%，當選總統",
+     "anchor": "world-3"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "蘇丹指快速支援部隊從衣索比亞越境攻擊，稱是「宣戰」；衣國否認",
+     "anchor": "world-4"
+    },
+    {
+     "section": "world",
+     "category": "台灣與亞太",
+     "title": "喀什米爾大雪交通中斷，斯利那加單日降雪約 30 公分",
+     "anchor": "world-5"
+    },
+    {
+     "section": "markets",
+     "category": "台股",
+     "title": "台股盤中跌逾 400 點後 V 轉，終場漲 301 點收 39,075 點，台積電貢獻九成漲點",
+     "anchor": "markets-1"
+    },
+    {
+     "section": "markets",
+     "category": "美股",
+     "title": "美股連三跌：聯準會紀要偏鷹，道瓊跌 493 點失守 5 萬點",
+     "anchor": "markets-2"
+    },
+    {
+     "section": "markets",
+     "category": "美股",
+     "title": "聯準會紀要：12 月一致決議升息，「幾乎所有」官員認為後續還需再升息",
+     "anchor": "markets-3"
+    },
+    {
+     "section": "markets",
+     "category": "台股",
+     "title": "今日看點：台股今年最後一個交易日，晶片出口管制法 1/1 生效",
+     "anchor": "markets-4"
+    },
+    {
+     "section": "ai",
+     "category": "研究與安全",
+     "title": "Alphabet 向 SEC 申報：駭客聖誕節期間竊取兩款 Gemini 4 模型的程式碼",
+     "anchor": "ai-1"
+    },
+    {
+     "section": "ai",
+     "category": "研究與安全",
+     "title": "州檢察長訴訟中，OpenAI 與 Anthropic 前員工宣誓指控公司為趕發布放寬安全標準",
+     "anchor": "ai-2"
+    },
+    {
+     "section": "ai",
+     "category": "模型與產品",
+     "title": "OpenAI 在 Codex Cloud 加入 iPhone、iPad App 即時預覽，不需 Mac 即可迭代",
+     "anchor": "ai-3"
+    }
+   ]
+  },
+  {
    "date": "2026-12-30",
    "title": "🌏 每日早報｜2026/12/30",
    "items": [
