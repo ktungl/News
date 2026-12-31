@@ -22,6 +22,90 @@
  },
  "days": [
   {
+   "date": "2027-01-01",
+   "title": "🌏 每日早報｜2027/01/01",
+   "items": [
+    {
+     "section": "world",
+     "category": "台灣與亞太",
+     "title": "習近平新年賀詞僅一處提台灣：盼更多台灣同胞參與推動「統一」，未提時間表",
+     "anchor": "world-1"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "俄烏跨年 48 小時停火開始，雙方再換俘；各方報導的換俘人數不一",
+     "anchor": "world-2"
+    },
+    {
+     "section": "world",
+     "category": "台灣與亞太",
+     "title": "南韓在野黨停止冗長辯論，國會趕在期限前通過兩項地方稅法",
+     "anchor": "world-3"
+    },
+    {
+     "section": "world",
+     "category": "台灣與亞太",
+     "title": "孟加拉前總理哈希娜 12/28 在邊境折返，稱遭拒入境；孟方稱她未進入移民區",
+     "anchor": "world-4"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "莫三比克北部教堂遇襲，警方稱 34 人遇害、16 人失蹤",
+     "anchor": "world-5"
+    },
+    {
+     "section": "world",
+     "category": "貿易、關稅與供應鏈",
+     "title": "川普宣布對進口精煉銅課 15% 關稅，1/1 生效、2028 年提高到 30%",
+     "anchor": "world-6"
+    },
+    {
+     "section": "markets",
+     "category": "台股",
+     "title": "台股封關跌 240 點收 38,835 點，全年大漲 9,871 點、漲幅約 34%",
+     "anchor": "markets-1"
+    },
+    {
+     "section": "markets",
+     "category": "美股",
+     "title": "美股連四跌收年：標普 500 跌 0.9%，全年漲約 6%",
+     "anchor": "markets-2"
+    },
+    {
+     "section": "markets",
+     "category": "產業與個股",
+     "title": "報導稱美國考慮再度攻擊伊朗，油價 12/31 盤中大漲約 5% 至 6%",
+     "anchor": "markets-3"
+    },
+    {
+     "section": "markets",
+     "category": "台股",
+     "title": "今日看點：元旦台美股休市，晶片出口管制法與銅關稅 1/1 生效",
+     "anchor": "markets-4"
+    },
+    {
+     "section": "ai",
+     "category": "產業與投資",
+     "title": "《紐時》報導 SpaceX 員工用 Claude 訓練 Grok 遭 Anthropic 發現；馬斯克稱是「受污染資料」爭議、已解決",
+     "anchor": "ai-1"
+    },
+    {
+     "section": "ai",
+     "category": "政策與監管",
+     "title": "晶片出口管制法 1/1 生效：禁止核准最先進 AI 晶片出口中國，並要求防轉運措施",
+     "anchor": "ai-2"
+    },
+    {
+     "section": "ai",
+     "category": "晶片與算力",
+     "title": "新加坡起訴 Megaspeed，涉轉移 576 台含輝達晶片伺服器、價值約 1.6 億美元",
+     "anchor": "ai-3"
+    }
+   ]
+  },
+  {
    "date": "2026-12-31",
    "title": "🌏 每日早報｜2026/12/31",
    "items": [
