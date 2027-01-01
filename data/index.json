@@ -22,6 +22,78 @@
  },
  "days": [
   {
+   "date": "2027-01-02",
+   "title": "🌏 每日早報｜2027/01/02",
+   "items": [
+    {
+     "section": "world",
+     "category": "台灣與亞太",
+     "title": "賴清德元旦談話「以實力守護和平」：重申兩岸互不隸屬，喊話「台灣製造不是中國製造」",
+     "anchor": "world-1"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "立陶宛 1/1 接任歐盟理事會輪值主席國，安全與烏克蘭入盟列優先",
+     "anchor": "world-2"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "本週看點：巴西魯拉 1/5 宣誓就職，展開第四任期",
+     "anchor": "world-3"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "預告：德國 1/30 選總統，基社盟艾格納獲執政黨支持，可望成首位女性元首",
+     "anchor": "world-4"
+    },
+    {
+     "section": "world",
+     "category": "國際政治與地緣",
+     "title": "路透：川普曾獲以色列情報，稱伊朗提供無人機給古巴、海湖莊園可能是目標",
+     "anchor": "world-5"
+    },
+    {
+     "section": "markets",
+     "category": "台股",
+     "title": "本週看點：元旦休市後，台股 1/4 開紅盤，晶片管制法與銅關稅上路後首個交易日",
+     "anchor": "markets-1"
+    },
+    {
+     "section": "markets",
+     "category": "美股",
+     "title": "本週看點：美國 12 月非農就業 1/8 公布，是 1 月聯準會會議前最後一份就業報告",
+     "anchor": "markets-2"
+    },
+    {
+     "section": "markets",
+     "category": "產業與個股",
+     "title": "本週看點：財報季前哨，星座品牌 1/6 發布財報，大型銀行 1/14 起陸續公布",
+     "anchor": "markets-3"
+    },
+    {
+     "section": "ai",
+     "category": "政策與監管",
+     "title": "紐約州 AI 安全法《RAISE 法》1/1 生效，大型前沿模型開發商須登記並揭露安全規範",
+     "anchor": "ai-1"
+    },
+    {
+     "section": "ai",
+     "category": "研究與安全",
+     "title": "教宗良十四世世界和平日文告聚焦軍事 AI，呼籲禁止致命自主武器",
+     "anchor": "ai-2"
+    },
+    {
+     "section": "ai",
+     "category": "研究與安全",
+     "title": "路透：Google 遭竊同一時期，Anthropic 也偵測並擋下入侵嘗試",
+     "anchor": "ai-3"
+    }
+   ]
+  },
+  {
    "date": "2027-01-01",
    "title": "🌏 每日早報｜2027/01/01",
    "items": [
